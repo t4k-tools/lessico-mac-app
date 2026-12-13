@@ -2,13 +2,13 @@
 
 Lessico aiuta a tradurre un testo latino partendo dalla parola che si incontra nella frase. Digitando **tuli** si arriva a *fero*, si riconosce il perfetto e si possono confrontare *portare*, *sopportare* e *riferire*. Partendo da **nessuno** si può risalire a *nemo* oppure aprire la scheda italiana per approfondire significati ed etimologia.
 
-**[Scarica per Mac Apple Silicon](https://github.com/t4k-tools/lessico-mac-app/raw/refs/heads/main/download/Lessico-macOS-arm64.zip)** · **[Scarica per il browser](https://github.com/t4k-tools/lessico-mac-app/raw/refs/heads/main/download/Lessico-offline.zip)** · [Progetto iPhone](#iphone) · [Web app](#web-app) · [Fonti](#provenienza-e-modifiche)
+**[Apri Lessico online](https://sl.t4k.it/)** · [Scarica per Mac Apple Silicon](https://github.com/t4k-tools/lessico-mac-app/raw/refs/heads/main/download/Lessico-macOS-arm64.zip) · [Scarica HTML offline](https://github.com/t4k-tools/lessico-mac-app/raw/refs/heads/main/download/Lessico-offline.zip) · [Progetto iPhone](#iphone) · [Web app](#web-app) · [Fonti](#provenienza-e-modifiche)
 
 ## Come iniziare
 
 - **Mac Apple Silicon con macOS 14 o successivo** — Estrai lo ZIP da 12,8 MB e apri `Lessico.app`. La compilazione ha una firma locale ad hoc e non è notarizzata. Se macOS blocca la copia scaricata, puoi [compilarla dai sorgenti](#compilare-su-mac).
 - **Browser** — Estrai lo ZIP da 5 MB e apri `Dizionario.html` con JavaScript attivo. Conserva la cartella `fonti` accanto al file per i crediti e le licenze. La consultazione funziona anche senza server.
-- **iPhone** — Il progetto SwiftUI è pronto per il collaudo con Xcode. La web app ha una procedura separata per l’installazione dalla schermata Home, disponibile dopo la pubblicazione HTTPS.
+- **iPhone** — Apri [sl.t4k.it](https://sl.t4k.it/) in Safari e [aggiungi Lessico alla schermata Home](#uso-su-iphone). Il progetto nativo SwiftUI è disponibile per il collaudo con Xcode.
 
 Il dizionario si consulta senza account. Le ricerche vengono eseguite sul dispositivo. Preferiti e impostazioni restano separati tra app nativa e browser. Per controllare gli archivi nel repository, esegui `(cd download && shasum -a 256 -c SHA256SUMS)` e verifica i [valori SHA-256](download/SHA256SUMS).
 
@@ -111,9 +111,9 @@ Apri [Lessico.xcodeproj](Lessico.xcodeproj) con Xcode completo, scegli lo schema
 
 ## Web app
 
-Il sito previsto è `https://sl.t4k.it/`. Il pacchetto è stato verificato localmente. Restano da confermare la pubblicazione sul server, il certificato HTTPS e il funzionamento offline su un iPhone reale.
+La web app è disponibile su **[sl.t4k.it](https://sl.t4k.it/)**. Il 13 dicembre 2026 la verifica HTTPS della versione `e3578b1fc3b5daaaa9d9` è riuscita. Tutti i 13 file controllati, inclusi il dizionario, il service worker e l’archivio dei sorgenti, corrispondevano alla copia locale. Il funzionamento offline su un iPhone reale resta da collaudare.
 
-### Uso su iPhone dopo la pubblicazione
+### Uso su iPhone
 
 1. Apri il sito in Safari e seleziona **Condividi → Aggiungi alla schermata Home**. Se appare **Apri come app web**, attivalo. Vedi la [guida Apple](https://support.apple.com/it-it/guide/iphone/iphea86e5236/ios).
 2. Avvia Lessico dalla nuova icona con la connessione attiva. Attendi **Disponibile offline su questo dispositivo** prima di disconnetterti.

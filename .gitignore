@@ -1,0 +1,17 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+xcuserdata/
+DerivedData/
+*.xcuserstate
+/Lessico.app/
+/Dizionario.html
+/dati/dizionario.sqlite*
+/dati/lemmi.csv
+/web/dist/
+/web/.deploy*

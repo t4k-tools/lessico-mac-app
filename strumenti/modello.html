@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<script id="theme-init">
+// Prima del foglio di stile, per evitare un lampo chiaro alla riapertura.
+const themeKey='lessico-tema-1';
+const systemDark=window.matchMedia('(prefers-color-scheme: dark)');
+let preference;
+try{preference=localStorage.getItem(themeKey)}catch{}
+if(preference!=='light'&&preference!=='dark')preference='system';
+function updateTheme(){
+ const dark=preference==='system'?systemDark.matches:preference==='dark';
+ document.documentElement.dataset.theme=dark?'dark':'light';
+ document.querySelector('meta[name="theme-color"]').content=dark?'#101418':'#ffffff';
+ const bulb=document.querySelector('#theme');
+ if(!bulb)return;
+ bulb.title=dark?'Passa alla modalità chiara':'Passa alla modalità scura';
+ bulb.setAttribute('aria-label',bulb.title);
+ document.querySelector('#system-theme').hidden=preference==='system'
+}
+updateTheme();
+</script>
+<title>Lessico · Latino e italiano</title>
+<style>
+*{box-sizing:border-box}
+:root{
+ color-scheme:light;
+ --paper:#fff;--ink:#202122;--title:#101418;--dim:#54595d;--link:#3366cc;
+ --border:#a2a9b1;--line:#c8ccd1;--panel:#f8f9fa;--head:#eaecf0;--selected:#eaf3ff;
+ --serif:'Linux Libertine',Georgia,Times,'Source Serif 4',serif
+}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#101418;--ink:#eaecf0;--title:#f8f9fa;--dim:#c8ccd1;--link:#88a3e8;
+ --border:#72777d;--line:#54595d;--panel:#202122;--head:#27292d;--selected:#233566}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 sans-serif}
+main{width:min(100%,60rem);margin:auto;padding:0 max(1rem,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(1rem,env(safe-area-inset-left))}
+h1,h2,.line strong{font-family:var(--serif);font-weight:400;line-height:1.3;color:var(--title);overflow-wrap:anywhere}
+h1,h2,h3,p{margin:0}
+h1{font-size:1.8rem}
+h2,.line strong{font-size:1.5rem}
+.extra ul{margin:.35rem 0 .8rem;padding-inline-start:1.6rem}
+p{margin:.5em 0}
+a,button{color:var(--link);text-decoration:none}
+button,input{font:inherit;min-width:0;background:none;border:0;padding:0}
+button,summary{cursor:pointer;min-height:44px}
+button:focus-visible,summary:focus-visible,a:focus-visible,.table-scroll:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+:focus-visible{scroll-margin-top:8rem}
+a:hover,button:hover,summary:hover .line strong{text-decoration:underline}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[aria-pressed=true] svg{fill:currentColor}
+header,.saved,.bar,.query,nav,.line,#examples{display:flex;align-items:center}
+header,.bar{justify-content:space-between;gap:.5rem;border-bottom:1px solid var(--border);padding-bottom:.25rem}
+header{padding-top:1.25rem;flex-wrap:wrap}
+small,footer,.note,.line span,.source{font-size:.875rem;line-height:1.55;color:var(--dim)}
+.saved{gap:.4rem;font-size:.9rem}
+.saved[aria-pressed=true]{color:var(--ink);font-weight:bold}
+.sticky{background:var(--paper);padding-top:.875rem;z-index:2}
+@media(min-height:38rem){.sticky{position:sticky;top:0}}
+.search-tools{display:flex;align-items:center;gap:.45rem}
+#theme{display:grid;place-items:center;flex:0 0 44px;border-radius:50%;color:#a56205}
+#theme svg{width:24px;height:24px}
+#theme .bulb{fill:#ffda70}
+:root[data-theme="dark"] #theme{color:#ffd570}
+:root[data-theme="dark"] #theme .bulb{fill:none}
+:root[data-theme="dark"] #theme .rays{display:none}
+#theme:hover,#theme:focus-visible{background:var(--head)}
+.query{flex:1;min-width:0;border:1px solid var(--border);border-radius:2px;gap:.625rem;padding:0 .75rem;color:var(--dim)}
+.query:focus-within{border-color:var(--link);box-shadow:inset 0 0 0 1px var(--link)}
+input{padding:.625rem 0;color:var(--ink);width:100%;outline:none}
+input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+#clear{flex:0 0 44px;color:var(--dim);margin-right:-.625rem}
+#clear svg{vertical-align:middle}
+input::placeholder{color:var(--dim)}
+nav{gap:1.25rem;border-bottom:1px solid var(--line);font-size:.9rem}
+nav button{align-self:stretch;overflow-wrap:anywhere;border-bottom:2px solid transparent;padding-top:2px}
+nav button[aria-pressed=true]{border-color:var(--ink);color:var(--ink)}
+#italian-hits button{display:block;text-align:left;min-height:44px;width:100%;overflow-wrap:anywhere}
+#examples{gap:0 1.1rem;flex-wrap:wrap;font-size:.9rem}
+#examples:not(:empty)::before{content:'Prova';color:var(--dim)}
+.bar{margin-top:1rem;flex-wrap:wrap;align-items:baseline}
+.result{position:relative;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+details{min-width:0}summary{list-style:none;display:block;width:100%;min-height:48px;touch-action:manipulation}summary::-webkit-details-marker{display:none}
+.result>details>summary{padding:.75rem max(48px,3rem) .75rem 1.6rem;position:relative}
+summary::before{content:'';display:inline-block;flex:none;width:.55rem;height:.55rem;border:solid currentColor;border-width:0 .14rem .14rem 0;transform:rotate(-45deg);margin:0 .78rem 0 .28rem;pointer-events:none}
+summary:active{background:var(--selected)}
+@media(hover:hover){summary:hover{background:var(--panel)}}
+details[open]>summary::before{transform:rotate(45deg)}
+.result>details>summary::before{position:absolute;left:0;top:1.28rem}
+.line{flex-wrap:wrap;gap:.125rem .75rem;align-items:baseline}
+.line span{font-style:italic}
+.bookmark{position:absolute;right:0;top:.5rem;width:44px;display:grid;place-items:center;color:var(--dim)}
+.bookmark[aria-pressed=true]{color:var(--link)}
+.note,.extra small{display:block}
+.extra{padding-bottom:.75rem}
+.extra h2{border-bottom:1px solid var(--border);margin:1em 0 .35em;padding-bottom:.12em}
+.extra h2:first-child{margin-top:0}
+.extra .example{margin:.8rem 0 1rem 1rem;padding-left:1rem;border-left:3px solid var(--line)}
+.example .note{color:var(--ink);font-size:1rem}
+.latin{font-style:italic}
+.latin strong{font-weight:bold}
+.extra details{border-top:1px solid var(--line);margin-top:.5rem}
+.extra summary,footer summary{display:flex;align-items:center;color:var(--link);padding:.6rem 0;font-weight:600;-webkit-user-select:none;user-select:none}
+.extra details[open]{padding-bottom:.5rem}
+.extra .note{margin:.5rem 0}
+.lesson h3{font-size:1.04rem;line-height:1.4;margin:.35rem 0}
+.lesson+.lesson{margin-top:.65rem;border-top:1px solid var(--line);padding-top:.75rem}
+.lesson a{display:inline-block;font-size:.875rem;line-height:1.5;padding:.55rem 0}
+.lesson .example{margin:.65rem 0 .1rem}
+.source{border-top:1px solid var(--line);padding-top:.65rem}
+.table-scroll{max-width:100%;overflow-x:auto;margin:.5rem 0}
+table{width:100%;background:var(--panel);border-collapse:collapse;font-size:.9375rem}
+th,td{border:1px solid var(--border);padding:.3em .65em;white-space:nowrap;overflow-wrap:normal;text-align:left}
+th{background:var(--head);font-weight:bold}
+.match{font-weight:bold;background:var(--selected)}
+#more{width:100%;margin:.75rem 0}
+.empty{padding:1rem 0}#warn{font-weight:600}
+footer{padding:1.5rem 0 2rem;overflow-wrap:anywhere}
+@media(max-width:40rem){
+ main{padding-inline:max(.875rem,env(safe-area-inset-left)) max(.875rem,env(safe-area-inset-right))}
+ nav{gap:.6rem;justify-content:space-between;font-size:.875rem}
+ .extra .example{margin-left:0;padding-left:.8rem}
+ header{padding-top:.75rem}
+ .brand small{font-size:.8rem}
+ .saved{font-size:.875rem}
+ th,td{padding:.35em .4em}
+}
+main{container-type:inline-size}
+#direction{display:none}
+@container(max-width:18rem){
+ .sticky{position:static;padding-top:.45rem}
+ .query{padding:0 6px;gap:0}
+ .query>svg,nav{display:none}
+ #clear{margin-right:0}
+ .search-tools{gap:4px}
+ #direction{display:block;width:100%;margin-top:.25rem;font:inherit;color:var(--ink);
+  background:var(--paper);min-height:44px;border:1px solid var(--border)}
+}
+.gloss{display:flex;flex-wrap:wrap;column-gap:1rem}
+.it-link{min-width:44px;text-align:left;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.18em}
+#italian-dialog{background:var(--paper);color:var(--ink);border:1px solid var(--border);border-radius:12px;padding:0;width:min(38rem,94vw);max-width:94vw;max-height:88dvh}
+#italian-dialog[open]{display:flex;flex-direction:column}
+#italian-dialog::backdrop{background:rgb(0 0 0 / .48)}
+#italian-dialog .bar{padding:.25rem 1rem;margin:0}
+#italian-content{padding:1rem;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
+#italian-content h2{margin:.65rem 0 .45rem;font-size:1.75rem}
+#italian-content h3{margin:1rem 0 .5rem;font-size:1.05rem}
+#italian-content p b,#italian-content .source{display:block}
+#italian-content .source{border-top:1px solid var(--line);margin-top:1rem}
+#italian-content a{display:inline-block;margin-right:1rem;padding:.5rem 0}
+#italian-content .example{font-style:italic}
+</style>
+<main>
+<header><div class="brand"><h1>Lessico</h1><small>/*TOTALE*/ lemmi · Latino e italiano</small></div>
+<button class="saved" id="saved" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 Q6 3 7 3 H17 Q18 3 18 4 V21 L12 17 L6 21 Z"/></svg>Preferiti</button></header>
+<div class="sticky"><div class="search-tools"><div class="query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+<input type="search" id="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cerca in latino o in italiano" aria-label="Cerca in latino o in italiano">
+<button id="clear" type="button" aria-label="Cancella ricerca" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div>
+<button type="button" id="theme" aria-label="Cambia modalità">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+ <path class="bulb" d="M9 17c0-2.7-3-3.6-3-7a6 6 0 0 1 12 0c0 3.4-3 4.3-3 7Z"/>
+ <path d="M9.8 19.8h4.4M11 22h2"/>
+ <path class="rays" d="M12 1v.8M4.6 2.8l1.1 1.1M19.4 2.8l-1.1 1.1M1.5 10h1.7M20.8 10h1.7M3.3 16.4l1.4-1M20.7 16.4l-1.4-1"/>
+</svg></button></div>
+<nav aria-label="Direzione della ricerca"><button data-lang="auto" aria-pressed="true">Entrambe</button><button data-lang="la" aria-pressed="false">Latino → IT</button><button data-lang="it" aria-pressed="false">Italiano → LA</button></nav>
+<select id="direction" aria-label="Direzione della ricerca">
+<option value="auto">Entrambe</option><option value="la">Latino → IT</option><option value="it">Italiano → LA</option>
+</select>
+</div>
+<p id="theme-warning" role="status" hidden>Il tema scelto resta attivo solo finché la pagina è aperta.</p>
+<p id="warn" hidden></p>
+<div id="examples"></div>
+<div id="italian-hits"></div>
+<div class="bar"><h2 id="heading"></h2><small id="count" aria-live="polite"></small></div>
+<section id="list" aria-labelledby="heading"></section><button id="more" hidden>Mostra altre voci</button>
+<footer><button id="system-theme" type="button" hidden>Segui il tema del dispositivo</button><p>Anteprima offline · Traduzioni e forme da verificare.</p>
+<details><summary>Fonti, licenza e limiti</summary>
+<p>Le note grammaticali italiane e le frasi di esempio di Lessico sono disponibili offline. Alcune regole sono condivise tra più voci e altre note sono costruite dalle tabelle. I rimandi online indicano il paragrafo della <a href="https://dcc.dickinson.edu/grammar/latin/index">grammatica di Allen e Greenough, a cura di Meagan Ayer</a>, la lezione dell’Università di Bologna o la voce di dizionario consultata.</p>
+<p>Selezione per frequenza dai dati di <a href="https://github.com/biblissima/collatinus/tree/master/bin/data">Collatinus</a>, © Yves Ouvrard 2011–2017, con correzioni e indice italiano locali del 13 dicembre 2026. Le forme sono sperimentali e parziali. La ricerca italiana usa le traduzioni delle voci latine.</p>
+<p>Dati adattati sotto <a href="fonti/collatinus/LICENSE">GNU GPL v3</a>, senza garanzia. Originali e sorgenti nella cartella del progetto. Le ricerche restano sul dispositivo.</p><p>I passi latini sono frammenti di <a href="https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng2.xml">Lewis &amp; Short</a>, <a href="http://www.perseus.tufts.edu/">Perseus Digital Library</a>, Tufts University. Selezione, normalizzazione e collegamento automatico alle forme. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="fonti/perseus/Crediti.txt">Crediti</a>. Esempi tradotti redatti per Lessico.</p>
+<p>Temi e forme da <a href="https://github.com/mk270/whitakers-words">WORDS, William Whitaker</a> · <a href="fonti/words/LICENCE.txt">Licenza</a>.</p></details></footer>
+</main>
+<dialog id="italian-dialog" aria-labelledby="italian-heading">
+<div class="bar"><strong id="italian-heading">Dizionario italiano</strong><button type="button" id="close-italian" autofocus>Chiudi</button></div>
+<div class="extra" id="italian-content"></div>
+</dialog>
+<script>
+const data=/*DATI*/;
+const $=s=>document.querySelector(s), field=$('#search'), list=$('#list');
+function chooseTheme(next){
+ preference=next;
+ updateTheme();
+ try{
+  if(next==='system')localStorage.removeItem(themeKey);
+  else localStorage.setItem(themeKey,next);
+  $('#theme-warning').hidden=true
+ }catch{$('#theme-warning').hidden=false}
+}
+$('#theme').onclick=()=>chooseTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+$('#system-theme').onclick=()=>chooseTheme('system');
+systemDark.addEventListener('change',updateTheme);
+updateTheme();
+const cases=/*CASI*/;
+const cards=/*SCHEDE*/;
+const passages=/*PASSI*/;
+const norm=s=>s.toLowerCase().trim().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('æ','ae').replaceAll('œ','oe').replaceAll('’',"'");
+const lat=s=>norm(s).replaceAll('j','i').replaceAll('v','u');
+function searchText(value){
+ const raw=value.trim().replace(/\s+/gu,' ');
+ const trim=s=>s.replace(/^[.,;:!?…«»“”()\[\]{}" ]+|[.,;:!?…«»“”()\[\]{}" ]+$/gu,'');
+ let word=trim(raw);
+ if(/^['‘].*['’]$/u.test(word))word=trim(word.slice(1,-1));
+ return (word||raw).slice(0,120)
+}
+const entries=data.map(([id,lemma,pos,g,f,local,forms,it,aliases,markedLemma])=>({
+ id,lemma,pos,g,f,local,forms,k:lat(lemma),it,aliases,markedLemma
+}));
+let lastPage=null,matchesPage=[];
+let mode='auto', only=false, limit=30, fav=new Set();
+// Ogni segnalibro ha una chiave indipendente. Le scelte precedenti restano
+// valide finché una modifica esplicita (1 o 0) non le sostituisce.
+const savedPrefix='lessico-preferito-2:';
+function loadSaved(){
+ let ids=[];
+ try{ids=JSON.parse(localStorage.getItem('lessico-preferiti-1')||'[]')}catch{}
+ const current=new Set(Array.isArray(ids)?ids:[]);
+ try{
+  const read=id=>{
+   const value=localStorage.getItem(savedPrefix+id);
+   if(value==='1')current.add(id);
+   if(value==='0')current.delete(id)
+  };
+  if(typeof localStorage.key==='function'){
+   for(let i=0;i<localStorage.length;i++){
+    const name=localStorage.key(i);
+    if(name?.startsWith(savedPrefix))read(name.slice(savedPrefix.length))
+   }
+  }else entries.forEach(v=>read(v.id));
+ }catch{}
+ fav=current
+}
+loadSaved();
+window.addEventListener?.('storage',event=>{
+ if(event.key!==null&&!event.key.startsWith(savedPrefix)&&event.key!=='lessico-preferiti-1')return;
+ loadSaved();
+ if(only)render();
+ else list.querySelectorAll('.bookmark').forEach(button=>button.repaint())
+});
+function el(tag,txt='',cls=''){let e=document.createElement(tag);e.className=cls;e.textContent=txt;return e}
+function bookmark(v){
+ const b=el('button','','bookmark');b.append($('#saved svg').cloneNode(true));
+ function paint(){b.setAttribute('aria-pressed',fav.has(v.id));b.setAttribute('aria-label',(fav.has(v.id)?'Rimuovi dai preferiti ':'Salva nei preferiti ')+v.lemma+' · '+v.g)}
+ b.repaint=paint;paint();b.onclick=()=>{if(fav.has(v.id))fav.delete(v.id);else fav.add(v.id);paint();
+ try{localStorage.setItem(savedPrefix+v.id,fav.has(v.id)?'1':'0')}catch{$('#warn').hidden=false;$('#warn').textContent='Preferiti disponibili solo finché la pagina resta aperta.'}
+ if(only)render()};return b
+}
+// L’indice è condiviso da ricerca e glossario. Solo gli omografi richiedono un array.
+const latinIndex=new Map();
+for(const v of entries){
+ for(const word of new Set([v.k,...v.forms.map(lat)])){
+  const hit=latinIndex.get(word);
+  if(!hit)latinIndex.set(word,v);
+  else if(Array.isArray(hit))hit.push(v);
+  else latinIndex.set(word,[hit,v])
+ }
+}
+function latinHits(key){
+ const hit=latinIndex.get(key);
+ return !hit?[]:Array.isArray(hit)?hit:[hit]
+}
+function glosses(p,id){
+ const seen=new Set(),results=[];
+ for(const token of p.latin.match(/\p{L}[\p{L}\p{M}]*/gu)||[]){
+  const k=lat(token);
+  if(seen.has(k)||k===lat(p.focus))continue;
+  seen.add(k);
+  const hits=latinHits(k).filter(v=>v.id!==id)
+   .sort((x,y)=>Number(y.k===k)-Number(x.k===k)||y.f-x.f).slice(0,2);
+  for(const v of hits)results.push(token+' → '+v.lemma+' · '+v.g)
+ }
+ return results
+}
+function fold(title,...items){
+ const d=el('details');d.append(el('summary',title),...items);return d
+}
+function marked(item){
+ const p=el('p','','latin');p.setAttribute('lang','la');
+ for(const part of item.latin.split(/(\p{L}[\p{L}\p{M}]*)/gu))p.append(el(lat(part)===lat(item.focus)?'strong':'span',part));
+ return p
+}
+function example(item){
+ const box=el('section','','example');
+ box.append(el('b',item.label,'note'),marked(item),el('p',item.italian),el('small',item.why));return box
+}
+function readings(card,target){
+ const lines=[];
+ for(const t of card.sections)for(const r of t.rows)for(const [term,n] of [[r.singular,'singolare'],[r.plural,'plurale']]){
+  const title=t.title.split(' · ')[0];
+  if(term!=='—'&&lat(term)===target)lines.push((title.toLowerCase().includes('declinazione')?'':title+' · ')+r.label+' '+n)
+ }
+ if(card.infinitive&&lat(card.infinitive)===target)lines.push('Infinito presente');
+ return lines.concat(card.additional?.[target]||[])
+}
+function grammarNotes(items){
+ const single=items.length===1;
+ const label='Grammatica · '+(single?items[0].title:items.length+' approfondimenti');
+ const notes=fold(label);
+ for(const item of items){
+  const block=el('section','','lesson');
+  if(!single)block.append(el('h3',item.title));
+  block.append(el('p',item.rule));
+  if(item.latin){
+   const ex=el('div','','example'), latin=el('p',item.latin,'latin');
+   latin.setAttribute('lang','la');ex.append(latin,el('p',item.italian));block.append(ex)
+  }
+  const link=el('a',item.source+' ↗');
+  link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';
+  link.setAttribute('aria-label',item.source+' · Apri la fonte online in una nuova scheda');
+  block.append(link);notes.append(block)
+ }
+ return notes
+}
+function explain(detail,v,term){
+ const c=cards[v.id],p=passages[v.id];
+ const matches=term?readings(c,term):[];
+ if(matches.length){
+  const ul=el('ul');ul.append(...matches.map(m=>el('li',m)));
+  detail.append(el('b','Possibili letture di '+searchText(field.value)),ul)
+ }
+ if(term&&term!==v.k&&!matches.length)detail.append(el('small','Forma riconosciuta, analisi parziale.'));
+ detail.append(el('h2','Come tradurre'),el('p',c.guide));
+ if(c.note&&c.note!==c.guide)detail.append(el('p',c.note));
+ const examples=[...c.examples].sort((a,b)=>Number(lat(b.focus)===term)-Number(lat(a.focus)===term));
+ if(examples.length)detail.append(example(examples[0]));
+ if(examples.length>1)detail.append(fold(examples.length===2?'Un altro esempio tradotto':'Altri esempi tradotti ('+(examples.length-1)+')',...examples.slice(1).map(example)));
+ detail.append(grammarNotes(c.grammar));
+ if(p){
+  detail.append(el('h2','Nel testo latino'),marked(p),el('small',p.author+' · Lewis & Short, '+p.head+' ('+p.ref+')'));
+  if(!p.direct && c.passageAlternatives)detail.append(el('p','Rinvio automatico da un’altra voce. La forma «'+p.focus+'» può riferirsi anche a «'+c.passageAlternatives.join('», «')+'». Verifica il contesto.','note'));
+  else if(!p.direct)detail.append(el('p','Passo da un’altra voce, associato automaticamente per forma.'));
+  const analyses=readings(c,lat(p.focus));
+  if(analyses.length&&lat(p.focus)!==term)detail.append(el('p',p.focus+' · '+analyses.join(' / '),'note'));
+  const words=glosses(p,v.id);
+  if(words.length)detail.append(fold('Parola per parola',el('small','Possibili significati delle altre parole riconosciute. Verifica il senso nel contesto.'),...words.map(g=>el('p',g))))
+ }
+ if(c.paradigm)detail.append(el('h2','Paradigma'),el('p',c.paradigm,'latin'));
+ else if(c.infinitive)detail.append(el('p','Infinito · '+c.infinitive));
+ for(const t of c.sections){
+  const grid=el('table'),head=el('tr'),wrap=el('div','','table-scroll');
+  wrap.setAttribute('role','region');wrap.setAttribute('tabindex','0');
+  wrap.setAttribute('aria-label',t.title+' di '+v.lemma);
+  grid.setAttribute('aria-label',t.title);wrap.append(grid);
+  head.append(...[t.rows[0].label==='Nominativo'?'Caso':'Persona','Singolare','Plurale'].map(s=>{const th=el('th',s);th.setAttribute('scope','col');return th}));grid.append(head);
+  for(const r of t.rows){
+   const tr=el('tr'),label=el('th',r.label);label.setAttribute('scope','row');tr.append(label);
+   for(const form of [r.singular,r.plural]){
+    const cell=el('td',form,lat(form)===term?'match':'');
+    if(form==='—')cell.setAttribute('aria-label','Forma non proposta');
+    else cell.setAttribute('lang','la');
+    tr.append(cell)
+   }
+   grid.append(tr)
+  }
+  detail.append(fold(t.title,wrap))
+ }
+ if(c.sections[0]?.rows[0]?.label==='Nominativo')detail.append(fold('I sei casi con esempi',...cases.map(example)));
+ if(v.forms.length)detail.append(fold('Forme e varianti indicizzate',el('p',v.forms.join(', '))));
+}
+const italian=/*ITALIANO*/;
+const spelling=s=>s.toLowerCase().normalize('NFC').replaceAll("’","'");
+const titleIndex=new Map();
+for(const word of Object.keys(italian.articles)){
+ const key=norm(word);
+ if(!titleIndex.has(key))titleIndex.set(key,[]);
+ titleIndex.get(key).push(word)
+}
+function italianTitles(q,exact){
+ const candidates=titleIndex.get(q)||[],precise=candidates.filter(t=>spelling(t)===exact);
+ return precise.length?precise:candidates
+}
+function orderedSenses(senses,category){
+ if(!category||senses.some(s=>s.origin))return senses;
+ const pos=category.split(' ')[0],matches=s=>s.label.toLowerCase().split(' ')[0]===pos;
+ return senses.filter(matches).concat(senses.filter(s=>!matches(s)))
+}
+const dialog=$('#italian-dialog');
+$('#close-italian').onclick=()=>dialog.close();
+function reference(title,url){
+ const a=el('a',title+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a
+}
+function showItalian(v,text){
+ const content=$('#italian-content'),[words,direct]=v?italian.links[text]:[[text],true];
+ content.replaceChildren(el('small',v?v.lemma+' → '+text:'Voce italiana'));
+ if(!direct){
+  content.append(el('p',words.length?'Per questa espressione sono disponibili le singole parole.':'La voce completa non è disponibile offline.'),
+   reference('Cerca «'+text+'» su Treccani','https://www.treccani.it/vocabolario/ricerca/'+encodeURIComponent(text)+'/'))
+ }
+ for(const word of words){
+  const a=italian.articles[word],body=el('section');
+  body.append(el('h2',word),el('h3','Etimologia'),el('p',a.origin||'Etimologia non disponibile nella fonte.'));
+  if(a.originURL){
+   body.append(reference('Origine · Wikizionario',a.originURL));
+   if(!a.wiki)body.append(reference('Etimologia adattata · CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'))
+  }
+  body.append(el('h3','Significati'));
+  orderedSenses(a.senses,v&&direct?v.pos:'').forEach(({label,text,example,origin,url},i)=>{
+   const p=el('p');p.append(el('b',(i+1)+'. '+label),el('span',text));body.append(p);
+   if(origin)body.append(el('p',origin));
+   if(url)body.append(reference('Treccani · '+label,url));
+   if(example)body.append(el('p',example,'example'))
+  });
+  if(a.notes.length)body.append(el('h3','Uso e traduzione'),...a.notes.map(note=>el('p',note)));
+  const credits=el('small','','source');
+  if(a.wiki)credits.append(el('p','Testo adattato dai contributori del Wikizionario italiano. Accezioni e origine possono riferirsi anche ad altri usi della parola.'),
+   reference('Wikizionario · '+word,a.url),reference('CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'));
+  else if(word==='nessuno')credits.append(el('p','Scheda redatta per Lessico. Approfondimenti online'),
+   reference('Il Nuovo De Mauro',a.url),reference('Vocabolario Treccani','https://www.treccani.it/vocabolario/nessuno/'));
+  else credits.append(el('p','Scheda redatta per Lessico. Approfondimenti online'),reference('Vocabolario Treccani',a.url));
+  body.append(credits);content.append(body)
+ }
+ dialog.showModal();content.scrollTop=0
+}
+function translationLinks(v){
+ const line=el('span','','gloss');
+ for(const text of v.g.split(', ')){
+  const b=el('button',text,'it-link');b.type='button';
+  b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-label','Dizionario italiano, '+text);
+  b.onclick=e=>{e.preventDefault();e.stopPropagation();showItalian(v,text)};
+  line.append(b)
+ }
+ return line
+}
+function row(v,from){
+ const art=el('article','','result'),d=el('details'),s=el('summary'),line=el('span','','line');
+ if(from)s.append(el('span',from,'note'));
+ const lemma=el('strong',v.lemma);lemma.setAttribute('lang','la');line.append(lemma,el('span',v.pos));s.append(line,translationLinks(v));
+ const detail=el('div','','extra');
+ d.ontoggle=()=>{
+ if(!d.open)return;
+ d.ontoggle=null;
+ const term=lat(searchText(field.value));
+ explain(detail,v,mode!=='it' && latinHits(term).includes(v)?term:'');
+ detail.append(el('p',v.local?'Glossa rielaborata per il progetto.':'Glossa da Collatinus, ripulita automaticamente.','source'),el('small',(v.f?'Collatinus':'Lessico')+' · '+(v.f?v.f.toLocaleString('it-IT')+' occorrenze':'frequenza non disponibile')+' · '+v.id));
+ };
+ d.append(s,detail);art.append(d,bookmark(v));return art
+}
+function render(restored=null){
+ const typed=searchText(field.value),exact=spelling(typed);
+ const q=norm(typed),a=lat(q),found=[],la=mode!=='it',it=mode!=='la';
+ const titles=it&&!only&&q?italianTitles(q,exact):[],hits=$('#italian-hits');
+ hits.replaceChildren();
+ if(titles.length)hits.append(el('h2','Vocabolario italiano'));
+ for(const title of titles){
+  const button=el('button',title);
+  button.onclick=()=>showItalian(null,title);
+  hits.append(button)
+ }
+ $('#direction').value=mode;
+ $('#saved').setAttribute('aria-pressed',only);
+ $('#saved').setAttribute('aria-label',only?'Torna alla ricerca':'Preferiti');
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===mode));
+ field.placeholder=mode==='it'?'Parola italiana':mode==='la'?'Lemma o forma latina':'Latino o italiano';
+ field.setAttribute('aria-label',field.placeholder);
+ $('#clear').hidden=!field.value;
+ const ex=$('#examples');ex.replaceChildren();
+ if(!q&&!only){
+  for(const t of (mode==='it'?['amare','città','libro','guerra']:mode==='la'?['amavi','puellae','liber','tuli']:['puellae','tuli','utor','città'])){
+   let b=el('button',t);b.onclick=()=>{field.value=t;refresh()};ex.append(b)
+  }
+ }
+ const exactLatin=la&&a?latinHits(a):[];
+ for(const v of entries){
+  if(only&&!fav.has(v.id))continue;
+  let rank=9,from='';
+  if(!q)rank=0;
+  else if(it&&exact!==q&&(v.aliases.includes(exact)||italian.spellings[v.id].includes(exact))){rank=-1;from='Italiano → latino'}
+  else if(la&&v.k===a)rank=0;
+  else if(it&&(v.it.includes(q)||v.aliases.includes(exact))){rank=1;from=exactLatin.includes(v)?'Italiano e forma latina':'Italiano → latino'}
+  else if(exactLatin.includes(v)){rank=2;from=typed+' → '+v.lemma}
+  else if(la&&v.k.startsWith(a)){rank=3;from='Inizia con · latino'}
+  else if(it&&v.it.some(t=>t.startsWith(q))){rank=4;from='Inizia con · italiano'}
+  if(rank<9)found.push({v,rank,from})
+ }
+ found.sort((x,y)=>x.rank-y.rank||
+   (q&&x.rank===0?Number(y.v.markedLemma===exact)-Number(x.v.markedLemma===exact):0)||
+   (x.rank===1?Number(italian.spellings[y.v.id].includes(exact)||y.v.aliases.includes(exact))-Number(italian.spellings[x.v.id].includes(exact)||x.v.aliases.includes(exact)):0)||
+   (q?y.v.local-x.v.local:0)||
+   (Math.abs(x.rank)===1?Number(y.v.it[0]===q)-Number(x.v.it[0]===q):0)||y.v.f-x.v.f||
+   (x.v.id<y.v.id?-1:x.v.id>y.v.id?1:0));
+ matchesPage=found;
+ $('#heading').textContent=only?'Preferiti':titles.length?'Voci latine':q?'Risultati':'Parole frequenti';
+ $('#count').textContent=found.length.toLocaleString('it-IT')+(found.length===1?' voce':' voci');
+ if(restored){
+  list.replaceChildren(...restored);
+  for(const item of restored)item.children[1]?.repaint?.()
+ }else list.replaceChildren(...found.slice(0,limit).map(o=>row(o.v,o.from)));
+ if(!found.length&&!restored)list.append(el('p',titles.length?'Nessuna traduzione latina indicizzata.':only?'Nessun preferito da mostrare. Usa il segnalibro accanto a una voce per salvarla.':'Nessuna corrispondenza. Prova il lemma o le prime lettere della parola.','empty'));
+ $('#more').hidden=found.length<=limit
+}
+function refresh(){limit=30;render();window.scrollTo(0,0)}
+field.oninput=refresh;
+$('#direction').onchange=()=>{mode=$('#direction').value;refresh()};
+$('#clear').onclick=()=>{field.value='';field.focus();refresh()};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{mode=b.dataset.lang;refresh()});
+$('#saved').onclick=()=>{
+ if(!only){
+  lastPage={query:field.value,mode,limit,nodes:[...list.children],y:window.scrollY||0};
+  only=true;field.value='';mode='auto';refresh()
+ }else{
+  only=false;field.value=lastPage.query;mode=lastPage.mode;limit=lastPage.limit;
+  render(lastPage.nodes);window.scrollTo(0,lastPage.y);lastPage=null
+ }
+};
+$('#more').onclick=()=>{
+ const next=matchesPage.slice(limit,limit+30).map(o=>row(o.v,o.from));
+ list.append(...next);limit+=30;
+ $('#more').hidden=matchesPage.length<=limit;
+ next[0]?.children[0].children[0].focus?.({preventScroll:true})
+};render()
+</script>
+</html>

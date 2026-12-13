@@ -1,0 +1,11 @@
+Estratti latini consultabili separatamente in passi.tsv
+Charlton T. Lewis e Charles Short, A Latin Dictionary, Oxford, Clarendon Press, 1879.
+Edizione digitale Perseus Digital Library, Tufts University, con finanziamento del National Endowment for the Humanities.
+http://www.perseus.tufts.edu/
+https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng2.xml
+Blob Git 622431c21e5d4f9296156f644998c21894ea9fc9
+Licenza Creative Commons Attribuzione – Condividi allo stesso modo 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Modifiche del 12 dicembre 2026. Selezione automatica di estratti, rimozione dei tag, normalizzazione di spazi e punteggiatura finale, collegamento alle forme e ai riferimenti del lessico. I frammenti possono essere incompleti. Il numero di voce n… rimanda all’attributo id del testo XML. Il collegamento agli omografi può essere ambiguo.
+Il 13 dicembre 2026 la selezione è stata estesa per coprire altri 4.973 lemmi con gli stessi criteri di attribuzione.
+Gli esempi bilingui sono redatti per Lessico, separati dalle citazioni di Perseus.

@@ -1,0 +1,213 @@
+fero=tuli liber2=librum magister=magistro|Accusativo e dativo|Librum magistro tuli.|Ho portato il libro al maestro.|Tuli è il perfetto di fero. Librum è la cosa portata, magistro il destinatario.
+fero=fert|Espressione idiomatica|Puer auxilium fert.|Il ragazzo presta aiuto.|Con auxilium, ferre significa prestare aiuto.
+fero=fert|Accusativo|Fortiter dolorem fert.|Sopporta il dolore con coraggio.|Il contesto suggerisce sopportare.
+rosa=rosam puella=puellae do|Dativo singolare|Puellae rosam do.|Do una rosa alla ragazza.|Il destinatario è puellae. Rosam è l’oggetto.
+rosa=rosae hortus=horto|Nominativo plurale|Rosae in horto florent.|Le rose fioriscono in giardino.|Il plurale di florent chiarisce la funzione di rosae.
+rosa=rosae color|Genitivo singolare|Color rosae pulcher est.|Il colore della rosa è bello.|Rosae specifica di quale fiore si parla.
+puella=puellae cantus|Genitivo singolare|Cantus puellae me delectat.|Il canto della ragazza mi rallegra.|Il soggetto è cantus. Puellae specifica chi canta.
+amo=amavi patria=patriam semper|Accusativo|Patriam semper amavi.|Ho sempre amato la patria.|Amavi è un perfetto. Patriam è l’oggetto.
+amo=amavissent si|Periodo ipotetico|Si patriam amavissent, mansissent.|Se avessero amato la patria, sarebbero rimasti.|I due congiuntivi piuccheperfetti descrivono un’ipotesi irreale nel passato.
+amo=amat mater filius=filium|Accusativo|Mater filium amat.|La madre ama il figlio.|Mater compie l’azione, filium la riceve.
+liber puer|Aggettivo|Puer liber est.|Il ragazzo è libero.|Liber è un aggettivo riferito a puer.
+liber2=librum lego=legit|Accusativo|Librum legit.|Legge un libro.|La forma librum viene dal sostantivo liber, libri.
+in urbs=urbe sum=est|In con ablativo|Marcus in urbe est.|Marco è in città.|Urbe indica dove si trova Marco.
+in urbs=urbem eo=it|In con accusativo|Marcus in urbem it.|Marco va in città.|Urbem indica la destinazione.
+ad adsum=adest|Ad con accusativo|Ad portam adest.|È presente presso la porta.|Ad può indicare vicinanza anche senza movimento.
+sub arbor=arbore|Sub con ablativo|Sub arbore sedemus.|Sediamo sotto un albero.|Il luogo in cui si sta è all’ablativo.
+sub arbor=arborem|Sub con accusativo|Sub arborem currunt.|Corrono sotto l’albero.|La meta del movimento è all’accusativo.
+ex castra=castris miles=milites|Ex con ablativo|Milites ex castris exeunt.|I soldati escono dall’accampamento.|Castris è plurale in latino, ma in italiano basta il singolare.
+e domus=domo|E con ablativo|E domo venit.|Viene da casa.|E è variante di ex davanti a consonante.
+a|A con ablativo|A Marco laudor.|Sono lodato da Marco.|Con un verbo passivo a introduce la persona che agisce.
+a=ab hostis=hostibus|Ab con ablativo|Urbs ab hostibus capitur.|La città viene conquistata dai nemici.|Ab introduce il complemento d’agente.
+cum amicus=amico venio|Cum con ablativo|Cum amico venio.|Vengo con un amico.|Cum introduce la persona che mi accompagna.
+cum2 caesar=Caesar|Cum narrativo|Cum Caesar venisset, milites discesserunt.|Quando Cesare fu arrivato, i soldati partirono.|Cum introduce una proposizione con il congiuntivo.
+de bellum=bello loquor=loquimur|De con ablativo|De bello loquimur.|Parliamo della guerra.|De indica l’argomento. Loquimur ha forma passiva e significato attivo.
+sine timor=timore|Sine con ablativo|Sine timore procedit.|Avanza senza paura.|Timore dipende da sine.
+per silva=silvam via|Per con accusativo|Via per silvam ducit.|La strada attraversa il bosco.|Per indica il luogo attraversato.
+inter frater=fratres|Inter con accusativo|Inter fratres pax est.|Tra i fratelli c’è pace.|Fratres è accusativo plurale perché dipende da inter.
+pro patria|Pro con ablativo|Pro patria pugnant.|Combattono per la patria.|Pro introduce ciò che si difende.
+apud rex=regem|Apud con accusativo|Legatus apud regem manet.|L’ambasciatore rimane presso il re.|Il caso dipende dalla preposizione.
+ante porta=portas|Ante con accusativo|Hostes ante portas sunt.|I nemici sono davanti alle porte.|Ante indica la posizione.
+post proelium|Post con accusativo|Post proelium redierunt.|Tornarono dopo la battaglia.|Qui post introduce un’indicazione di tempo.
+contra2 ventus=ventum|Contra con accusativo|Contra ventum navigamus.|Navighiamo controvento.|Ventum dipende da contra.
+propter metus=metum|Propter con accusativo|Propter metum fugit.|Fuggì per paura.|La preposizione introduce la causa.
+ob causa=causam|Ob con accusativo|Ob eam causam mansit.|Rimase per quel motivo.|Eam concorda con causam.
+extra moenia|Extra con accusativo|Extra moenia habitant.|Abitano fuori dalle mura.|Moenia è neutro plurale.
+trans flumen|Trans con accusativo|Trans flumen castra sunt.|L’accampamento è al di là del fiume.|Flumen è un neutro.
+infra pons=pontem|Infra con accusativo|Infra pontem natat.|Nuota a valle del ponte.|Pontem dipende da infra.
+coram populus=populo|Coram con ablativo|Coram populo dixit.|Parlò davanti al popolo.|La persona o il gruppo presente è in ablativo.
+praeter tu=te nemo|Praeter con accusativo|Praeter te nemo venit.|Non viene nessuno tranne te.|Nemo basta a rendere la negazione latina.
+usque mare|Usque ad con accusativo|Usque ad mare ambulant.|Camminano fino al mare.|Ad introduce la meta.
+domus=domi maneo|Locativo|Domi maneo.|Resto a casa.|Con domus lo stato in luogo può essere espresso dal locativo.
+domus=domum redeo|Moto a luogo|Domum redeo.|Torno a casa.|Domum indica la destinazione senza preposizione.
+casa|Nominativo|Casa parva est.|La capanna è piccola.|Casa può indicare un’abitazione modesta.
+tempus fugio=fugit|Nominativo|Tempus fugit.|Il tempo fugge.|Tempus indica il tempo che passa.
+tempestas navis=naves|Nominativo|Tempestas naves quassat.|La tempesta scuote le navi.|Naves è l’oggetto, al plurale.
+utor=utitur gladius=gladio|Ablativo retto dal verbo|Miles gladio utitur.|Il soldato usa la spada.|Utor è deponente e regge l’ablativo. In italiano si usa l’oggetto diretto.
+fruor=fruimur pax=pace|Ablativo retto dal verbo|Pace fruimur.|Godiamo della pace.|Frui richiede qui l’ablativo.
+fungor=fungitur officium=officio|Ablativo retto dal verbo|Officio fungitur.|Svolge il suo compito.|Il verbo è deponente.
+vescor=vescuntur caro=carne|Ablativo retto dal verbo|Carne vescuntur.|Si nutrono di carne.|Carne è ablativo di caro.
+potior=potitur|Ablativo retto dal verbo|Urbe potitur.|Si impadronisce della città.|Con potior è frequente l’ablativo.
+credo tu=tibi|Dativo|Tibi credo.|Ti credo.|La persona a cui si presta fede è al dativo.
+pareo=parent lex=legibus civis=cives|Dativo|Cives legibus parent.|I cittadini obbediscono alle leggi.|Parent qui viene da pareo. Legibus è un dativo plurale.
+impero=imperat dux miles=militibus|Dativo|Dux militibus imperat.|Il comandante dà ordini ai soldati.|Militibus indica a chi è rivolto l’ordine.
+noceo=nocet ira|Dativo|Ira tibi nocet.|L’ira ti danneggia.|Tibi è dativo anche se in italiano usiamo un oggetto diretto.
+prosum=prodest studium|Dativo|Studium omnibus prodest.|Lo studio giova a tutti.|Omnibus indica chi trae beneficio.
+invideo frater=fratri|Dativo|Fratri invideo.|Invidio mio fratello.|La persona invidiata va al dativo.
+ignosco amicus=amico|Dativo|Amico ignosco.|Perdono l’amico.|Ignosco regge il dativo della persona perdonata.
+parco=parcit vinco=victis|Dativo|Dux victis parcit.|Il comandante risparmia i vinti.|Il participio victis indica le persone risparmiate.
+placeo=placet ego=mihi|Dativo|Liber mihi placet.|Il libro mi piace.|Il libro è il soggetto. Mihi indica chi prova piacere.
+sum=est ego=mihi|Dativo di possesso|Mihi liber est.|Ho un libro.|In italiano il dativo diventa soggetto di avere.
+doceo=docet magister puer=pueros grammatica=grammaticam|Doppio accusativo|Magister pueros grammaticam docet.|Il maestro insegna la grammatica ai ragazzi.|Pueros indica chi impara, grammaticam ciò che impara.
+peto auxilium|Accusativo e ab con ablativo|Auxilium a te peto.|Ti chiedo aiuto.|La cosa richiesta è in accusativo, la persona a cui si chiede è introdotta da a.
+memini pater=patris|Genitivo|Patris memini.|Mi ricordo di mio padre.|Memini ha forma di perfetto ma qui vale come presente.
+misereor pauper=pauperis|Genitivo|Pauperis misereor.|Ho pietà del povero.|Misereor può reggere il genitivo della persona.
+plenus=plenum aqua=aquae|Genitivo|Vas aquae plenum est.|Il vaso è pieno d’acqua.|Aquae dipende dall’aggettivo plenum.
+dignus laus=laude|Ablativo|Laude dignus est.|È degno di lode.|Laude completa il senso di dignus.
+dico2 puer=puerum venio=venire|Accusativo e infinito|Dico puerum venire.|Dico che il ragazzo viene.|Puerum è soggetto di venire. In italiano si introduce la frase con che.
+jubeo=iubet|Accusativo e infinito|Dux milites manere iubet.|Il comandante ordina ai soldati di restare.|Milites è il soggetto dell’infinito manere.
+ut disco|Finale con ut|Disco ut intellegam.|Studio per capire.|Ut introduce lo scopo. Il soggetto è lo stesso nelle due proposizioni.
+ne2 timeo|Verbo di timore|Timeo ne cadat.|Temo che cada.|Dopo un verbo di timore ne introduce ciò che si teme possa accadere.
+ne|Divieto|Ne dixeris!|Non dirlo!|Ne e il congiuntivo perfetto esprimono un divieto.
+qui2=qui|Pronome relativo|Puer qui currit frater meus est.|Il ragazzo che corre è mio fratello.|Qui è nominativo perché è il soggetto di currit.
+qui2=quem video|Pronome relativo|Puer quem video frater meus est.|Il ragazzo che vedo è mio fratello.|Quem è accusativo perché è l’oggetto di video.
+et tu ego|Coordinazione|Ego et tu amici sumus.|Io e te siamo amici.|I due soggetti richiedono il verbo al plurale.
+se speculum=speculo|Pronome riflessivo|Puella se in speculo videt.|La ragazza si vede allo specchio.|Se rinvia al soggetto puella.
+nec|Doppia coordinazione negativa|Nec ridet nec plorat.|Non ride e non piange.|La coppia nec … nec si rende con né … né.
+ac pater|Coordinazione|Pater ac mater adsunt.|Sono presenti il padre e la madre.|Ac unisce due soggetti.
+vos hic2|Pronome e avverbio|Vos hic manete.|Voi restate qui.|Vos è il soggetto dell’imperativo plurale.
+hic meus|Dimostrativo|Hic liber meus est.|Questo libro è mio.|Hic concorda con liber.
+ubi ibi|Correlazione|Ubi tu es, ibi sum.|Dove sei tu, lì sono io.|Ubi introduce il luogo richiamato da ibi.
+fio=fit|Costruzione passiva|Pons fit.|Si costruisce un ponte.|Fio può rendere il passivo di facio.
+eo roma=Romam|Moto a luogo|Romam eo.|Vado a Roma.|Il nome di città è all’accusativo senza preposizione.
+morior=moritur|Deponente|Omnis homo moritur.|Ogni uomo muore.|Moritur ha forma passiva e significato attivo.
+volo|Infinito|Discere volo.|Voglio imparare.|L’infinito completa volo.
+volo2=volat avis|Indicativo presente|Avis volat.|L’uccello vola.|Volat viene da volare, distinto da velle.
+porto=portat|Accusativo|Puer aquam portat.|Il ragazzo porta l’acqua.|Qui si tratta di trasportare qualcosa.
+liber2=libri|Genitivo singolare|Titulus libri brevis est.|Il titolo del libro è breve.|Libri completa titulus.
+liber2=libri mensa|Nominativo plurale|Libri in mensa sunt.|I libri sono sul tavolo.|Il verbo plurale aiuta a riconoscere il soggetto.
+malum|Neutro singolare|Bellum magnum malum est.|La guerra è un grande male.|La prima a di mălum è breve.
+malum2|Accusativo neutro|Puer malum edit.|Il ragazzo mangia una mela.|La prima a di mālum è lunga. Il verbo suggerisce il frutto.
+os|Neutro|Canis os tenet.|Il cane tiene un osso.|Il genitivo ossis permette di riconoscere il nome dell’osso.
+os2|Accusativo|Os aperit.|Apre la bocca.|Il genitivo è oris.
+mors=mortem|Accusativo|Mortem non timeo.|Non temo la morte.|Mortem è la cosa temuta.
+civitas|Nominativo|Civitas legibus regitur.|Lo Stato è governato dalle leggi.|Civitas indica la comunità politica.
+non|Negazione|Non omnes adsunt.|Non sono tutti presenti.|Non omnes esclude che siano presenti tutti. Nemo indicherebbe che non c’è nessuno.
+is=eam ille|Complemento oggetto|Ille eam videt.|Egli la vede.|Ille è il soggetto. Eam riprende una persona di genere femminile.
+quis=quid facio=facis|Interrogativa diretta|Quid facis?|Che cosa fai?|Quid è l’oggetto di facis.
+sed|Avversativa|Venire volo, sed non possum.|Voglio venire, ma non posso.|Sed introduce un contrasto.
+possum=potesne|Infinito|Potesne me adiuvare?|Puoi aiutarmi?|La particella interrogativa -ne si unisce a potes.
+ipse|Rafforzativo|Caesar ipse venit.|Viene Cesare in persona.|Ipse rafforza il soggetto.
+suus=suum|Possessivo riflessivo|Marcus suum librum legit.|Marco legge il proprio libro.|Il possessivo rimanda al soggetto della frase.
+res=res|Espressione|Res publica in periculo est.|Lo Stato è in pericolo.|Res publica si traduce come espressione unitaria.
+atque|Coordinazione|Milites atque equites procedunt.|Avanzano i soldati e i cavalieri.|Atque unisce i due soggetti.
+aut|Alternativa|Aut veni aut scribe.|O vieni o scrivi.|La ripetizione presenta due possibilità.
+magnus=magna|Concordanza|Magna cum cura scribit.|Scrive con grande cura.|Magna concorda con cura anche se cum è fra le due parole.
+facio=fecit|Espressione|Iter fecit.|Si mise in viaggio.|Con iter il verbo non richiede una traduzione letterale.
+quam marcus=Marcus titus=Titus|Comparazione|Marcus altior est quam Titus.|Marco è più alto di Tito.|Dopo quam il secondo termine ha lo stesso caso del primo.
+habeo|Accusativo|Duos libros habeo.|Ho due libri.|Libros è accusativo plurale.
+enim|Spiegazione|Manet, fessus enim est.|Rimane, infatti è stanco.|Enim di solito non apre la frase latina.
+homo=hominis|Genitivo|Vox hominis auditur.|Si sente la voce di un uomo.|Hominis specifica di chi è la voce.
+alius=alii|Distribuzione|Alii veniunt, alii discedunt.|Alcuni arrivano, altri se ne vanno.|La ripetizione separa due gruppi.
+animus=animo|Espressione|Bono animo esto.|Fatti coraggio.|L’ablativo indica una disposizione d’animo.
+neque|Coordinazione negativa|Neque scio neque quaero.|Non so e non chiedo.|La congiunzione si ripete.
+tamen|Contrasto|Fessus est, tamen laborat.|È stanco, eppure lavora.|Tamen introduce un fatto inatteso.
+quod|Causale|Gaudeo quod ades.|Sono felice perché sei qui.|Quod introduce il motivo della gioia.
+pars=partem|Genitivo partitivo|Partem exercitus misit.|Mandò una parte dell’esercito.|Exercitus è qui genitivo singolare.
+iter=itinere|Ablativo|In itinere amicum vidi.|Durante il viaggio vidi un amico.|La forma itinere permette di risalire al neutro iter.
+manus=manu|Ablativo di mezzo|Sua manu scripsit.|Scrisse di propria mano.|Manu è ablativo singolare della quarta declinazione.
+dies=die|Ablativo di tempo|Eodem die rediit.|Tornò quello stesso giorno.|Die risponde alla domanda quando.
+rex=regis|Genitivo|Filia regis adest.|È presente la figlia del re.|Regis dipende da filia.
+dux=duce|Ablativo assoluto nominale|Caesare duce vicimus.|Vincemmo sotto il comando di Cesare.|I due ablativi formano un’espressione autonoma senza participio.
+hostis=hostium|Genitivo plurale|Castra hostium videmus.|Vediamo l’accampamento dei nemici.|Hostium indica di chi è l’accampamento.
+miles=milites|Accusativo plurale|Dux milites vocat.|Il comandante chiama i soldati.|Vocat è singolare e concorda con dux.
+legio=legiones|Nominativo plurale|Legiones ad flumen perveniunt.|Le legioni giungono al fiume.|Il plurale perveniunt concorda con legiones.
+scribo=scripsi|Perfetto|Epistulam tibi scripsi.|Ti ho scritto una lettera.|Scripsi è perfetto. Tibi è dativo del destinatario.
+vinco=vici|Perfetto|Hostes vici.|Ho sconfitto i nemici.|Vici è qui il verbo, non il genitivo di vicus.
+duco=duxit|Espressione|Uxorem duxit.|Si sposò.|Uxorem ducere si usa per l’uomo che prende moglie.
+capio=ceperunt|Perfetto|Urbem ceperunt.|Conquistarono la città.|Con urbem il significato è conquistare.
+mitto=misit|Finale|Legatos misit ut pacem peterent.|Mandò ambasciatori a chiedere la pace.|Ut e il congiuntivo esprimono lo scopo.
+venio=veni|Perfetto|Heri veni.|Sono arrivato ieri.|Heri indica che veni va letto come perfetto.
+volo=velle|Infinito|Dicit se venire velle.|Dice di voler venire.|Se è il soggetto dell’infinitiva e rinvia a chi parla.
+amicus=amice salve=Salve|Vocativo|Salve, amice!|Salve, amico!|Amice è la persona a cui ci si rivolge.
+filius=fili|Vocativo|Audi me, fili!|Ascoltami, figlio mio!|Il vocativo singolare di filius è fili.
+bonus=boni|Aggettivo sostantivato|Boni pacem amant.|Gli onesti amano la pace.|Boni è maschile plurale sostantivato.
+bellum gero=gerunt romanus=Romani|Espressione|Romani bellum gerunt.|I Romani conducono una guerra.|Bellum è accusativo neutro.
+lex=legem|Accusativo|Legem legimus.|Leggiamo la legge.|Legem viene da lex, legimus da lego.
+inter sum=sunt|Complemento con inter|Inter amicos sunt.|Sono tra amici.|Amicos è accusativo plurale.
+ego=me|Accusativo|Me vocas?|Chiami me?|Me è la forma oggetto di ego.
+audio=audiunt|Accusativo|Pueri magistrum audiunt.|I ragazzi ascoltano il maestro.|Magistrum è la persona ascoltata.
+mare=mari|Ablativo|In mari natant.|Nuotano in mare.|L’ablativo di mare termina in -i.
+ideo quia pluo=pluit|Causa|Ideo manet quia pluit.|Rimane perché piove.|Ideo anticipa la spiegazione introdotta da quia.
+
+jam nunc|Avverbi di tempo|Iam adest, nunc loqui possumus.|È già qui, ora possiamo parlare.|Iam indica che l’arrivo è avvenuto. Nunc si riferisce al momento in cui si parla.
+tuus=tuam accipio=accepi|Possessivo e oggetto|Epistulam tuam accepi.|Ho ricevuto la tua lettera.|Tuam concorda con epistulam, accusativo singolare. Accepi è il perfetto di accipio.
+iste=istius verbum=verbis|Genitivo del dimostrativo|Istius verbis non credo.|Non credo alle parole di costui.|Istius indica chi ha pronunciato le parole. In italiano si può rendere con «di costui».
+nos=nobis noster=nostra|Dativo di possesso|Nobis est domus nostra.|Abbiamo una casa nostra.|Il possessore è in dativo. Nostra concorda con domus.
+unus=uni vir=viro fides=fidem|Dativo singolare|Uni viro fidem habeo.|Mi fido di un solo uomo.|Fidem habere regge il dativo della persona. Uni concorda con viro.
+quidem autem|Contrasto|Ego quidem maneo, tu autem discedis.|Io resto, tu invece te ne vai.|Quidem mette in rilievo ego. Autem contrappone i due soggetti.
+locus=loco pono=posuit|Stato in luogo|Castra loco idoneo posuit.|Pose l’accampamento in un luogo adatto.|Loco, determinato da idoneo, esprime il luogo anche senza in.
+nam nox|Spiegazione|Manemus, nam nox est.|Restiamo, perché è notte.|Nam introduce il motivo della decisione. Nox è nominativo.
+ita sic|Correlazione|Ut pater, ita filius. Sic saepe fit.|Tale il padre, tale il figlio. Così accade spesso.|Ut e ita stabiliscono un paragone. Sic riprende quanto precede.
+nullus=nullius auxilium=auxilio egeo|Genitivo e ablativo|Nullius auxilio egeo.|Non ho bisogno dell’aiuto di nessuno.|Nullius specifica di chi è l’aiuto. Egeo regge qui l’ablativo auxilio.
+deus=diis ago=agunt|Oggetto e destinatario|Diis gratias agunt.|Ringraziano gli dèi.|Gratias agere significa ringraziare. Diis è dativo plurale.
+tum deinde|Successione temporale|Tum surrexit, deinde locutus est.|Allora si alzò, poi parlò.|I due avverbi ordinano le azioni. Locutus est si rende con un verbo attivo.
+aliquis=aliquem quaero=quaerit|Pronome indefinito|Aliquem quaerit.|Cerca qualcuno.|Aliquem è l’oggetto della ricerca, all’accusativo singolare.
+nisi|Condizione negativa|Nisi festinas, sero venies.|Se non ti affretti, arriverai tardi.|Nisi introduce la condizione che impedirebbe il ritardo.
+corpus=corpore mens|Ablativo di stato in luogo|Mens sana in corpore sano sit.|Ci sia una mente sana in un corpo sano.|Sana concorda con mens. Sano concorda con corpore, ablativo dopo in.
+quoque idem=eandem fabula=fabulam|Posizione di quoque|Ego quoque eandem fabulam audivi.|Anch’io ho sentito la stessa storia.|Quoque si riferisce alla parola che lo precede. Eandem concorda con fabulam.
+puto|Accusativo e infinito|Puto eum verum dicere.|Penso che dica la verità.|Eum è il soggetto dell’infinito dicere. In italiano introduci la subordinata con che.
+omnis=omnes sequor=sequuntur|Deponente e accusativo|Omnes ducem sequuntur.|Tutti seguono il comandante.|Omnes è il soggetto plurale. Sequuntur ha significato attivo e regge ducem.
+at|Opposizione|Tu rides, at ego fleo.|Tu ridi, ma io piango.|At segnala il contrasto fra le due azioni.
+an vel|Domanda alternativa|Manes an abis? Vel nunc responde.|Resti o te ne vai? Rispondi anche subito.|An introduce la seconda possibilità. Vel davanti a nunc rafforza l’avverbio.
+vita ars|Predicato sottinteso|Vita brevis, ars longa.|La vita è breve, l’arte è lunga.|Le due proposizioni sottintendono est. Gli aggettivi concordano con i rispettivi soggetti.
+nihil scio|Neutro come oggetto|Nihil scio.|Non so nulla.|Nihil è l’oggetto di scio e basta a negare la frase latina.
+debeo reddo=reddere|Verbo servile|Pecuniam reddere debeo.|Devo restituire il denaro.|Debeo si costruisce con l’infinito. Pecuniam è l’oggetto di reddere.
+modo|Valore temporale|Modo venit.|È arrivato poco fa.|Con il perfetto venit, modo può indicare un passato recente.
+senatus consul=consulem voco=vocat|Soggetto e oggetto|Senatus consulem vocat.|Il senato convoca il console.|Senatus è nominativo singolare. Consulem è accusativo.
+virtus=virtute magis fortuna=fortuna|Mezzo e confronto|Virtute magis quam fortuna vicit.|Vinse più per il valore che per la fortuna.|I due ablativi indicano come ottenne la vittoria. Magis e quam introducono il confronto.
+arma terra|Luogo e oggetto|Arma in terra iacent.|Le armi giacciono a terra.|Arma è neutro plurale e concorda con iacent. In terra è uno stato in luogo.
+primus duo|Predicativo del soggetto|Duo fratres currunt. Marcus primus advenit.|Due fratelli corrono. Marco arriva per primo.|Duo concorda con fratres. Primus concorda con Marcus e precisa l’ordine di arrivo.
+quidam eques refero=rettulit|Indefinito e perfetto|Quidam eques nuntium rettulit.|Un cavaliere riferì la notizia.|Quidam introduce una persona non identificata. Rettulit è il perfetto di refero.
+consilium summus=summa paro=parat|Ablativo di modo|Summa cura consilium parat.|Prepara un piano con grandissima cura.|Summa concorda con cura. Consilium è l’oggetto neutro singolare.
+teneo=tenet imperium|Oggetto neutro|Consul imperium tenet.|Il console detiene il comando.|Il neutro imperium può essere nominativo o accusativo. Consul identifica il soggetto.
+judicium=iudicio ratio=rationem|Locuzione verbale|In iudicio rationem reddidit.|In tribunale rese conto del suo operato.|Rationem reddere si traduce come espressione unitaria. Iudicio indica dove avviene l’azione.
+dum saepe|Contemporaneità|Dum ambulat, saepe cantat.|Mentre cammina, canta spesso.|Dum introduce l’azione contemporanea. Saepe modifica cantat.
+genus=genere natura|Ablativo di limitazione|Genere nobilis erat, natura mitis.|Era nobile di nascita e mite per natura.|I due ablativi precisano sotto quale aspetto valgono gli aggettivi.
+quisque mos=more|Distributivo|Quisque suo more vivit.|Ognuno vive a modo suo.|Quisque è singolare. Suo rinvia al soggetto e concorda con more.
+ergo igitur|Conclusione|Tempus est. Ergo eamus. Quid igitur exspectas?|È ora. Dunque andiamo. Che cosa aspetti, allora?|Ergo introduce la conclusione. Igitur si trova spesso dopo la prima parola.
+itaque exercitus relinquo=reliquit|Conseguenza|Aqua deerat. Itaque exercitus castra reliquit.|Mancava l’acqua. Perciò l’esercito lasciò il campo.|Exercitus è nominativo singolare. Castra è accusativo plurale.
+modus=modum|Locuzione|Modum serva.|Mantieni la misura.|Modum è l’oggetto di serva, imperativo singolare.
+novus=novam provincia=provinciam|Concordanza|Novam provinciam accepit.|Ricevette una nuova provincia.|Novam e provinciam formano un solo gruppo all’accusativo.
+jus=ius|Infinito con un sostantivo|Ius est tacere.|È lecito tacere.|Tacere è il soggetto di ius est. Traduci l’espressione con una forma impersonale.
+annus=annos|Durata|Tres annos Romae mansit.|Rimase a Roma per tre anni.|Tres annos indica la durata. Romae indica il luogo.
+ullus=ullum|Indefinito in frase negativa|Non vidi ullum hominem.|Non ho visto nessuno.|In una frase negativa ullum può essere reso con nessuno.
+parvus=parvum beneficium|Neutro singolare|Parvum beneficium magnam gratiam parit.|Un piccolo favore genera grande riconoscenza.|Parvum beneficium è il soggetto. L’accusativo gratiam permette di distinguerlo dall’oggetto.
+gravis=grave scelus committo=commisit|Concordanza al neutro|Grave scelus commisit.|Commise un grave delitto.|Scelus è neutro. Grave è l’accusativo neutro dell’aggettivo gravis.
+honor=honore|Ablativo con dignus|Vir honore dignus est.|L’uomo è degno di onore.|Dignus si costruisce con l’ablativo, reso in italiano con di.
+caput oculus=oculos|Due complementi oggetto|Caput levat et oculos aperit.|Alza il capo e apre gli occhi.|Caput è accusativo singolare neutro. Oculos è accusativo plurale maschile.
+vivo=vivit amor=amore|Ablativo di causa|Spe et amore vivit.|Vive di speranza e di amore.|I due ablativi indicano ciò che sostiene la vita.
+vester=vestra spes|Possessivo|Spes vestra magna est.|La vostra speranza è grande.|Vestra concorda con spes, femminile singolare, anche se i possessori sono più di uno.
+miser=miseris soleo=solet|Dativo con subvenire|Miseris subvenire solet.|È solito soccorrere gli infelici.|Solet regge un infinito. Subvenire regge il dativo miseris.
+copia=copiae|Cambio di significato al plurale|Copiae ad urbem veniunt.|Le truppe arrivano nei pressi della città.|Con un verbo di movimento il plurale copiae può indicare le truppe.
+quisquam numquam|Negazione e indefinito|Numquam quisquam hoc dixit.|Nessuno ha mai detto questo.|Numquam trasforma il valore di quisquam. In italiano qui è naturale dire nessuno.
+victus=victu|Ablativo|De victu militum loquimur.|Parliamo del vitto dei soldati.|Victu viene dal nome di quarta declinazione victus. De regge l’ablativo e militum specifica di chi è il vitto.
+imperatum|Oggetto diretto|Miles imperatum facit.|Il soldato esegue l’ordine.|Imperatum è un sostantivo neutro. Qui indica ciò che il soldato esegue.
+nonne|Domanda diretta|Nonne me audis?|Non mi senti forse?|Chi parla si aspetta una risposta affermativa.
+quotiens|Frequenza|Quotiens ad urbem venis?|Quante volte vieni in città?|Quotiens chiede quante volte si ripete l’azione.
+totiens|Frequenza|Totiens hoc dixi!|L’ho detto tante volte!|Totiens precisa quante volte si è ripetuta l’azione.
+inquam=inquit|Discorso diretto|«Venio», inquit.|«Vengo», disse.|Inquit introduce le parole di chi parla. Nel racconto può rendersi con un passato italiano.
+ego=mecum|Compagnia|Amicus mecum ambulat.|Un amico cammina con me.|Mecum unisce me, ablativo di ego, alla preposizione cum.
+amo=amabat|Indicativo imperfetto|Puer libros amabat.|Il ragazzo amava i libri.|La terminazione -bat indica la terza persona singolare dell’imperfetto attivo. Libros è l’oggetto.
+sum=fuerant|Indicativo piuccheperfetto|Milites in castris fuerant.|I soldati erano stati nell’accampamento.|Il tema fu- e la terminazione -erant collocano il fatto prima di un altro momento passato.
+actum=acta|Neutro plurale|Acta senatus lego.|Leggo gli atti del senato.|Acta è il complemento oggetto. Senatus è il genitivo singolare di un nome della quarta declinazione.
+dictum|Neutro singolare|Dictum patris memini.|Ricordo il detto di mio padre.|Dictum indica una frase pronunciata. Patris precisa di chi è il detto.
+doctus|Concordanza|Vir doctus multos libros legit.|Un uomo colto legge molti libri.|Doctus concorda con vir al nominativo maschile singolare.
+factum|Neutro singolare|Hoc factum laudo.|Lodo questa azione.|Hoc concorda con factum. Entrambe le parole sono in accusativo neutro singolare.
+rectus=rectam|Concordanza|Viam rectam video.|Vedo la strada diritta.|Rectam concorda con viam al femminile accusativo singolare.
+alias|Avverbio di tempo|Alias te vidi.|Ti ho visto in un’altra occasione.|Qui alias precisa quando è avvenuto il fatto.
+utrum|Domanda doppia|Utrum manes an abis?|Rimani o te ne vai?|Utrum apre la prima alternativa e an introduce la seconda.
+lucius=Lucio|Dativo|Lucio librum do.|Do un libro a Lucio.|Lucio è il destinatario. Librum indica ciò che do.
+julia=Iulia|Soggetto|Iulia epistulam scribit.|Giulia scrive una lettera.|Iulia è al nominativo. Il verbo è alla terza persona singolare.
+tam|Intensità|Tam laetus est ut rideat.|È così felice che ride.|Tam davanti all’aggettivo anticipa una conseguenza espressa da ut e il congiuntivo.
+acceptus=accepta|Aggettivo con il dativo|Epistula mihi accepta est.|La lettera mi è gradita.|Accepta concorda con epistula. Mihi dice a chi è gradita.

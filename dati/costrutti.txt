@@ -1,0 +1,109 @@
+possum debeo soleo audeo conor coepio incipio desino|456|Infinito complementare|Cerca l’infinito che completa il verbo. Il soggetto resta lo stesso. Se l’infinito è transitivo, cerca anche l’oggetto dell’azione.
+volo nolo malo cupio opto|456|Chi compie l’azione desiderata?|Con lo stesso soggetto puoi trovare un semplice infinito. Con soggetti diversi controlla se c’è un accusativo che funge da soggetto dell’infinito.
+video audio sentio cerno|580|Una cosa o un fatto percepito?|Un accusativo da solo può essere l’oggetto percepito. Se segue un infinito, verifica se l’accusativo indica chi compie l’azione dell’infinito.
+puto existimo judico arbitror censeo|580|Esprimere un giudizio|Distingui il giudizio su un oggetto, con aggettivo concordato all’accusativo, dal giudizio su un fatto, con accusativo e infinito. Nel secondo caso prova la resa con «che».
+scio intellego cognosco invenio nosco|580|Il contenuto della conoscenza|Oltre all’oggetto diretto puoi trovare un’intera dichiarazione. In questo caso individua l’accusativo che fa da soggetto dell’infinito e traduci la dichiarazione con «che».
+nego|580|Negare una dichiarazione|La negazione è già nel verbo. In un’infinitiva prova a rendere nego con «dico che non» e controlla su quale azione ricade la negazione.
+aio inquam|205|Discorso diretto|Questi verbi hanno un paradigma incompleto. Possono interrompere la battuta di un personaggio. Separa le parole citate dal verbo che indica chi parla.
+fateor nuntio refero memoro|580|Riferire un fatto|Cerca se il contenuto è espresso da un nome in accusativo oppure da un’infinitiva. In quest’ultimo caso distingui il soggetto in accusativo dagli altri complementi.
+promitto spero|580|Un fatto atteso|Con un’infinitiva al futuro cerca il participio in -urus concordato con il soggetto in accusativo. Esse può essere sottinteso. In italiano puoi introdurre il fatto atteso con «che».
+ignoro dubito|574|La domanda indiretta|Se trovi un interrogativo come quid, quis, cur o unde seguito da un congiuntivo, delimita la domanda che dipende dal verbo. Non ogni accusativo vicino al verbo è il suo oggetto.
+jubeo veto sino prohibeo cogo|456|Persona e azione|Cerca prima la persona in accusativo e poi l’infinito dell’azione ordinata, vietata, permessa o imposta. In italiano controlla se la persona richiede la preposizione «a».
+facio efficio|568|Il risultato provocato|Quando il verbo significa «fare in modo», cerca ut con il congiuntivo. Se è espresso soltanto ciò che si produce, puoi trovare un oggetto diretto.
+oro precor postulo moneo|563|Il contenuto della richiesta|Distingui la persona a cui ci si rivolge dalla richiesta. Il contenuto può essere espresso con ut oppure, nella richiesta negativa, ne e il congiuntivo.
+permitto concedo|563|Permesso e destinatario|Il dativo può indicare a chi è concesso qualcosa. Per l’azione permessa cerca ut con il congiuntivo. Con un nome della cosa concessa cerca invece l’accusativo.
+timeo vereor metuo|564|Che cosa si teme?|Con il congiuntivo, ne introduce l’evento di cui si teme il verificarsi. Ut può esprimere il timore che qualcosa non avvenga. Prima di tradurre verifica anche la possibilità di un semplice oggetto.
+impedio|558|L’azione impedita|Cerca la persona o la cosa ostacolata in accusativo. Se segue quominus con il congiuntivo, prova a rendere la subordinata con «di» e l’infinito.
+adsum desum supersum prosum occurro insto irascor servio resisto pareo placeo noceo parco|367|Il dativo retto dal verbo|Individua la persona o cosa a cui è riferita l’azione. Il latino può usare il dativo anche quando il verbo italiano richiede un oggetto diretto o una preposizione diversa da «a».
+addo adicio adfero trado reddo offero ostendo praebeo tribuo impono infero restituo defero obicio propono aperio mitto remitto scribo|362|Due ruoli nella frase|Chiediti prima che cosa viene dato, comunicato o aggiunto. Cerca poi il dativo della persona o cosa che lo riceve. Con un luogo di destinazione puoi trovare invece una preposizione.
+eripio aufero detraho|381|Togliere qualcosa a qualcuno|La cosa sottratta va in accusativo. Il dativo può indicare la persona che subisce la perdita. Se trovi una preposizione di allontanamento, controlla il suo ablativo.
+careo|401|La cosa mancante|Cerca un ablativo senza preposizione per la cosa di cui il soggetto è privo. In italiano scegli tra «essere senza» e «mancare di».
+libero|401|Liberare da qualcosa|La persona liberata è l’oggetto in accusativo. La condizione da cui viene liberata si esprime spesso con l’ablativo.
+defendo|401|La persona difesa e il pericolo|Distingui l’accusativo di chi viene difeso da a o ab con ablativo per il pericolo da cui viene protetto.
+gaudeo doleo queror|404|Il motivo del sentimento|Cerca un ablativo o un gruppo con de e ablativo che precisi il motivo. Quando il verbo ha un oggetto diretto considera anche una resa come «lamentare qualcosa».
+consulo|367|Consultare o provvedere?|Con l’accusativo di persona può significare «chiedere consiglio a». Con il dativo può significare «provvedere agli interessi di». Il caso cambia la traduzione.
+juvo exspecto sequor diligo amo tueor laedo deleo interficio laudo commoveo terreo desidero contemno opprimo|387|La persona interessata|Cerca l’accusativo della persona o cosa su cui ricade l’azione. In particolare non dedurre il caso latino dalla preposizione richiesta dall’espressione italiana.
+accuso damno|352|La colpa|Distingui la persona in accusativo dal genitivo che specifica la colpa. Con una condanna cerca separatamente l’espressione della pena.
+aestimo|342|Il valore attribuito|Con un oggetto in accusativo, un genitivo come magni o parvi può indicare la stima, da rendere con «molto» o «poco».
+consto emo vendo liceo|417|Prezzo o valore|Quanti può chiedere «a quanto?» e tanti può rispondere «a tanto». Una somma determinata si trova normalmente in ablativo. Controlla se il contesto riguarda una compravendita.
+consisto sto sedeo jaceo maneo haereo versor lateo vivo laboro|426|Dove si svolge l’azione?|Se il luogo indica una posizione senza spostamento verso la meta, cerca in con l’ablativo. Per nomi di città e per domus controlla anche le forme di locativo.
+eo venio redeo pervenio accedo procedo contendo propero curro ruo revertor proficiscor tendo|427|Verso quale meta?|Ad con accusativo indica la meta o la vicinanza. In con accusativo può indicare l’ingresso. Per alcune città e per domum si usa l’accusativo semplice.
+exeo abeo recedo discedo absum fugio|426|Da dove?|Cerca a, ab, e, ex o de con ablativo per il punto di partenza. Con domo e alcuni nomi di città può bastare l’ablativo semplice.
+transeo subeo adeo intro|395|Un luogo come oggetto|Questi composti o verbi di movimento possono reggere direttamente il nome del luogo attraversato, raggiunto o in cui si entra. Prova anche una resa italiana con preposizione.
+duco adduco deduco traho pello revoco tollo dimitto veho|427|Chi si sposta e dove?|Distingui la persona o la cosa spostata, spesso in accusativo, dalla meta con ad o in e accusativo e dalla provenienza con preposizione e ablativo.
+confero comparo|413|I due termini di un confronto|Quando il verbo vale «confrontare», cerca il primo termine in accusativo e il secondo introdotto da cum con l’ablativo. In altri contesti il verbo può avere un senso diverso.
+pertineo|427|Ambito di riferimento|Ad con accusativo può indicare ciò a cui una cosa si riferisce. In questo uso prova a tradurre l’intero gruppo con «riguardare».
+fio|286|Diventare o essere fatto?|Un nome o aggettivo che descrive il nuovo stato del soggetto è in nominativo. In altri contesti fio può corrispondere al passivo di facio o significare «accadere».
+appello2 voco deligo2|393|Il nome o il ruolo attribuito|Con il significato di «chiamare» o «scegliere come», cerca due accusativi. Uno indica la persona e l’altro il nome o il ruolo che le viene attribuito.
+posco doceo|396|Persona e cosa in accusativo|La persona e la cosa possono comparire entrambe in accusativo. Per distinguerle considera chi riceve l’insegnamento o la richiesta.
+dono|362|La cosa donata|Si può donare una cosa in accusativo a qualcuno in dativo. In alternativa la persona è in accusativo e il dono in ablativo.
+accipio recipio capio sumo rapio colligo premo teneo retineo habeo possideo servo relinquo amitto perdo obtineo excipio|387|Identificare l’oggetto|Individua chi compie l’azione dalla desinenza del verbo. Cerca poi il nome in accusativo che risponde a «chi?» o «che cosa?». Se è neutro controlla la concordanza del verbo prima di scambiarlo per il soggetto.
+accido contingo|569|Un fatto che accade|Con la terza persona singolare, il dativo indica a chi capita il fatto. Ut con il congiuntivo può introdurre il fatto stesso.
+oporteo decet|207|Una costruzione senza soggetto personale|Il verbo resta alla terza persona singolare. La persona interessata può stare in accusativo e l’azione all’infinito.
+delecto fallo|387|Quando cambia il soggetto italiano|Cerca la persona in accusativo. Se traduci con «piacere» oppure «sfuggire», questa persona può diventare un complemento introdotto da «a».
+impero|367|A chi si comanda|La persona che riceve il comando sta in dativo. Distinguila dal contenuto dell’ordine.
+loquor pugno decerno statuo constituo|413|Interlocutore e argomento|Se trovi cum e ablativo considera la persona con cui si agisce. De con ablativo può indicare ciò di cui si discute o su cui si decide.
+misceo jungo|362|Unire due elementi|Individua l’oggetto in accusativo. L’altro elemento può essere indicato da un dativo o da cum con ablativo.
+experior patior|190|Un deponente transitivo|La terminazione sembra passiva, ma il soggetto prova o subisce un’esperienza. Cerca anche l’accusativo di ciò che viene sperimentato o sopportato.
+surgo nascor orior morior cado pereo cresco appareo|35|Il soggetto di un cambiamento|Individua chi nasce, compare, cresce, cade o scompare. In questo uso il verbo è intransitivo. Controlla la concordanza con il nominativo anche quando è posto dopo il verbo.
+ago gero|387|Espressioni con un nome|Prima di scegliere un significato guarda l’accusativo. Gratias agere si rende con «ringraziare», bellum gerere con «condurre una guerra». In queste espressioni traduci il gruppo nel suo insieme.
+pono colloco|426|Collocare in un luogo|Cerca l’oggetto in accusativo e il luogo in cui si trova dopo l’azione. La posizione risultante può essere espressa da in con ablativo.
+vinco supero praesto|409|Il termine superato|Se il verbo esprime superiorità, distingui la persona superata dalla qualità o dal mezzo che procura il vantaggio. Virtute, per esempio, può rendersi «per valore».
+valeo deficio|35|Chi ha o perde le forze?|Controlla il soggetto anche quando è posposto. Con vires al nominativo plurale la traduzione può essere «le forze vengono meno». Vale da solo può essere una formula di saluto.
+moveo verto converto jacto impello|426|Movimento e direzione|Distingui la cosa mossa, spesso in accusativo, dalla meta introdotta da ad o in con accusativo. Con il pronome se valuta una traduzione riflessiva.
+respondeo cedo|367|A chi è rivolta l’azione?|Cerca il dativo della persona a cui si risponde o si cede. Con cedo controlla anche se è espressa la cosa ceduta.
+lego disco recito cano fingo edo2 reperio profero|387|Il contenuto dell’azione|Quando il verbo riguarda un testo o un racconto, cerca l’accusativo di ciò che si legge, apprende, compone o rende pubblico.
+muto divido compono instituo rego instruo condo|387|L’oggetto e il suo contesto|Individua il nome in accusativo e traducilo insieme al verbo. Il significato può cambiare molto secondo che si tratti di persone, luoghi o cose astratte.
+convenio|426|Riunirsi o incontrare?|Con un soggetto plurale e un luogo considera «riunirsi». Con un accusativo di persona considera «incontrare qualcuno».
+exigo|401|Richiesta o durata?|Con un accusativo e ab più ablativo può indicare che si esige qualcosa da qualcuno. Se l’oggetto è un periodo di tempo, valuta «trascorrere».
+solvo probo colo occido desero omitto vito recuso suscipio repeto|387|La scelta della traduzione|Ricostruisci l’oggetto in accusativo prima di scegliere il significato. Se il soggetto è sottinteso ricavane il numero dal verbo.
+specto aspicio respicio miror|387|Chi guarda e che cosa vede?|La persona o la cosa osservata è spesso in accusativo. Miror si traduce all’attivo benché le sue desinenze siano passive.
+curo tempto|456|Nome o azione?|Un nome in accusativo può indicare l’oggetto della cura o del tentativo. Davanti a un infinito distingui l’azione da compiere dal suo oggetto.
+augeo sustineo contineo tego tango claudo adhibeo exerceo corrumpo|387|L’oggetto diretto|Cerca il nome in accusativo su cui ricade l’azione. Un pronome breve come me, te o nos può già svolgere questa funzione.
+committo|362|Affidare qualcosa|Nel senso di «affidare», cerca la cosa in accusativo e il destinatario in dativo. Con proelium il significato cambia e indica l’inizio dello scontro.
+erro moror labor incido|426|Spostamento o permanenza|Distingui in con accusativo, che può indicare l’ingresso o la situazione in cui si cade, da in con ablativo, che indica dove ci si trova. Controlla se il senso è figurato.
+frango caedo rumpo excito torqueo conficio|409|Oggetto e mezzo|Distingui l’accusativo di chi o che cosa subisce l’azione dall’ablativo dello strumento con cui viene compiuta.
+pateo pendeo|426|La posizione o la provenienza|Se è espresso un luogo, distingui dove si trova il soggetto da ciò da cui dipende o pende. Cerca de, e o ex con l’ablativo per la provenienza.
+conscribo|387|Persone o testo?|Con un accusativo di persone o di truppe valuta «arruolare». Con un testo come oggetto considera «scrivere» o «redigere».
+taceo fleo rideo|387|Uso assoluto e transitivo|Il verbo può bastare da solo. Quando ha un oggetto in accusativo prova anche «tacere qualcosa», «piangere qualcuno» o «deridere qualcuno», secondo il lemma.
+caveo|563|Precauzione e divieto|Cave con accusativo invita a guardarsi da qualcosa. Davanti al congiuntivo può introdurre un avvertimento, da rendere anche con «bada di non».
+spargo fundo2 effundo|426|Ciò che viene sparso|Cerca la cosa versata o sparsa all’accusativo. In con l’accusativo può indicare la superficie o il recipiente di destinazione.
+impleo|409|Contenitore e contenuto|Il recipiente può essere oggetto in accusativo e la sostanza che lo riempie può comparire all’ablativo. Al passivo il recipiente diventa soggetto.
+bibo gigno|387|Che cosa viene bevuto o prodotto?|Il nome della bevanda o di ciò che nasce è spesso oggetto in accusativo. Se è neutro può avere forma identica al nominativo.
+differo perfero|387|I composti di fero|Cerca l’oggetto. Differo con una decisione può significare «rimandare», perfero con un dolore «sopportare». Controlla anche se è indicata una destinazione.
+pecco|35|Chi sbaglia?|Il verbo si può usare senza oggetto espresso. Cerca prima la persona indicata dalla desinenza e poi le circostanze dell’errore.
+admoneo|351|Ricordare qualcosa a qualcuno|La persona avvertita può essere in accusativo. Cerca un genitivo per ciò che si ricorda, oppure de seguito da ablativo per l’argomento.
+excutio|401|Separazione|Cerca la cosa scossa o fatta cadere in accusativo. Un gruppo con e, ex o de e ablativo può precisare da dove viene tolta.
+ardeo|404|Senso proprio o figurato|Se trovi un sentimento in ablativo, considera il senso figurato «ardere di». Con un oggetto che brucia, verifica invece la lettura letterale.
+mereo|387|Ciò che si merita|La ricompensa o la pena può essere in accusativo. Con stipendia considera anche il senso di «prestare servizio».
+plenus avidus cupidus memoris|349|Il genitivo dopo l’aggettivo|Il genitivo può completare il significato dell’aggettivo indicando di che cosa si è pieni, desiderosi o memori. L’aggettivo concorda invece con il nome a cui si riferisce.
+similis par aptus gratus carus utilis|384|Il dativo dopo l’aggettivo|Cerca un dativo che indichi a chi o a che cosa si applica la qualità. Con aptus puoi trovare anche ad con accusativo per lo scopo.
+peto|387|Chiedere o dirigersi verso?|Con il nome di un luogo in accusativo considera «dirigersi verso». Con la cosa richiesta in accusativo cerca a o ab con ablativo per la persona a cui ci si rivolge.
+occupo|387|Il luogo occupato|Una città, un posto o una posizione possono essere oggetto diretto. Prima di tradurre un nome di luogo come complemento controlla se è l’accusativo richiesto dal verbo.
+agito|387|Movimento o pensiero?|Individua l’oggetto in accusativo. Con un oggetto concreto può significare «scuotere». Con un progetto o una questione può significare «esaminare».
+vaco|401|Essere libero da qualcosa|Con il significato di «essere privo o libero di qualcosa» cerca un ablativo. Con il dativo verifica invece il senso di «avere tempo per» o «dedicarsi a».
+amicus2|384|A chi è favorevole?|Come aggettivo, amicus può reggere un dativo della persona o del gruppo verso cui si manifesta amicizia. Distinguilo dal nome amicus, «amico».
+occido2|35|Cadere o tramontare|Quando il soggetto è il sole o un astro, prova «tramontare». In questo significato il verbo è intransitivo. Distinguilo da occido che regge l’accusativo della persona uccisa.
+volo2|426|Volare verso un luogo|Cerca il soggetto che si muove nell’aria. Volat viene da volare, mentre vult significa «vuole». Per la meta controlla ad o in con accusativo.
+edo|387|Mangiare|Con un alimento in accusativo considera «mangiare». Distingui questa voce da edo nel senso di «pubblicare» o «produrre».
+suspicio|387|Lo sguardo e la stima|Con un oggetto alto l’accusativo indica ciò che si guarda dal basso. Con una persona valuta il senso figurato «ammirare».
+incido2 accido2|387|Un taglio|La presenza di un oggetto diretto è un indizio per il significato di «tagliare». Distingui questi verbi dai corrispondenti composti di cado che indicano una caduta o un evento.
+appello|426|Spingere verso una meta|Individua ciò che viene spinto, spesso un’imbarcazione, e la meta con ad e l’accusativo. Appellit significa «spinge verso», appellat può significare «chiama».
+dico|362|La dedica|In questa voce il verbo significa «dedicare». L’oggetto consacrato è in accusativo e la divinità può essere in dativo. Dicat può anche appartenere al congiuntivo di dicere.
+lego2|362|Un lascito|Nel senso di «lasciare per testamento», cerca la cosa lasciata in accusativo e il beneficiario in dativo. Legat è qui indicativo presente di legare.
+multo|404|La pena|La persona punita è oggetto diretto e la pena può comparire all’ablativo. Multat è una forma verbale, distinta da multo usato come avverbio.
+furor2|190|Un verbo e un nome|Furatur è una forma deponente con significato attivo. Può avere in accusativo la cosa sottratta. Furor può invece essere un nome che significa «furore».
+circa intra erga prope|220|L’accusativo dopo la preposizione|Cerca il nome in accusativo e le parole che concordano con esso. In italiano la preposizione può cambiare in base al contesto.
+prope|221|Distanza o approssimazione|Con un luogo prope può significare «vicino a». Con un numero o davanti a un aggettivo può valere «quasi».
+intra|221|Un limite di spazio o tempo|Con un luogo traduci spesso «dentro». Con una durata considera «entro». Distingui la preposizione dall’imperativo di intro.
+circa|221|Luogo o quantità|Davanti a un luogo prova «intorno a». Con un numero o un’indicazione di tempo può esprimere approssimazione.
+erga|221|Un atteggiamento verso qualcuno|L’accusativo dopo erga indica a chi è rivolto un sentimento o un comportamento.
+intersum|370|Partecipare a qualcosa|Con il dativo dell’evento, intersum significa «prendere parte a». La forma interest può anche avere valore impersonale e significare «importa».
+insum|370|Che cosa si trova dentro?|Con insum il soggetto indica ciò che si trova in qualcos’altro. Il contenitore può essere espresso dal dativo oppure da in con l’ablativo.
+ineo|387|Intraprendere un’azione|Con un oggetto astratto, come consilium, cerca una resa idiomatica. Consilium inire può significare «prendere una decisione» o «fare un piano».
+introeo|426|L’ingresso in un luogo|Cerca la destinazione. Con in e l’accusativo il complemento indica il luogo in cui si entra.
+ambo|134|Un insieme di due|Ambo indica entrambi i membri di una coppia. Al nominativo il femminile è ambae. Al dativo e ablativo confronta ambobus e ambabus.
+bini|137|Due per ciascuno|Il distributivo indica la quantità assegnata a ciascun destinatario. Concorda con ciò che viene distribuito.
+trecenti quingenti octingenti|134|Centinaia e concordanza|Questi numerali concordano al plurale con il nome. Al nominativo confronta la terminazione maschile in -i, femminile in -ae e neutra in -a.
+jussus|LS-iussu|Per ordine di chi?|Nell’espressione iussu regis, l’ablativo iussu indica l’ordine e il genitivo regis ne precisa l’autore. Distinguilo dal participio di iubeo.
+acer2|38|Il nome dell’albero|Il neutro ăcer ha il genitivo aceris. L’aggettivo ācer ha invece il genitivo acris e al neutro fa acre.

@@ -1,0 +1,244 @@
+{
+  "nessuno": {
+    "word": "nessuno",
+    "origin": "Dal latino ne ipse unus, con il senso di «neppure uno». La negazione ne si unisce a ipse, che rafforza l’espressione, e a unus, «uno». La parola è documentata in italiano già nel Duecento.",
+    "senses": [
+      {
+        "label": "Pronome indefinito",
+        "text": "Esclude tutte le persone di cui si parla. Con un partitivo indica che nemmeno un membro del gruppo soddisfa la condizione.",
+        "example": "Nessuno di noi conosce la strada."
+      },
+      {
+        "label": "Aggettivo indefinito",
+        "text": "Accompagna un nome singolare ed esclude ogni persona o cosa della categoria indicata. Può anche rafforzare una negazione.",
+        "example": "Non ho nessun dubbio sulla risposta."
+      },
+      {
+        "label": "Uso interrogativo",
+        "text": "In alcune domande può valere «qualcuno», soprattutto quando si dubita che la risposta sia positiva.",
+        "example": "Si è fatto vivo nessuno?"
+      },
+      {
+        "label": "Sostantivo maschile",
+        "text": "Con l’articolo indica, spesso con disprezzo, una persona considerata priva di importanza.",
+        "example": "All’inizio della carriera si sentiva un nessuno."
+      }
+    ],
+    "notes": [
+      "Forme · nes-sù-no. Come aggettivo segue il modello di uno. Si scrive nessun amico, nessuno studente, nessuna ragazza e nessun’amica. L’apostrofo distingue il femminile davanti a vocale.",
+      "Negazione · Prima del verbo basta nessuno («Nessuno risponde»). Dopo il verbo di norma si aggiunge non («Non risponde nessuno»).",
+      "Dal latino · Nemo venit significa «Nessuno viene». In Neminem video, «Non vedo nessuno», il pronome è all’accusativo. Con un nome si usa spesso nullus, come in Nullus amicus venit, «Nessun amico viene»."
+    ],
+    "wiki": false,
+    "url": "https://dizionario.internazionale.it/parola/nessuno"
+  },
+  "si": {
+    "word": "si",
+    "origin": "Il pronome deriva dal latino sē. È la forma atona del riflessivo di terza persona.",
+    "senses": [
+      {
+        "label": "Pronome",
+        "text": "Rimanda al soggetto del verbo. Può indicare anche reciprocità.",
+        "example": "Marco si lava. I due amici si salutano."
+      },
+      {
+        "label": "Particella",
+        "text": "Si usa anche nelle costruzioni impersonali e passivanti.",
+        "example": "Qui si mangia bene. Si vendono libri."
+      },
+      {
+        "label": "Sostantivo",
+        "text": "In musica, settima nota della scala di do maggiore.",
+        "example": "Il brano termina su un si.",
+        "origin": "Il nome della nota deriva dalle iniziali di Sancte Johannes, parole dell’inno a san Giovanni.",
+        "url": "https://www.treccani.it/vocabolario/si2/"
+      }
+    ],
+    "notes": [
+      "Nel latino Marcus se lavat, se è il pronome che in italiano rendiamo con «si». Per rispondere affermativamente si scrive invece «sì»."
+    ],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/si1/"
+  },
+  "se": {
+    "word": "se",
+    "origin": "La congiunzione risale al latino tardo se(d), dall’incontro di sī e quid.",
+    "senses": [
+      {
+        "label": "Congiunzione",
+        "text": "Introduce la condizione da cui dipende un fatto.",
+        "example": "Se piove, resto a casa."
+      },
+      {
+        "label": "Congiunzione",
+        "text": "Introduce una domanda indiretta.",
+        "example": "Non so se verrà."
+      },
+      {
+        "label": "Pronome",
+        "text": "Forma che si usa al posto di «si» davanti a un altro pronome atono o a «ne».",
+        "example": "Se ne va in silenzio.",
+        "origin": "Il pronome risale al latino sē.",
+        "url": "https://www.treccani.it/vocabolario/se3/"
+      }
+    ],
+    "notes": [
+      "Il latino si introduce spesso una condizione. In italiano il pronome tonico richiede invece l’accento, come in «pensa a sé»."
+    ],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/se2/"
+  },
+  "sé": {
+    "word": "sé",
+    "origin": "Dal pronome riflessivo latino sē.",
+    "senses": [
+      {
+        "label": "Pronome",
+        "text": "Forma tonica del riflessivo di terza persona. Rimanda al soggetto e si usa spesso dopo una preposizione.",
+        "example": "Giulia tiene il libro con sé."
+      },
+      {
+        "label": "Sostantivo",
+        "text": "La propria identità, in particolare nella riflessione psicologica.",
+        "example": "La conoscenza del sé."
+      }
+    ],
+    "notes": [
+      "Secum si traduce «con sé». Davanti al verbo si usa spesso «si», senza accento."
+    ],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/se/"
+  },
+  "sì": {
+    "word": "sì",
+    "origin": "Dal latino sīc, «così».",
+    "senses": [
+      {
+        "label": "Avverbio",
+        "text": "Esprime una risposta affermativa o un consenso.",
+        "example": "Hai capito? Sì, ho capito."
+      },
+      {
+        "label": "Sostantivo",
+        "text": "Una risposta affermativa, un assenso.",
+        "example": "Aspetto il tuo sì."
+      }
+    ],
+    "notes": [
+      "In latino si può rispondere con ita, ita vero oppure ripetendo il verbo della domanda. La scelta dipende dal contesto."
+    ],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/si/"
+  },
+  "questore": {
+    "word": "questore",
+    "origin": "Dal latino quaestor, genitivo quaestoris, della famiglia di quaerere, «cercare, indagare».",
+    "senses": [
+      {
+        "label": "Sostantivo",
+        "text": "Nella Roma antica, magistrato che si occupava in particolare delle finanze pubbliche.",
+        "example": "Il questore amministrava il denaro pubblico."
+      },
+      {
+        "label": "Sostantivo",
+        "text": "Oggi in Italia, funzionario che dirige una questura.",
+        "example": "Il questore ha incontrato il sindaco."
+      }
+    ],
+    "notes": [
+      "Nel tradurre un testo romano, considera la magistratura antica. Quaestorem è accusativo singolare."
+    ],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/questore/"
+  },
+  "alquanto": {
+    "word": "alquanto",
+    "origin": "Dal latino aliquantus per l’aggettivo e dalle forme aliquantum e aliquanto per l’avverbio.",
+    "senses": [
+      {
+        "label": "Avverbio",
+        "text": "Indica una misura imprecisata, da «un poco» a «piuttosto» secondo il contesto.",
+        "example": "La salita è alquanto ripida."
+      },
+      {
+        "label": "Aggettivo",
+        "text": "Indica una quantità limitata. Concorda con il nome a cui si riferisce.",
+        "example": "Trascorsero alquanti giorni."
+      }
+    ],
+    "notes": [],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/alquanto/"
+  },
+  "sradicare": {
+    "word": "sradicare",
+    "origin": "Dal latino exradicare, formato con ex, «fuori», e radix, «radice».",
+    "senses": [
+      {
+        "label": "Verbo",
+        "text": "Togliere una pianta dal terreno insieme alle radici.",
+        "example": "La piena ha sradicato due salici."
+      },
+      {
+        "label": "Verbo · figurato",
+        "text": "Far sparire qualcosa di profondamente radicato.",
+        "example": "È difficile sradicare un pregiudizio."
+      }
+    ],
+    "notes": [],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/sradicare/"
+  },
+  "vitreo": {
+    "word": "vitreo",
+    "origin": "Dal latino vitreus, che deriva da vitrum, «vetro».",
+    "senses": [
+      {
+        "label": "Aggettivo",
+        "text": "Fatto di vetro o simile al vetro per lucentezza e trasparenza.",
+        "example": "Sul mosaico brillano le tessere di pasta vitrea."
+      },
+      {
+        "label": "Aggettivo · figurato",
+        "text": "Detto di uno sguardo fisso e privo di espressione.",
+        "example": "Mi rispose con uno sguardo vitreo."
+      }
+    ],
+    "notes": [],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/vitreo/"
+  },
+  "prole": {
+    "word": "prole",
+    "origin": "Dal latino proles, «discendenza».",
+    "senses": [
+      {
+        "label": "Sostantivo",
+        "text": "Nome collettivo femminile che indica i figli di una persona o i piccoli di un animale.",
+        "example": "Gli uccelli proteggono la prole."
+      }
+    ],
+    "notes": [],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/prole/"
+  },
+  "gravido": {
+    "word": "gravido",
+    "origin": "Dal latino gravidus, della famiglia di gravis, «pesante».",
+    "senses": [
+      {
+        "label": "Aggettivo",
+        "text": "Al femminile, indica una donna o una femmina di mammifero in gravidanza.",
+        "example": "La cavalla è gravida."
+      },
+      {
+        "label": "Aggettivo · figurato",
+        "text": "Che porta in sé qualcosa che sta per manifestarsi. Spesso regge «di».",
+        "example": "Il cielo era gravido di pioggia."
+      }
+    ],
+    "notes": [],
+    "wiki": false,
+    "url": "https://www.treccani.it/vocabolario/gravido/"
+  }
+}

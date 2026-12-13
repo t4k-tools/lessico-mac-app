@@ -1,0 +1,368 @@
+liceo=licent|Quanti haec licent?|Quanto costano queste cose?|Quanti è un genitivo di prezzo.
+tantum|Tantum aqua restat.|Rimane soltanto acqua.|Tantum limita il significato della frase.
+praesto=praestat longe|Virtute longe praestat.|È di gran lunga superiore per valore.|Virtute è un ablativo di limitazione.
+appello2=appellant princeps3=principem|Eum principem appellant.|Lo chiamano principe.|Eum e principem sono entrambi accusativi.
+colo=colit rusticus ager=agrum|Rusticus agrum colit.|Il contadino coltiva il campo.|Con agrum il verbo indica la coltivazione.
+accido=accidit forte|Forte accidit ut adesset.|Per caso avvenne che fosse presente.|Dopo accidit segue qui una proposizione con ut.
+occido=occidit latro=latronem|Latronem occidit.|Uccide il brigante.|L’accusativo indica la vittima.
+occido2=occidit sol|Sol occidit.|Il sole tramonta.|Il soggetto e l’assenza di oggetto aiutano a distinguere il verbo da occidere nel senso di uccidere.
+adeo=adit amica regia=regiam|Amica regiam adit.|L’amica si reca alla reggia.|Il verbo composto indica moto verso un luogo.
+condo=condit civitas=civitatem|Civitatem condit.|Fonda una comunità.|Civitatem è oggetto diretto.
+edo2=edit publice|Librum publice edit.|Pubblica un libro.|Con librum, edere può indicare la pubblicazione.
+incido=incidit subito|Subito in insidias incidit.|Cade improvvisamente in un’imboscata.|In introduce la situazione in cui si viene a trovarsi.
+excito=excitat infans=infantem|Clamor infantem excitat.|Il grido sveglia il bambino.|Infantem è un accusativo singolare.
+orior=oritur aer=aere|Sol oritur, aves in aere volant.|Sorge il sole, gli uccelli volano in aria.|Oritur è una forma deponente.
+vito=vita incommodum|Vita hoc incommodum!|Evita questo inconveniente!|Vita qui è un imperativo.
+labor=labitur lente|Navis lente labitur.|La nave scivola lentamente.|Labitur è un deponente. Il sostantivo labor significa fatica.
+consumo=consumit multum|Multum temporis consumit.|Impiega molto tempo.|Temporis è genitivo partitivo.
+jacio=iaciunt alte pila=Pilam|Pilam alte iaciunt.|Lanciano la palla in alto.|La i iniziale può essere scritta anche j.
+certo=certant strenue|Athletae strenue certant.|Gli atleti gareggiano con vigore.|Strenue descrive il modo dell’azione.
+turbo=turbat somnus=somnum|Clamor somnum turbat.|Il rumore disturba il sonno.|Somnum è accusativo.
+induco=inducit socius2=socios|Socios in urbem inducit.|Conduce gli alleati in città.|Socios indica chi viene condotto, in urbem la meta.
+educo2=educit hiberna=hibernis|Ex hibernis copias educit.|Conduce le truppe fuori dagli accampamenti invernali.|Ex con ablativo indica la provenienza.
+sero2=serit mature|Frumentum mature serit.|Semina il grano per tempo.|Il contesto agricolo orienta verso seminare.
+indico2=indicat clare|Signum viam clare indicat.|Il segnale indica chiaramente la strada.|Viam è oggetto.
+mereor=meretur merito|Merito laudem meretur.|Merita a buon diritto la lode.|Merito è un avverbio, meretur un verbo deponente.
+praedico=praedicat ample|Virtutes eius ample praedicat.|Celebra ampiamente le sue virtù.|Qui praedicat è della prima coniugazione.
+verso=versat diu|Rem diu animo versat.|Riflette a lungo sulla questione.|Animo versare suggerisce il senso figurato di esaminare.
+excido=excidit manus=manu|Gladius e manu excidit.|La spada cade di mano.|E con ablativo indica da dove cade.
+adtollo=adtollit frons2=frontem|Frontem adtollit.|Alza la fronte.|Adtollit si scrive anche attollit.
+confugio=confugit tuto|Ad amicos tuto confugit.|Si rifugia al sicuro presso gli amici.|Ad introduce la destinazione.
+capto=captat cupide|Cupide laudem captat.|Cerca avidamente la lode.|Captare indica un tentativo insistente.
+meditor=meditatur oratio=orationem|Orationem meditatur.|Prepara un discorso.|La forma passiva ha valore attivo.
+indo=indit parens2|Parens puero nomen indit.|Il genitore dà un nome al bambino.|Il nome è in accusativo e il destinatario in dativo.
+edo=edit modice|Panem modice edit.|Mangia pane con moderazione.|Panem chiarisce il significato di edit.
+effero=effert foris=fores|Corpus per fores effert.|Porta fuori il corpo attraverso la porta.|Per regge l’accusativo plurale fores.
+adtingo=adtingit latus|Manu latus adtingit.|Tocca il fianco con la mano.|Manu è ablativo di mezzo.
+operio=operit lectus=lectum|Lectum veste operit.|Copre il letto con un telo.|Veste indica il mezzo.
+suspicio=suspicit altus=altos|Altos montes suspicit.|Alza lo sguardo verso gli alti monti.|Altos concorda con montes.
+relego2=relegat exilium|Tyrannus civem in exilium relegat.|Il tiranno manda un cittadino in esilio.|In con accusativo indica la destinazione.
+indico=indicit inimicus2=inimicis|Bellum inimicis indicit.|Dichiara guerra ai nemici.|Inimicis è dativo. Indicit viene da indicere.
+disicio=disicit late|Ventus folia late disicit.|Il vento sparge le foglie tutt’intorno.|Late indica l’estensione.
+vulgo=vulgat secretum|Secretum vulgat.|Divulga un segreto.|Secretum è un sostantivo neutro.
+extorqueo=extorquet|Verum ei extorquet.|Gli strappa la verità.|Ei indica la persona a cui si strappa qualcosa.
+adorior=adoritur incaute|Incaute hostes adoritur.|Affronta i nemici senza prudenza.|Hostes è l’oggetto del deponente.
+rescindo=rescindunt pons=pontem|Milites pontem rescindunt.|I soldati distruggono il ponte.|Pontem è accusativo.
+praedico2=praedicit vere|Vere futura praedicit.|Predice correttamente il futuro.|Futura è un neutro plurale sostantivato.
+incido2=incidit nomen|Nomen in lapide incidit.|Incide il nome sulla pietra.|Qui il verbo ha un oggetto, nomen.
+intercipio=intercipiunt littera=litteras|Hostes litteras intercipiunt.|I nemici intercettano la lettera.|Litterae al plurale può indicare un solo messaggio.
+subtraho=subtrahit periculum=periculo|Puerum periculo subtrahit.|Sottrae il ragazzo al pericolo.|Periculo è dativo.
+commodo=commodat vicinus=vicino|Librum vicino commodat.|Presta il libro al vicino.|Vicino è il destinatario.
+diluo=diluit liquor=liquorem|Liquorem aqua diluit.|Diluisce il liquido con acqua.|Aqua è ablativo di mezzo.
+lacrimo=lacrimat raro|Raro lacrimat.|Piange raramente.|Raro modifica il verbo.
+exto=extat monimentum|Monimentum adhuc extat.|Il monumento esiste ancora.|Extat è una grafia di exstat.
+devincio=devincit benivolentia=benivolentiam|Benivolentiam civium sibi devincit.|Si assicura la benevolenza dei cittadini.|Civium è genitivo plurale.
+patefacio=patefacit arcanum|Arcanum amicis patefacit.|Rivela un segreto agli amici.|Amicis è il destinatario.
+cito2=citat judex testis=testem|Iudex testem citat.|Il giudice convoca il testimone.|Testem è accusativo.
+exorior=exoritur suspicio2|Suspicio exoritur.|Sorge un sospetto.|Suspicio è qui un sostantivo.
+sector2=sectatur fera=feras|Venator feras sectatur.|Il cacciatore insegue le belve.|Feras è plurale accusativo.
+contero=conterit solum|Pedibus solum conterit.|Calpesta il suolo con i piedi.|Pedibus indica il mezzo.
+appello=appellit cumba=cumbam|Cumbam ad ripam appellit.|Fa approdare la barca alla riva.|Appellit viene da appellere, distinto da appellare.
+exagito=exagitat furor|Furor animum exagitat.|La follia tormenta l’animo.|Il nominativo furor indica ciò che agisce.
+continuo=continuat labor2=laborem|Laborem continuat.|Prosegue il lavoro.|Laborem è l’oggetto.
+infringo=infringit vis=vires|Morbus vires infringit.|La malattia indebolisce le forze.|Vires è il plurale di vis.
+ungo=ungit artus2=artus|Artus oleo ungit.|Unge le membra con olio.|Oleo è ablativo di mezzo.
+discurro=discurrunt cito|Pueri cito discurrunt.|I ragazzi corrono rapidamente in varie direzioni.|Cito qui è avverbio.
+publico=publicat tyrannus|Tyrannus bona civium publicat.|Il tiranno confisca i beni dei cittadini.|Bona indica i beni.
+sacro=sacrat dea=deae|Templum deae sacrat.|Consacra un tempio alla dea.|Deae indica la destinataria.
+constringo=constringit rea=ream|Ream vinculis constringit.|Lega l’imputata con catene.|Vinculis è ablativo di mezzo.
+elido=elidit vox=vocem|Timor vocem elidit.|La paura soffoca la voce.|Vocem è ciò che viene soffocato.
+dico=dicat divus2=divo ara=Aram|Aram divo dicat.|Dedica un altare al dio.|Dicat può essere il presente di dicare. Il contesto è votivo.
+educo=educat liberi=liberos|Liberos bene educat.|Educa bene i figli.|Educat indica l’educazione, educit il condurre fuori.
+coorior=cooritur turbo2|Turbo repente cooritur.|Si leva all’improvviso un turbine.|Turbo è nominativo.
+exedo=exedit ferrum rubigo=Robigo|Robigo ferrum exedit.|La ruggine corrode il ferro.|Il verbo ha senso figurato.
+occulo=occulit frons=fronde|Avis nidos fronde occulit.|L’uccello nasconde i nidi tra le fronde.|Fronde viene da frons, frondis.
+criminor=criminatur falso|Eum falso criminatur.|Lo accusa falsamente.|Eum è accusativo.
+extruo=extruit tugurium|Tugurium extruit.|Costruisce una capanna.|Extruit è una variante di exstruit.
+partior=partitur aeque|Praedam aeque partitur.|Divide il bottino in parti uguali.|Il verbo è deponente.
+latro2=latrat foris2|Canis foris latrat.|Il cane abbaia fuori.|Foris è avverbio di luogo.
+conflo=conflat aes|Aes igne conflat.|Fonde il bronzo con il fuoco.|Igne è ablativo di mezzo.
+meo=meat|Flumen per medium campum meat.|Il fiume scorre in mezzo alla pianura.|Medium concorda con campum.
+lego2=legat pecunia=pecuniam|Pecuniam filio legat.|Lascia in eredità del denaro al figlio.|Filio è dativo. Legat qui viene da legare.
+adversor=adversatur tutor=tutori|Tutori adversatur.|Si oppone al tutore.|Adversor regge il dativo.
+interrumpo=interrumpit contio=contionem|Clamor contionem interrumpit.|Il clamore interrompe l’assemblea.|Contionem è accusativo.
+multo=multat severe|Iudex reum severe multat.|Il giudice punisce severamente l’imputato.|Multat è un verbo.
+contamino=contaminat inpurus=inpura|Aqua inpura fontem contaminat.|L’acqua impura contamina la fonte.|Inpura concorda con aqua.
+emetior=emetitur altum|Nauta altum emetitur.|Il marinaio percorre il mare aperto.|Altum è un aggettivo sostantivato.
+erudio=erudit sedulo|Magister pueros sedulo erudit.|Il maestro istruisce con cura i ragazzi.|Pueros è accusativo plurale.
+tutor2=tutatur pecus|Pastor pecus tutatur.|Il pastore protegge il bestiame.|Pecus è un neutro singolare collettivo.
+dirigo=dirigit recta|Navem recta ad portum dirigit.|Dirige la nave dritta verso il porto.|Recta qui è avverbio.
+fluito=fluitat truncus2|Truncus in aqua fluitat.|Un tronco galleggia nell’acqua.|In aqua indica stato in luogo.
+accommodo=accommodat commode|Vela ventis commode accommodat.|Adatta opportunamente le vele ai venti.|Ventis è dativo.
+eveho=evehit fenum|Plaustro fenum evehit.|Trasporta via il fieno con un carro.|Plaustro indica il mezzo.
+patro=patrat facinus|Facinus patrat.|Commette un misfatto.|Il significato dipende dall’oggetto.
+recido2=recidit|In morbum recidit.|Ricade nella malattia.|In con accusativo indica il ritorno a una condizione.
+epulor=epulantur una|Amici una epulantur.|Gli amici banchettano insieme.|Una qui è un avverbio.
+detrudo=detrudit profundum|Saxum in profundum detrudit.|Spinge il masso nell’abisso.|Profundum è un neutro sostantivato.
+deveho=devehunt|Frumentum navibus devehunt.|Trasportano il grano con le navi.|Navibus indica il mezzo.
+excindo=excindunt|Urbem excindunt.|Radono al suolo la città.|Urbem è l’oggetto.
+consterno2=consternunt via=viam|Viam lapidibus consternunt.|Lastricano la strada di pietre.|Lapidibus è ablativo plurale.
+detorqueo=detorquet sinistra=sinistram|Iter ad sinistram detorquet.|Devia il cammino a sinistra.|Ad con accusativo indica la direzione.
+oborior=oboriuntur lacrima=lacrimae|Lacrimae oboriuntur.|Spuntano le lacrime.|Il verbo concorda con lacrimae.
+osculor=osculatur blande|Mater filium blande osculatur.|La madre bacia teneramente il figlio.|Il deponente regge qui l’accusativo.
+adluo=adluit|Mare litus adluit.|Il mare bagna la costa.|Mare è il soggetto e litus l’oggetto.
+aestumo=aestumat plus2|Virtutem plus quam aurum aestumat.|Stima la virtù più dell’oro.|Plus quam introduce il confronto.
+recido=recidit|Ramos recidit.|Taglia i rami.|L’oggetto ramos chiarisce il senso di tagliare.
+exero=exerit|Caput ex aqua exerit.|Tira fuori la testa dall’acqua.|Ex indica provenienza.
+gravor=gravatur|Respondere gravatur.|È riluttante a rispondere.|Qui gravor è deponente e regge un infinito.
+senectus=senectute|De senectute scribit.|Scrive sulla vecchiaia.|De introduce l’argomento.
+intorqueo=intorquet|Telum in hostem intorquet.|Scaglia un dardo contro il nemico.|In con accusativo indica il bersaglio.
+despondeo=despondet|Filiam amico despondet.|Promette la figlia in sposa a un amico.|Amico è dativo.
+retorqueo=retorquet|Oculos retro retorquet.|Volge indietro gli occhi.|Oculos è un plurale accusativo.
+dedignor=dedignatur|Servire dedignatur.|Disdegna di servire.|L’infinito completa il verbo.
+excolo=excolit studiose|Agrum studiose excolit.|Coltiva il campo con cura.|Studiose descrive il modo.
+obverto=obvertit|Vultum soli obvertit.|Rivolge il viso al sole.|Soli è dativo di sol.
+orbo=orbat|Bellum pueros patribus orbat.|La guerra priva i bambini dei padri.|Patribus è ablativo di privazione.
+amicio=amicit|Puerum pallio amicit.|Avvolge il bambino in un mantello.|Pallio è ablativo.
+assero=asserit|Servum in libertatem asserit.|Rivendica la libertà dello schiavo.|L’espressione appartiene al linguaggio giuridico.
+astruo=astruit|Domui porticum astruit.|Aggiunge un portico alla casa.|Domui è dativo.
+exilio=exilit|E lecto exilit.|Balza giù dal letto.|E regge l’ablativo.
+respergo=respergit|Viam aqua respergit.|Spruzza d’acqua la strada.|Aqua è un ablativo singolare.
+revereor=reveretur|Senes reveretur.|Rispetta gli anziani.|Senes è l’oggetto del verbo deponente.
+adtraho=adtrahit|Funes ad se adtrahit.|Tira a sé le funi.|Se è un riflessivo.
+coemo=coemit|Omne frumentum coemit.|Compra tutto il grano disponibile.|Omne concorda con frumentum.
+collabor=collabitur|Murus collabitur.|Il muro crolla.|Il verbo è deponente.
+prolabor=prolabitur|In terram prolabitur.|Scivola a terra.|In con accusativo indica il punto di arrivo.
+reconcilio=reconciliat|Amicos reconciliat.|Riconcilia gli amici.|Amicos è accusativo.
+subripio=subripit scyphus=scyphum|Scyphum hospiti subripit.|Sottrae una coppa all’ospite.|Hospiti è dativo.
+furor2=furatur|Pecuniam furatur.|Ruba denaro.|Furatur è deponente.
+adgero=adgerunt|Terram muro adgerunt.|Ammassano terra contro il muro.|Muro è dativo.
+circumjicio=circumicit|Murum urbi circumicit.|Cinge la città di un muro.|Urbi è dativo.
+condio=condit|Cibum sale condit.|Condisce il cibo con sale.|Sale è ablativo di sal.
+depopulor=depopulantur|Hostes agros depopulantur.|I nemici devastano i campi.|Agros è accusativo.
+enuntio=enuntiat totus=totam|Rem totam enuntiat.|Rivela l’intera vicenda.|Totam concorda con rem.
+incesso=incessit|Eum verbis incessit.|Lo attacca a parole.|Verbis è ablativo di mezzo.
+provolvo=provolvit|Saxum de monte provolvit.|Fa rotolare un masso dal monte.|De regge l’ablativo.
+extermino=exterminant|Hostes finibus exterminant.|Scacciano i nemici dal territorio.|Finibus indica allontanamento.
+inquieto=inquietat|Cura animum inquietat.|La preoccupazione turba l’animo.|Cura è il soggetto.
+subministro=subministrat|Cibum militibus subministrat.|Fornisce cibo ai soldati.|Militibus è il destinatario.
+adlego2=adlegat|Legatos ad regem adlegat.|Manda ambasciatori dal re.|Ad regem indica la destinazione.
+cavo=cavat gutta=Gutta|Gutta lapidem cavat.|La goccia scava la pietra.|Lapidem è oggetto.
+partio=partit|Praedam in partes partit.|Divide il bottino in parti.|Partit è la forma attiva.
+refoveo=refovet|Manus igne refovet.|Riscalda le mani al fuoco.|Manus è accusativo plurale.
+subveho=subvehunt|Frumentum flumine subvehunt.|Trasportano il grano risalendo il fiume.|Flumine indica la via percorsa.
+conflicto=conflictat|Morbus eum conflictat.|La malattia lo tormenta.|Eum è accusativo.
+inhio=inhiat|Auro inhiat.|Brama l’oro.|Auro è dativo.
+plecto=plectitur|Poena plectitur.|Subisce una punizione.|Plectitur è passivo.
+praefor=praefatur|Pauca praefatur.|Premette poche parole.|Pauca è un neutro plurale.
+basio=basiat|Mater puerum basiat.|La madre bacia il bambino.|Puerum è oggetto.
+corroboro=corroborat|Labor corpus corroborat.|La fatica rafforza il corpo.|Labor è il soggetto.
+efflagito=efflagitat|Auxilium efflagitat.|Chiede aiuto con insistenza.|Il verbo esprime una richiesta pressante.
+exercito=exercitat adsidue|Milites adsidue exercitat.|Addestra continuamente i soldati.|Milites è oggetto plurale.
+inpugno=inpugnant|Oppidum inpugnant.|Assalgono la città fortificata.|Inpugnant equivale a impugnant.
+sido=sidit|Avis in ramo sidit.|L’uccello si posa sul ramo.|In ramo indica la posizione.
+convulnero=convulnerant|Hostem telis convulnerant.|Feriscono il nemico con i dardi.|Telis indica il mezzo.
+coopto=cooptant|Eum in senatum cooptant.|Lo ammettono nel senato.|In indica l’ingresso nel gruppo.
+dedecet|Mendacium virum bonum dedecet.|La menzogna non si addice a un uomo onesto.|La persona è in accusativo.
+detergeo=deterget|Sudorem deterget.|Si asciuga il sudore.|Sudorem è accusativo.
+instinguo=instinguit|Ira eum ad pugnam instinguit.|L’ira lo spinge alla lotta.|Ad indica il fine.
+caligo=caligant|Oculi caligant.|Gli occhi si offuscano.|Il verbo è plurale.
+relego=relegit|Epistulam relegit.|Rilegge la lettera.|Relegit viene da relegere.
+consterno=consternat|Clamor equos consternat.|Il clamore spaventa i cavalli.|Equos è oggetto plurale.
+accido2=accidit|Arbores accidit.|Intacca gli alberi.|Arbores è oggetto del verbo singolare.
+sero=serit|Sermones serit.|Intreccia discorsi.|Il senso è figurato.
+liquor2=liquitur|Nix liquitur.|La neve si scioglie.|Liquitur è una forma verbale.
+adlego=adlegunt|Novos senatores adlegunt.|Scelgono altri senatori.|Novos concorda con senatores.
+bonum verus=verum|Amicitia verum bonum est.|L’amicizia è un vero bene.|Verum concorda con bonum al neutro.
+sacrum publicus=publicum|Sacrum publicum celebrant.|Celebrano una cerimonia pubblica.|L’aggettivo concorda con il neutro.
+commodum|Commodum privatum neglegit.|Trascura il vantaggio personale.|Privatum concorda con commodum.
+medium|In medium procedit.|Avanza al centro.|Medium è neutro sostantivato.
+cultus patrius|Cultus patrius manet.|Rimane il culto degli antenati.|Patrius concorda con cultus.
+plebes multus=multa|Multa plebes convenit.|Si raduna molta gente.|Plebes è un collettivo singolare.
+lar|Lar domum custodit.|Il Lare protegge la casa.|Lar indica la divinità domestica.
+pecus2 ferus2=fera|Fera pecus fugit.|La bestia selvaggia fugge.|Pecus, pecudis è femminile.
+dubium|In dubium rem vocat.|Mette in dubbio la questione.|In dubium vocare è un’espressione idiomatica.
+fetus=fetum|Ovis fetum nutrit.|La pecora nutre il piccolo.|Fetum è accusativo.
+necessarius notus|Necessarius meus tibi notus est.|Un mio amico intimo ti è noto.|Tibi è dativo.
+publicum|In publicum exit.|Esce in pubblico.|Publicum ha valore sostantivato.
+situs2 commodus|Situs loci commodus est.|La posizione del luogo è favorevole.|Loci specifica il luogo.
+lyra=lyram belle|Lyram belle pulsat.|Suona bene la lira.|Lyram è accusativo.
+senecta|Senecta vires minuit.|La vecchiaia riduce le forze.|Senecta è soggetto.
+diva=divam|Divam precatur.|Invoca la dea.|Divam è accusativo.
+caligo2|Caligo montes tegit.|La nebbia avvolge i monti.|Montes è accusativo.
+claustrum|Claustrum portae frangit.|Spezza la sbarra della porta.|Portae è genitivo.
+balneum vicinus2=vicinum|Balneum vicinum est.|Il bagno è vicino.|Vicinum concorda con balneum.
+ornatus|Ornatus regis fulget.|L’abbigliamento del re risplende.|Regis è genitivo.
+contubernalis socius|Contubernalis mihi socius itineris est.|Il mio compagno di tenda mi accompagna nel viaggio.|Itineris dipende da socius.
+mala=malae|Malae dolent.|Mi fanno male le mascelle.|Malae è un plurale femminile.
+excubiae|Excubiae portas servant.|Le sentinelle sorvegliano le porte.|Excubiae è plurale.
+suptilitas|Suptilitas orationis placet.|Piace la finezza del discorso.|Suptilitas è una variante di subtilitas.
+proximum|In proximum se recepit.|Si ritirò nel luogo più vicino.|L’aggettivo neutro ha valore sostantivato.
+pullus|Pullus gallinam sequitur.|Il pulcino segue la gallina.|Sequitur regge l’accusativo.
+vesper|Vesper adest.|È arrivata la sera.|Vesper può indicare il momento del giorno.
+populus2 altus=alta|Populus alta crescit.|Cresce un pioppo alto.|Alta è femminile e aiuta a distinguere l’albero dal popolo.
+sector|Sector bona emit.|Il compratore acquista i beni all’asta.|Bona ha valore sostantivato.
+elegi=elegos graece|Elegos Graece scribit.|Scrive elegie in greco.|Graece è un avverbio.
+colus|Colus e manu cadit.|La conocchia cade di mano.|Colus è soggetto.
+satyrus|Satyrus in silva saltat.|Un satiro danza nel bosco.|In silva indica il luogo.
+adytum secretus=secretum|Adytum secretum intrat.|Entra nella parte più nascosta del santuario.|Il neutro secretum concorda con adytum.
+humor|Humor terrae prodest.|L’umidità giova alla terra.|Terrae è dativo.
+vacuum|In vacuum cadit.|Cade nel vuoto.|In regge l’accusativo di direzione.
+verna|Verna in domo natus est.|Lo schiavo è nato in casa.|Verna indica uno schiavo nato in casa.
+exactor|Exactor pecuniam poscit.|L’esattore esige il denaro.|Exactor è il soggetto.
+rudis=rudem|Gladiator rudem accipit.|Il gladiatore riceve la spada di legno.|Rudem è qui il nome della spada che segnalava il congedo.
+ferus=ferum|Venator ferum videt.|Il cacciatore vede una belva.|Ferum indica un animale selvatico.
+incultus|Incultus agri apparet.|È evidente l’abbandono del campo.|Agri è genitivo.
+vesper2=vespere|Vespere venimus.|Arriviamo di sera.|Vespere è ablativo di tempo.
+comptus2|Comptus capillorum placet.|Piace l’acconciatura dei capelli.|Capillorum specifica che cosa è acconciato.
+fides2=fidibus|Fidibus canit.|Suona la lira.|Fidibus indica lo strumento.
+adversus|Ventus adversus est.|Il vento è contrario.|Adversus è aggettivo.
+necessarius2=necessaria|Aqua vitae necessaria est.|L’acqua è necessaria alla vita.|Vitae è dativo.
+inimicus|Mihi inimicus est.|Mi è ostile.|Mihi completa l’aggettivo.
+latus2|Fluvius latus est.|Il fiume è largo.|Latus è aggettivo maschile.
+ornatus2|Miles armis ornatus est.|Il soldato è fornito di armi.|Armis è ablativo.
+divus|Divus Augustus colitur.|Si venera il divino Augusto.|Divus è attributo.
+princeps|Princeps in proelium ruit.|Si lancia per primo in battaglia.|Princeps ha qui il senso di primo.
+rudis2|Miles belli rudis est.|Il soldato è inesperto di guerra.|Belli è genitivo.
+rusticus2=rustica|Vita rustica mihi placet.|Mi piace la vita di campagna.|Rustica concorda con vita.
+artus=arta|Via arta est.|La strada è stretta.|Arta è un aggettivo.
+situs=sita|Urbs in colle sita est.|La città si trova su un colle.|Sita concorda con urbs.
+incultus2|Ager incultus manet.|Il campo rimane incolto.|Incultus concorda con ager.
+lectus2=lecti|Milites lecti adsunt.|Sono presenti soldati scelti.|Lecti specifica la qualità dei soldati.
+cultus2|Ager bene cultus est.|Il campo è ben coltivato.|Cultus si riferisce ad ager.
+subtilis|Ratio subtilis est.|Il ragionamento è sottile.|Subtilis è femminile come ratio.
+redux|Miles redux gaudet.|Il soldato è felice di essere tornato.|Redux indica chi è tornato.
+infans2|Puer adhuc infans est.|Il bambino non sa ancora parlare.|Infans indica qui l’incapacità di parlare.
+vulgaris|Opinio vulgaris est.|È un’opinione comune.|Vulgaris concorda con opinio.
+truncus=trunca|Arbor trunca manet.|L’albero rimane mutilato.|Trunca qualifica arbor.
+inpunitus|Reus inpunitus abit.|L’imputato se ne va impunito.|Inpunitus si scrive anche impunitus.
+fetus2=feta|Arbor pomis feta est.|L’albero è carico di frutti.|Pomis è ablativo.
+pullus2=pulla|Vestis pulla est.|La veste è scura.|Pulla qui indica il colore.
+inplacabilis|Ira inplacabilis est.|L’ira è implacabile.|Inplacabilis è una grafia di implacabilis.
+meretricius=meretricia|Vestis meretricia erat.|Era un abito da cortigiana.|Meretricia concorda con vestis.
+facinerosus|Homo facinerosus fugit.|Un malfattore fugge.|L’aggettivo si può rendere con un sostantivo.
+comptus|Iuvenis comptus adest.|È presente un giovane elegante.|Comptus si riferisce a iuvenis.
+senectus2=senecta|Aetas senecta venit.|Giunge la vecchiaia.|Senecta qualifica aetas.
+parens|Parens filium amat.|Il genitore ama il figlio.|Parens è qui sostantivato.
+verum|Volo, verum non possum.|Vorrei, ma non posso.|Verum introduce un contrasto.
+solum2 etiam|Non solum legit, sed etiam scribit.|Non si limita a leggere, scrive anche.|La coppia non solum … sed etiam collega le due azioni.
+facile|Hoc facile intellego.|Capisco facilmente questo.|Facile modifica intellego.
+certe|Certe veniet.|Verrà di certo.|Certe rafforza l’affermazione.
+eo2|Eo pervenit.|Giunge fin là.|Eo indica la direzione.
+vero|Tu vero quid agis?|E tu, invece, che cosa fai?|Vero introduce un cambio di prospettiva.
+quicumque|Quicumque venit, accipitur.|Chiunque venga è accolto.|Il relativo non richiede un antecedente espresso.
+adeo2|Adeo fessus erat ut caderet.|Era così stanco da cadere.|Adeo anticipa la conseguenza introdotta da ut.
+male|Male dormit.|Dorme male.|Male modifica il verbo.
+uti|Rogat uti veniam.|Chiede che io venga.|Uti è qui una variante di ut.
+contra|Ego contra sentio.|Io la penso diversamente.|Contra è usato senza complemento.
+multo2|Multo maior est.|È molto più grande.|Multo rafforza il comparativo.
+adversus2|Adversus hostes procedunt.|Avanzano contro i nemici.|Adversus regge l’accusativo.
+ceterum|Ceterum valeo.|Per il resto sto bene.|Ceterum introduce una precisazione.
+recte|Recte respondes.|Rispondi correttamente.|Recte indica il modo.
+sane|Sane difficile est.|È davvero difficile.|Sane rafforza l’aggettivo.
+postremo|Postremo tacuit.|Infine tacque.|Postremo indica l’ultima azione.
+nimium|Nimium loquitur.|Parla troppo.|Nimium indica eccesso.
+tanto|Quanto plura habet, tanto plura cupit.|Quanto più possiede, tanto più desidera.|Quanto e tanto segnalano una proporzione.
+age|Age, dic mihi!|Su, dimmi!|Age introduce un’esortazione.
+plane|Plane intellego.|Capisco perfettamente.|Plane rafforza il verbo.
+heu|Heu, tempus fugit!|Ahimè, il tempo fugge!|Heu esprime rammarico.
+neu|Ne timeas neu fugias.|Non temere e non fuggire.|Neu collega due esortazioni negative.
+praecipue|Poetas praecipue amo.|Amo soprattutto i poeti.|Praecipue mette in rilievo poetas.
+continuo2|Continuo discessit.|Partì immediatamente.|Continuo indica successione immediata.
+jure|Iure queritur.|Si lamenta a buon diritto.|Iure ha valore avverbiale.
+quantum2|Quantum potes, labora.|Lavora quanto puoi.|Quantum indica la misura.
+libere|Libere loquitur.|Parla liberamente.|Libere modifica loquitur.
+pol|Pol, verum dicis!|Per Polluce, dici il vero!|Pol è un’esclamazione.
+necessario|Necessario cedimus.|Cediamo per necessità.|Necessario ha valore avverbiale.
+praesto2|Praesto sum.|Sono a disposizione.|Praesto con sum indica disponibilità.
+hercule|Hercule, bene fecisti!|Per Ercole, hai fatto bene!|È una formula esclamativa.
+ei|Ei mihi!|Ahimè!|Mihi è il dativo della persona che soffre.
+moleste|Hoc moleste fero.|Questo mi dispiace.|Moleste ferre si traduce come espressione unitaria.
+propere|Propere venit.|Viene in fretta.|Propere indica il modo.
+brevi|Brevi redibit.|Tornerà tra poco.|Brevi è un’espressione di tempo.
+praeclare|Praeclare dixisti.|Hai parlato benissimo.|Praeclare esprime apprezzamento.
+em|Em tibi librum!|Eccoti il libro!|Em richiama l’attenzione.
+set|Vult, set nequit.|Vuole, ma non può.|Set è una variante di sed.
+certo2|Certo scio.|Lo so con certezza.|Certo rafforza scio.
+perpetuo|Perpetuo laborat.|Lavora senza sosta.|Perpetuo indica continuità.
+probe|Probe novi.|Conosco bene.|Novi è un perfetto con significato presente.
+ast|Ast ego maneo.|Ma io rimango.|Ast è una congiunzione avversativa.
+superbe|Superbe respondit.|Rispose con arroganza.|Il modo si può rendere con una locuzione.
+dubie|Dubie loquitur.|Parla in modo ambiguo.|Dubie indica incertezza.
+large|Large donat.|Dona generosamente.|Large indica abbondanza.
+copiose|Copiose dicit.|Parla diffusamente.|Copiose modifica dicit.
+placide|Placide dormit.|Dorme tranquillamente.|Placide indica il modo.
+vulgo2|Vulgo dicitur.|Si dice comunemente.|Dicitur è impersonale.
+modeste|Modeste vivit.|Vive con moderazione.|Modeste indica il modo.
+exim|Exim profecti sunt.|Poi partirono.|Exim indica successione.
+arte|Arte ligat.|Lega strettamente.|Arte qui è avverbio.
+lepide jocor=iocatur|Lepide iocatur.|Scherza con garbo.|Iocatur è deponente.
+prospere|Res prospere evenit.|La cosa va a buon fine.|L’avverbio indica un esito favorevole.
+alteruter|Alteruter manebit.|Uno dei due resterà.|Il verbo è singolare.
+celere|Celere currit.|Corre velocemente.|Celere è usato come avverbio.
+minimum|Minimum dormit.|Dorme pochissimo.|Minimum indica la quantità.
+sat|Sat est.|Basta.|Sat equivale a satis.
+caute|Caute procedit.|Avanza con cautela.|Caute indica il modo.
+mire|Mire gaudet.|È straordinariamente felice.|Mire intensifica il verbo.
+posterius|Posterius venit.|Arriva più tardi.|Posterius è comparativo avverbiale.
+manifesto|Manifesto errat.|È evidente che sbaglia.|L’avverbio si può rendere con una frase.
+turpe|Turpe est mentiri.|È vergognoso mentire.|Mentiri funge da soggetto.
+nimio|Nimio plus petit.|Chiede molto di più.|Nimio rafforza il comparativo.
+serio|Serio loquor.|Parlo sul serio.|Serio indica il modo.
+foede|Foede fugit.|Fugge vergognosamente.|Foede esprime un giudizio negativo.
+sollicite|Sollicite exspectat.|Attende con ansia.|Sollicite descrive lo stato d’animo.
+lene|Lene sonat.|Risuona dolcemente.|Lene ha valore avverbiale.
+opportune|Opportune advenis.|Arrivi al momento giusto.|L’avverbio indica il momento favorevole.
+pure|Pure loquitur.|Parla correttamente.|Pure si riferisce qui alla lingua.
+commodum2|Commodum aderas.|Eri lì proprio allora.|Commodum è qui un avverbio di tempo.
+plus|Plus aquae petit.|Chiede più acqua.|Aquae è genitivo partitivo.
+commodo2|Commodo venis.|Vieni al momento opportuno.|Commodo ha valore avverbiale.
+accerso=accersit|Pater medicum accersit.|Il padre fa chiamare il medico.|L’accusativo medicum indica la persona che si manda a chiamare.
+adhortor=adhortatur|Magister discipulos ad studium adhortatur.|Il maestro incoraggia gli allievi allo studio.|Adhortatur è deponente. Discipulos indica chi riceve l’esortazione, ad studium il suo scopo.
+adulescentulus|Adulescentulus patrem audit.|Il ragazzo ascolta il padre.|Adulescentulus è il soggetto. Il suffisso diminutivo sottolinea la giovane età.
+aper=aprum|Venator aprum videt.|Il cacciatore vede un cinghiale.|L’accusativo aprum mostra il tema apr-, che si ritrova nel genitivo apri.
+aquila super|Aquila super montes volat.|Un’aquila vola sopra i monti.|Il verbo al singolare concorda con aquila. Super introduce qui l’accusativo montes.
+athleta|Athleta victor discessit.|L’atleta se ne andò vincitore.|Athleta è maschile benché termini in -a. Victor si riferisce al soggetto.
+balneae=balneas|Post laborem ad balneas imus.|Dopo il lavoro andiamo alle terme.|Ad regge l’accusativo plurale balneas e indica la meta.
+balteus=balteo|Clavis e balteo pendet.|La chiave pende dalla cintura.|Dopo e trovi l’ablativo balteo, che indica il punto da cui la chiave è sospesa.
+bellus=bellum|Bellum est hoc donum.|Questo regalo è grazioso.|Bellum concorda con il neutro donum. Qui è una forma dell’aggettivo bellus.
+cenatio=cenatione|Convivae in cenatione sedent.|Gli invitati siedono nella sala da pranzo.|In e l’ablativo indicano il luogo in cui gli invitati si trovano.
+cohors=cohortis|Signum cohortis videmus.|Vediamo l’insegna della coorte.|Cohortis è il genitivo singolare di cohors e dipende da signum.
+commilito=commilitones|Commilitones, audite me!|Compagni, ascoltatemi!|L’imperativo plurale e l’appello diretto indicano che commilitones è vocativo.
+cultor|Cultor agri domum redit.|Il contadino torna a casa.|Cultor agri significa alla lettera «colui che coltiva il campo». Agri è genitivo.
+cunae=cunis|Infans in cunis dormit.|Il bambino dorme nella culla.|In regge l’ablativo plurale cunis. In italiano basta il singolare.
+dens=dentes|Puer dentes ostendit.|Il bambino mostra i denti.|Dentes è l’oggetto plurale. Il verbo al singolare concorda con puer.
+discursus=discursu|Discursu puerorum terreor.|L’andirivieni dei ragazzi mi spaventa.|Discursu è ablativo di causa. In italiano la causa può diventare il soggetto.
+electio|Electio amicorum difficilis est.|La scelta degli amici è difficile.|Amicorum indica le persone che si scelgono. È un genitivo oggettivo.
+equitatus|Equitatus ad flumen pervenit.|La cavalleria raggiunse il fiume.|Equitatus indica un insieme di persone, ma è singolare. Ad flumen esprime la meta.
+extimesco=extimuit|Puer subito extimuit.|Il ragazzo si spaventò all’improvviso.|Extimuit è il perfetto di extimesco e segnala l’insorgere della paura.
+insula=insulam|Ad insulam navigamus.|Navighiamo verso l’isola.|Ad con l’accusativo indica la direzione e non implica che l’isola sia stata raggiunta.
+intolerandus|Dolor intolerandus erat.|Il dolore era insopportabile.|L’aggettivo concorda con dolor, maschile singolare.
+lectulus=lectulo|Puer in lectulo iacet.|Il bambino è disteso sul lettino.|Lectulo è ablativo di stato in luogo. Il suffisso suggerisce le piccole dimensioni.
+obtego=obtegit|Nix agros obtegit.|La neve ricopre i campi.|Nix è il soggetto singolare. Agros è l’oggetto plurale.
+peculatus|Magistratum peculatus accusant.|Accusano il magistrato di peculato.|Magistratum è la persona accusata. Peculatus è genitivo singolare e indica l’accusa.
+perfidia=perfidiam|Propter perfidiam amici dolet.|Soffre per la slealtà dell’amico.|Propter regge perfidiam all’accusativo. Amici specifica chi è stato sleale.
+philosophus|Philosophus de vita disserit.|Il filosofo discute della vita.|De seguito dall’ablativo vita introduce l’argomento della discussione.
+portorium|Mercator portorium solvit.|Il mercante paga il dazio.|Portorium è neutro. Qui è l’oggetto di solvit, che significa pagare.
+praeeo=praeit|Dux nobis praeit.|La guida ci precede.|Nobis è dativo in latino. In italiano precedere si costruisce con l’oggetto diretto.
+promunturium|Nautae promunturium praetereunt.|I marinai oltrepassano il promontorio.|Il verbo plurale concorda con nautae. Promunturium è accusativo neutro.
+querulus=querulam|Vocem querulam audimus.|Sentiamo una voce lamentosa.|Querulam è femminile accusativo singolare e concorda con vocem.
+recubo=recubat|Pastor sub arbore recubat.|Il pastore riposa disteso sotto un albero.|Sub con l’ablativo arbore esprime la posizione del pastore.
+sacerdotium|Sacerdotium petivit.|Aspirò alla carica sacerdotale.|Con una carica come oggetto, petere si può rendere con aspirare a.
+tremulus=tremula|Manu tremula scribit.|Scrive con mano tremante.|Manus è femminile. Tremula concorda con l’ablativo manu, che indica il mezzo.
+acer2=acer|Un sostantivo neutro|Acer in horto crescit.|Nel giardino cresce un acero.|Acer è il soggetto di crescit. Il genitivo aceris distingue l’albero dall’aggettivo acer, acris, acre.
+ambo|Una coppia|Ambo fratres adsunt.|Sono presenti entrambi i fratelli.|Ambo concorda con fratres al nominativo plurale.
+bini=binos|Distribuzione|Pueris binos libros do.|Do due libri a ciascun ragazzo.|Binos concorda con libros e indica quanti libri riceve ogni ragazzo.
+casula|Il soggetto|Casula prope flumen est.|Una capanna è vicina al fiume.|Casula è il soggetto. Prope regge l’accusativo flumen.
+circa|Posizione|Pueri circa mensam sedent.|I ragazzi siedono intorno al tavolo.|Mensam è accusativo dopo circa anche se il verbo indica una posizione.
+coccineus=coccineam|Colore e concordanza|Puella tunicam coccineam habet.|La ragazza ha una tunica scarlatta.|Coccineam è accusativo femminile singolare come tunicam.
+creber=crebrae|Frequenza|Crebrae sunt pluviae.|Le piogge sono frequenti.|Crebrae concorda con il soggetto pluviae. Il verbo sunt è plurale.
+devoco=devocat|Allontanamento|Mater filium de monte devocat.|La madre richiama il figlio dal monte.|De monte indica da dove deve scendere il figlio. Filium è l’oggetto.
+dispensator|Oggetto diretto|Dispensator pecuniam numerat.|L’amministratore conta il denaro.|Il nominativo indica chi conta e l’accusativo pecuniam che cosa viene contato.
+ecclesia=ecclesiis|Stato in luogo|In ecclesiis multi orant.|Molti pregano nelle chiese.|Nel latino cristiano ecclesia può indicare il luogo di culto. Qui in regge l’ablativo plurale.
+erga|Un sentimento|Magna est pietas erga parentes.|È grande la devozione verso i genitori.|Parentes è l’accusativo plurale retto da erga. Il soggetto è pietas.
+ineo=iniit|Espressione idiomatica|Rex consilium iniit.|Il re prese una decisione.|Iniit è un perfetto di ineo. Traduci insieme il verbo e il suo oggetto consilium.
+inhabito=inhabitant|Oggetto diretto|Multi insulam inhabitant.|Molti abitano l’isola.|Insulam è accusativo. In italiano si può dire anche «abitano sull’isola».
+insum=inest|Stato in luogo|In libro multa sapientia inest.|Nel libro c’è molta saggezza.|Sapientia è il soggetto di inest. In libro indica dove si trova.
+intersum=interfuit|Il dativo|Senator consilio interfuit.|Il senatore partecipò alla riunione.|Interfuit è il perfetto di intersum. Consilio è dativo e indica la riunione a cui partecipò.
+intra|Un termine di tempo|Intra tres dies redibo.|Tornerò entro tre giorni.|Tres dies è accusativo plurale. Il futuro redibo aiuta a riconoscere il termine entro cui avverrà il ritorno.
+introeo=introierunt|Moto a luogo|Pueri in domum introierunt.|I ragazzi entrarono in casa.|Introierunt è la terza persona plurale del perfetto. In domum indica la destinazione.
+jussus=iussu|Ablativo e genitivo|Iussu regis discessimus.|Partimmo per ordine del re.|Iussu esprime l’ordine e regis precisa chi lo ha dato.
+mappa=mappam|A tavola|Mappam in mensa pono.|Poso il tovagliolo sul tavolo.|Mappam è l’oggetto di pono. La parola qui indica un oggetto usato a tavola.
+octingenti|Il maschile plurale|Octingenti homines aderant.|Erano presenti ottocento persone.|Octingenti concorda con homines al nominativo plurale.
+pristinus=pristinam|Una condizione precedente|Puer pristinam valetudinem recuperat.|Il ragazzo recupera la salute di prima.|Pristinam si riferisce a valetudinem. In italiano puoi renderlo con «di prima».
+prope|Vicinanza|Prope urbem habitamus.|Abitiamo vicino alla città.|Urbem è accusativo dopo prope. La preposizione italiana richiede invece «alla».
+quingenti=quingenta|Il neutro plurale|Quingenta dona accepimus.|Ricevemmo cinquecento doni.|Quingenta concorda con dona, neutro plurale. Qui entrambi sono in accusativo.
+sestertius=sestertios|Una somma|Decem sestertios habeo.|Ho dieci sesterzi.|Sestertios è l’oggetto di habeo. Il numerale decem rimane invariato.
+tessera=tesseras|Un gioco|Pueri tesseras iaciunt.|I ragazzi lanciano i dadi.|Il verbo iaciunt suggerisce di scegliere il significato «dadi» per tesseras.
+trecenti=trecentas|Il femminile plurale|Trecentas naves videmus.|Vediamo trecento navi.|Trecentas concorda con naves, accusativo femminile plurale.

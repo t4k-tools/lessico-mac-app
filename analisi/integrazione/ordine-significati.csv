@@ -1,0 +1,469 @@
+﻿id,lemma,categoria,traduzione,titolo,prima_categoria,posizione_categoria_compatibile,frequenza
+sum,sum,verbo,essere,essere,Sostantivo,2,40916
+possum,possum,verbo,potere,potere,Sostantivo,6,9115
+dico2,dico,verbo,parlare,parlare,Sostantivo,4,7210
+res,res,sostantivo f.,fatto,fatto,Aggettivo,4,7049
+video,video,verbo,vedere,vedere,Sostantivo,2,6605
+facio,facio,verbo,fare,fare,Sostantivo,2,5766
+habeo,habeo,verbo,avere,avere,Sostantivo,3,5460
+habeo,habeo,verbo,tenere,tenere,Aggettivo,2,5460
+do,do,verbo,dare,dare,Sostantivo,3,5043
+volo,volo,verbo,volere,volere,Sostantivo,2,3862
+locus,locus,sostantivo m.,posto,posto,Aggettivo,5,3051
+locus,locus,sostantivo m.,passo,passo,Aggettivo,2,3051
+pars,pars,sostantivo f.,lato,lato,Aggettivo,2,2826
+ago,ago,verbo,fare,fare,Sostantivo,2,2556
+corpus,corpus,sostantivo n.,insieme,insieme,Avverbio,3,2313
+rex,rex,sostantivo m.,sovrano,sovrano,Aggettivo,3,2196
+hostis,hostis,sostantivo m.,nemico,nemico,Aggettivo,6,2107
+debeo,debeo,verbo,dovere,dovere,Interiezione,4,1948
+scio,scio,verbo,sapere,sapere,Sostantivo,4,1648
+consilium,consilium,sostantivo n.,piano,piano,Avverbio,2,1626
+teneo,teneo,verbo,tenere,tenere,Aggettivo,2,1594
+genus,genus,sostantivo n.,specie,specie,Avverbio,2,1488
+eo,eo,verbo,andare,andare,Sostantivo,4,1447
+amicus,amicus,sostantivo m.,amico,amico,Aggettivo,3,1371
+bonum,bonum,sostantivo n.,bene,bene,Avverbio,6,1349
+jus,ius,sostantivo n.,diritto,diritto,Aggettivo,5,1336
+civis,civis,sostantivo m.,cittadino,cittadino,Aggettivo,2,1285
+vivo,vivo,verbo,vivere,vivere,Sostantivo,3,1149
+oculus,oculus,sostantivo m.,occhio,occhio,Interiezione,2,1142
+amor,amor,sostantivo m.,affetto,affetto,Aggettivo,2,1105
+princeps3,princeps,sostantivo m.,principe,principe,Aggettivo,3,1081
+os2,os,sostantivo n.,volto,volto,Aggettivo,5,958
+injuria,iniuria,sostantivo f.,torto,torto,Aggettivo,2,934
+puer,puer,sostantivo m.,bambino,bambino,Aggettivo,3,882
+legatus,legatus,sostantivo m.,legato,legato,Aggettivo,4,879
+finis,finis,sostantivo m.,fine,fine,Aggettivo,2,840
+ignis,ignis,sostantivo m.,fuoco,fuoco,Espressione,2,840
+via,via,sostantivo f.,via,via,Avverbio,6,822
+placeo,placeo,verbo,piacere,piacere,Sostantivo,3,815
+officium,officium,sostantivo n.,dovere,dovere,Interiezione,2,790
+officium,officium,sostantivo n.,compito,compito,Aggettivo,4,790
+loquor,loquor,verbo,parlare,parlare,Sostantivo,4,764
+socius2,socius,sostantivo m.,alleato,alleato,Aggettivo,2,735
+flumen,flumen,sostantivo n.,fiume,fiume,Aggettivo,2,658
+munus,munus,sostantivo n.,compito,compito,Aggettivo,4,640
+cupio,cupio,verbo,volere,volere,Sostantivo,2,613
+aurum,aurum,sostantivo n.,oro,oro,Aggettivo,5,601
+factum,factum,sostantivo n.,fatto,fatto,Aggettivo,4,592
+auctor,auctor,sostantivo m.,promotore,promotore,Aggettivo,2,547
+juvenis,iuvenis,sostantivo m.,giovane,giovane,Aggettivo,11,521
+victor,victor,sostantivo m.,vincitore,vincitore,Aggettivo,2,519
+colo,colo,verbo,abitare,abitare,Sostantivo,2,504
+orbis,orbis,sostantivo m.,mondo,mondo,Aggettivo,5,500
+votum,votum,sostantivo n.,voto,voto,Aggettivo,2,474
+senex,senex,sostantivo m.,vecchio,vecchio,Aggettivo,2,471
+senex,senex,sostantivo m.,anziano,anziano,Aggettivo,2,471
+flamma,flamma,sostantivo f.,fuoco,fuoco,Espressione,2,461
+species,species,sostantivo,specie,specie,Avverbio,2,448
+vultus,vultus,sostantivo m.,volto,volto,Aggettivo,5,448
+reus,reus,sostantivo m.,imputato,imputato,Aggettivo,2,441
+reus,reus,sostantivo m.,accusato,accusato,Aggettivo,3,441
+sapiens,sapiens,sostantivo m.,saggio,saggio,Aggettivo,3,441
+sapiens,sapiens,sostantivo m.,sapiente,sapiente,Aggettivo,2,441
+cursus,cursus,sostantivo m.,corso,corso,Aggettivo,2,437
+latus,latus,sostantivo n.,lato,lato,Aggettivo,2,422
+inimicus2,inimicus,sostantivo m.,avversario,avversario,Aggettivo,3,413
+compono,compono,verbo,conciliare,conciliare,Aggettivo,3,397
+sedes,sedes,sostantivo f.,posto,posto,Aggettivo,5,392
+oro,oro,verbo,parlare,parlare,Sostantivo,4,385
+facies,facies,sostantivo f.,volto,volto,Aggettivo,5,380
+femina,femina,sostantivo f.,femmina,femmina,Aggettivo,3,379
+tabula,tabula,sostantivo f.,quadro,quadro,Aggettivo,10,379
+sedeo,sedeo,verbo,sedere,sedere,Sostantivo,2,373
+cerno,cerno,verbo,vedere,vedere,Sostantivo,2,358
+amnis,amnis,sostantivo m.,fiume,fiume,Aggettivo,2,337
+aura,aura,sostantivo f.,aria,aria,Interiezione,2,334
+animal,animal,sostantivo n.,animale,animale,Aggettivo,3,327
+virgo,virgo,sostantivo f.,vergine,vergine,Aggettivo,2,317
+donum,donum,sostantivo n.,regalo,regalo,Aggettivo,2,316
+cano,cano,verbo,cantare,cantare,Sostantivo,2,315
+porta,porta,sostantivo f.,porta,porta,Aggettivo,2,310
+pondus,pondus,sostantivo n.,peso,peso,Aggettivo,2,305
+mundus,mundus,sostantivo m.,mondo,mondo,Aggettivo,5,298
+funus,funus,sostantivo n.,morto,morto,Aggettivo,2,296
+foedus2,foedus,sostantivo n.,trattato,trattato,Aggettivo,2,289
+hospes,hospes,sostantivo m.,l'ospite,ospite,Aggettivo,2,285
+summa,summa,sostantivo f.,l'insieme,insieme,Avverbio,3,285
+hora,hora,sostantivo f.,ora,ora,Avverbio,4,284
+dextra,dextra,sostantivo f.,destra,destra,Aggettivo,2,283
+offero,offero,verbo,dare,dare,Sostantivo,3,280
+nuntius,nuntius,sostantivo m.,il messaggero,messaggero,Aggettivo,2,274
+pietas,pietas,sostantivo f.,l'affetto,affetto,Aggettivo,2,274
+solum,solum,sostantivo n.,terreno,terreno,Aggettivo,3,264
+versor,versor,verbo,vivere,vivere,Sostantivo,3,264
+exitus,exitus,sostantivo m.,fine,fine,Aggettivo,2,258
+spiritus,spiritus,sostantivo m.,l'aria,aria,Interiezione,2,257
+bibo,bibo,verbo,bere,bere,Sostantivo,4,254
+collum,collum,sostantivo n.,collo,collo,Preposizione,2,244
+error,error,sostantivo m.,scarto,scarto,Aggettivo,2,239
+error,error,sostantivo m.,circuito,circuito,Aggettivo,2,239
+versus,versus,sostantivo m.,il verso,verso,Aggettivo,3,230
+alo,alo,verbo,alimentare,alimentare,Aggettivo,4,224
+exitium,exitium,sostantivo n.,la fine,fine,Aggettivo,2,222
+foris,foris,sostantivo f.,porta,porta,Aggettivo,2,222
+adversarius,adversarius,sostantivo m.,avversario,avversario,Aggettivo,3,213
+medium,medium,sostantivo n.,mezzo,mezzo,Aggettivo,7,212
+lectus,lectus,sostantivo m.,letto,letto,Aggettivo,2,208
+magister,magister,sostantivo m.,maestro,maestro,Aggettivo,2,201
+dispono,dispono,verbo,regolare,regolare,Aggettivo,4,200
+fundus,fundus,sostantivo m.,il bene,bene,Avverbio,6,196
+aer,aer,sostantivo m.,aria,aria,Interiezione,2,191
+queo,queo,verbo,potere,potere,Sostantivo,6,191
+pons,pons,sostantivo m.,ponte,ponte,Aggettivo,2,188
+aestus,aestus,sostantivo m.,caldo,caldo,Aggettivo,4,187
+frigus,frigus,sostantivo n.,il freddo,freddo,Aggettivo,5,184
+animadverto,animadverto,verbo,vedere,vedere,Sostantivo,2,183
+fretum,fretum,sostantivo n.,lo stretto,stretto,Aggettivo,7,178
+conspicio,conspicio,verbo,vedere,vedere,Sostantivo,2,175
+ambitio,ambitio,sostantivo f.,il fasto,fasto,Aggettivo,3,173
+veritas,veritas,sostantivo f.,il vero,vero,Aggettivo,7,167
+medicus,medicus,sostantivo m.,medico,medico,Aggettivo,5,166
+patronus,patronus,sostantivo m.,il difensore,difensore,Aggettivo,2,166
+viso,viso,verbo,vedere,vedere,Sostantivo,2,161
+tempero,tempero,verbo,regolare,regolare,Aggettivo,4,158
+nex,nex,sostantivo f.,morto,morto,Aggettivo,2,157
+habito,habito,verbo,abitare,abitare,Sostantivo,2,155
+severitas,severitas,sostantivo f.,il serio,serio,Aggettivo,4,154
+solitudo,solitudo,sostantivo f.,deserto,deserto,Aggettivo,2,151
+harena,harena,sostantivo f.,la sabbia,sabbia,Aggettivo,2,139
+libellus,libellus,sostantivo m.,manifesto,manifesto,Aggettivo,3,139
+canto,canto,verbo,cantare,cantare,Sostantivo,2,137
+praedo,praedo,sostantivo m.,brigante,brigante,Aggettivo,3,135
+praedo,praedo,sostantivo m.,bandito,bandito,Aggettivo,2,135
+volo2,volo,verbo,volare,volare,Aggettivo,2,135
+nihilum,nihilum,sostantivo n.,nulla,nulla,Avverbio,3,134
+palus,palus,sostantivo f.,stagno,stagno,Aggettivo,2,134
+thalamus,thalamus,sostantivo m.,letto,letto,Aggettivo,2,133
+umor,umor,sostantivo m.,liquido,liquido,Aggettivo,2,132
+latro,latro,sostantivo m.,mercenario,mercenario,Aggettivo,3,131
+latro,latro,sostantivo m.,bandito,bandito,Aggettivo,2,131
+tabella,tabella,sostantivo f.,voto,voto,Aggettivo,2,130
+suffragium,suffragium,sostantivo n.,il voto,voto,Aggettivo,2,125
+ardor,ardor,sostantivo m.,il fuoco,fuoco,Espressione,2,123
+defensor,defensor,sostantivo m.,il difensore,difensore,Aggettivo,2,120
+colonus,colonus,sostantivo,contadino,contadino,Aggettivo,3,118
+janua,ianua,sostantivo f.,la porta,porta,Aggettivo,2,116
+calor,calor,sostantivo m.,il caldo,caldo,Aggettivo,4,113
+titulus,titulus,sostantivo m.,il manifesto,manifesto,Aggettivo,3,112
+artifex,artifex,sostantivo m.,artigiano,artigiano,Aggettivo,2,108
+saluto,saluto,verbo,salutare,salutare,Aggettivo,2,105
+for,for,verbo,parlare,parlare,Sostantivo,4,103
+olea,olea,sostantivo f.,l'oliva,oliva,Aggettivo,2,103
+attineo,attineo,verbo,tenere,tenere,Aggettivo,2,100
+secretum,secretum,sostantivo n.,il segreto,segreto,Aggettivo,2,100
+concilio,concilio,verbo,conciliare,conciliare,Aggettivo,3,99
+edo,edo,verbo,mangiare,mangiare,Sostantivo,3,99
+splendor,splendor,sostantivo m.,il brillante,brillante,Aggettivo,3,98
+vicus,vicus,sostantivo m.,via,via,Avverbio,6,96
+dubium,dubium,sostantivo n.,dubbio,dubbio,Aggettivo,2,94
+momentum,momentum,sostantivo n.,il peso,peso,Aggettivo,2,94
+coetus,coetus,sostantivo m.,incontro,incontro,Avverbio,2,92
+cubile,cubile,sostantivo n.,letto,letto,Aggettivo,2,87
+mancipium,mancipium,sostantivo n.,schiavo,schiavo,Aggettivo,5,86
+partus,partus,sostantivo m.,il neonato,neonato,Aggettivo,2,86
+amator,amator,sostantivo m.,l'innamorato,innamorato,Aggettivo,2,85
+amator,amator,sostantivo m.,il licenziato,licenziato,Aggettivo,2,85
+fumus,fumus,sostantivo m.,il fumo,fumo,Aggettivo,2,83
+pellis,pellis,sostantivo f.,pelle,pelle,Preposizione,2,83
+fur,fur,sostantivo m.,ladro,ladro,Aggettivo,4,82
+luxus,luxus,sostantivo m.,fasto,fasto,Aggettivo,3,81
+gurges,gurges,sostantivo m.,cavo,cavo,Aggettivo,2,80
+infans,infans,sostantivo m.,bambino,bambino,Aggettivo,3,80
+fluvius,fluvius,sostantivo m.,fiume,fiume,Aggettivo,2,79
+vicinus,vicinus,sostantivo m.,vicino,vicino,Aggettivo,6,79
+agricola,agricola,sostantivo m.,contadino,contadino,Aggettivo,3,78
+necessarius,necessarius,sostantivo m.,l'amico,amico,Aggettivo,3,78
+necessarius,necessarius,sostantivo m.,l'alleato,alleato,Aggettivo,2,78
+tuba,tuba,sostantivo f.,militare,militare,Aggettivo,7,78
+ministerium,ministerium,sostantivo n.,compito,compito,Aggettivo,4,77
+ostium,ostium,sostantivo n.,porta,porta,Aggettivo,2,75
+interpres,interpres,sostantivo,l'intermediario,intermediario,Aggettivo,2,73
+stipes,stipes,sostantivo m.,tronco,tronco,Aggettivo,3,72
+apparatus,apparatus,sostantivo m.,il materiale,materiale,Aggettivo,5,71
+leno,leno,sostantivo m.,l'intermediario,intermediario,Aggettivo,2,71
+offensio,offensio,sostantivo f.,il rovescio,rovescio,Aggettivo,2,70
+adloquor,adloquor,verbo,parlare,parlare,Sostantivo,4,69
+proditor,proditor,sostantivo m.,il traditore,traditore,Aggettivo,2,69
+vado,vado,verbo,andare,andare,Sostantivo,4,69
+vindex,vindex,sostantivo m.,il difensore,difensore,Aggettivo,2,67
+displiceo,displiceo,verbo,dispiacere,dispiacere,Sostantivo,4,65
+mercator,mercator,sostantivo m.,commerciante,commerciante,Aggettivo,2,65
+truncus2,truncus,sostantivo m.,il tronco,tronco,Aggettivo,3,65
+pactio,pactio,sostantivo f.,il trattato,trattato,Aggettivo,2,64
+ultor2,ultor,sostantivo m.,vendicatore,vendicatore,Aggettivo,2,64
+posteritas,posteritas,sostantivo f.,avvenire,avvenire,Aggettivo,2,63
+rosa,rosa,sostantivo f.,rosa,rosa,Aggettivo,3,63
+transigo,transigo,verbo,regolare,regolare,Aggettivo,4,63
+exemplar,exemplar,sostantivo n.,esemplare,esemplare,Aggettivo,5,62
+calco,calco,verbo,calcare,calcare,Sostantivo,3,61
+consolor,consolor,verbo,consolare,consolare,Aggettivo,3,59
+pirata,pirata,sostantivo m.,pirata,pirata,Aggettivo,2,59
+falx,falx,sostantivo f.,falso,falso,Aggettivo,12,58
+poto,poto,verbo,bere,bere,Sostantivo,4,58
+frugalitas,frugalitas,sostantivo f.,raccolto,raccolto,Aggettivo,3,57
+sopor,sopor,sostantivo m.,narcotico,narcotico,Aggettivo,2,57
+actor,actor,sostantivo m.,il conducente,conducente,Aggettivo,2,56
+actus,actus,sostantivo m.,l'atto,atto,Aggettivo,2,56
+messis,messis,sostantivo f.,raccolto,raccolto,Aggettivo,3,56
+tutor,tutor,sostantivo m.,il difensore,difensore,Aggettivo,2,56
+ornatus,ornatus,sostantivo m.,il vestito,vestito,Aggettivo,3,55
+praeceptor,praeceptor,sostantivo m.,maestro,maestro,Aggettivo,2,54
+incolo,incolo,verbo,abitare,abitare,Sostantivo,2,53
+vestio,vestio,verbo,vestire,vestire,Sostantivo,2,53
+perjurium,periurium,sostantivo n.,spergiuro,spergiuro,Aggettivo,2,52
+spectator,spectator,sostantivo m.,spettatore,spettatore,Aggettivo,2,52
+cultor,cultor,sostantivo m.,devoto,devoto,Aggettivo,3,51
+gressus,gressus,sostantivo m.,passo,passo,Aggettivo,2,51
+liquor,liquor,sostantivo m.,liquido,liquido,Aggettivo,2,51
+carnifex,carnifex,sostantivo m.,il boia,boia,Aggettivo,2,49
+oraculum,oraculum,sostantivo n.,l'adagio,adagio,Avverbio,2,49
+satelles,satelles,sostantivo m.,il complice,complice,Aggettivo,2,48
+exorno,exorno,verbo,potere,potere,Sostantivo,6,47
+rusticus,rusticus,sostantivo m.,contadino,contadino,Aggettivo,3,47
+negotiator,negotiator,sostantivo m.,il commerciante,commerciante,Aggettivo,2,45
+negotiator,negotiator,sostantivo m.,il trafficante,trafficante,Aggettivo,2,45
+offensa,offensa,sostantivo f.,urto,urto,Aggettivo,2,45
+offensa,offensa,sostantivo f.,malcontento,malcontento,Aggettivo,2,45
+speculator,speculator,sostantivo m.,l'osservatore,osservatore,Aggettivo,2,45
+effor,effor,verbo,formulare,formulare,Aggettivo,2,44
+senior,senior,sostantivo m.,vecchio,vecchio,Aggettivo,2,43
+vestimentum,vestimentum,sostantivo n.,il vestito,vestito,Aggettivo,3,43
+vestitus,vestitus,sostantivo m.,vestito,vestito,Aggettivo,3,43
+arcanum,arcanum,sostantivo n.,segreto,segreto,Aggettivo,2,42
+factio,factio,sostantivo f.,il partito,partito,Aggettivo,2,40
+exedo,exedo,verbo,mangiare,mangiare,Sostantivo,3,39
+faber,faber,sostantivo m.,artigiano,artigiano,Aggettivo,2,39
+faber,faber,sostantivo m.,operaio,operaio,Aggettivo,2,39
+cutis,cutis,sostantivo f.,pelle,pelle,Preposizione,2,38
+latex,latex,sostantivo m.,il liquido,liquido,Aggettivo,2,38
+propugnator,propugnator,sostantivo m.,il difensore,difensore,Aggettivo,2,38
+propugnator,propugnator,sostantivo m.,il combattente,combattente,Aggettivo,2,38
+propugnator,propugnator,sostantivo m.,il protettore,protettore,Aggettivo,2,38
+incursus,incursus,sostantivo m.,l'urto,urto,Aggettivo,2,37
+conspicor,conspicor,verbo,vedere,vedere,Sostantivo,2,36
+gestio,gestio,verbo,gesticolare,gesticolare,Aggettivo,2,36
+ancora,ancora,sostantivo f.,ancora,ancora,Avverbio,5,35
+auster,auster,sostantivo m.,il mezzogiorno,mezzogiorno,Aggettivo,2,35
+condono,condono,verbo,dare,dare,Sostantivo,3,35
+corium,corium,sostantivo n.,pelle,pelle,Preposizione,2,35
+mas,mas,sostantivo m.,il maschio,maschio,Aggettivo,3,35
+fautor,fautor,sostantivo m.,difensore,difensore,Aggettivo,2,34
+fautor,fautor,sostantivo m.,sostenitore,sostenitore,Aggettivo,2,34
+congressus,congressus,sostantivo m.,l'incontro,incontro,Avverbio,2,33
+famula,famula,sostantivo f.,lo schiavo,schiavo,Aggettivo,5,33
+glacies,glacies,sostantivo f.,il ghiaccio,ghiaccio,Aggettivo,2,33
+meridies,meridies,sostantivo m.,mezzogiorno,mezzogiorno,Aggettivo,2,33
+tegmen,tegmen,sostantivo n.,il vestito,vestito,Aggettivo,3,33
+brassica,brassica,sostantivo f.,cavolo,cavolo,Interiezione,2,32
+curatio,curatio,sostantivo f.,il carico,carico,Aggettivo,2,32
+fusus2,fusus,sostantivo m.,fuso,fuso,Aggettivo,2,31
+palatum,palatum,sostantivo n.,palato,palato,Aggettivo,2,31
+secta,secta,sostantivo f.,il partito,partito,Aggettivo,2,31
+adfor,adfor,verbo,parlare,parlare,Sostantivo,4,30
+libum,libum,sostantivo n.,il dolce,dolce,Aggettivo,6,30
+noxa,noxa,sostantivo f.,torto,torto,Aggettivo,2,30
+accola,accola,sostantivo m.,il vicino,vicino,Aggettivo,6,29
+epulor,epulor,verbo,mangiare,mangiare,Sostantivo,3,29
+fervor,fervor,sostantivo m.,il caldo,caldo,Aggettivo,4,29
+insero,insero,verbo,intercalare,intercalare,Aggettivo,5,29
+linum,linum,sostantivo n.,lino,lino,Aggettivo,2,29
+oliva,oliva,sostantivo f.,oliva,oliva,Aggettivo,2,29
+faex,faex,sostantivo f.,scarto,scarto,Aggettivo,2,28
+scando,scando,verbo,scalare,scalare,Aggettivo,4,28
+tabulatum,tabulatum,sostantivo n.,piano,piano,Avverbio,2,28
+provincialis,provincialis,sostantivo m.,provinciale,provinciale,Aggettivo,5,27
+venditor,venditor,sostantivo m.,venditore,venditore,Aggettivo,2,27
+lanx,lanx,sostantivo f.,il piatto,piatto,Aggettivo,5,26
+parasitus,parasitus,sostantivo m.,il parassita,parassita,Aggettivo,2,26
+comedo,comedo,verbo,mangiare,mangiare,Sostantivo,3,25
+commeo,commeo,verbo,circolare,circolare,Aggettivo,6,25
+compendium,compendium,sostantivo n.,il riassunto,riassunto,Aggettivo,3,25
+fulgur,fulgur,sostantivo n.,il lampo,lampo,Aggettivo,2,25
+solidum,solidum,sostantivo n.,il solido,solido,Aggettivo,3,25
+solitum,solitum,sostantivo n.,l'ordinario,ordinario,Aggettivo,2,25
+acumen,acumen,sostantivo n.,il tagliente,tagliente,Aggettivo,2,24
+baca,baca,sostantivo f.,oliva,oliva,Aggettivo,2,24
+conservator,conservator,sostantivo m.,salvatore,salvatore,Aggettivo,2,24
+conservator,conservator,sostantivo m.,difensore,difensore,Aggettivo,2,24
+contemptor,contemptor,sostantivo m.,lo spregiatore,spregiatore,Aggettivo,2,24
+medicamen,medicamen,sostantivo n.,il medicinale,medicinale,Aggettivo,2,24
+metallum,metallum,sostantivo n.,aria,aria,Interiezione,2,24
+occursus,occursus,sostantivo m.,l'incontro,incontro,Avverbio,2,24
+raptor,raptor,sostantivo m.,il ladro,ladro,Aggettivo,4,24
+cumulus,cumulus,sostantivo m.,colmo,colmo,Aggettivo,2,23
+vector,vector,sostantivo m.,passeggero,passeggero,Aggettivo,2,23
+bellator,bellator,sostantivo m.,il guerriero,guerriero,Aggettivo,2,22
+bellator,bellator,sostantivo m.,il combattente,combattente,Aggettivo,2,22
+gallus,gallus,sostantivo m.,il gallo,gallo,Aggettivo,5,22
+gallus,gallus,sostantivo m.,il Gallico,gallico,Aggettivo,2,22
+paratus,paratus,sostantivo m.,il preparativo,preparativo,Aggettivo,2,22
+rivalis,rivalis,sostantivo m.,rivale,rivale,Aggettivo,2,22
+corruptor,corruptor,sostantivo m.,corruttore,corruttore,Aggettivo,2,21
+costa,costa,sostantivo f.,il lato,lato,Aggettivo,2,21
+debitum,debitum,sostantivo n.,debito,debito,Aggettivo,2,21
+dispenso,dispenso,verbo,regolare,regolare,Aggettivo,4,21
+grammaticus2,grammaticus,sostantivo m.,grammatico,grammatico,Aggettivo,3,21
+professio,professio,sostantivo f.,ufficiale,ufficiale,Aggettivo,3,21
+reprehensio,reprehensio,sostantivo f.,critico,critico,Aggettivo,3,21
+velamen,velamen,sostantivo n.,il vestito,vestito,Aggettivo,3,21
+viola,viola,sostantivo f.,viola,viola,Aggettivo,2,21
+clavis,clavis,sostantivo f.,chiave,chiave,Aggettivo,3,20
+competitor,competitor,sostantivo m.,il concorrente,concorrente,Aggettivo,3,20
+sorbeo,sorbeo,verbo,bere,bere,Sostantivo,4,20
+stipula,stipula,sostantivo f.,paglia,paglia,Aggettivo,2,20
+stratum,stratum,sostantivo n.,letto,letto,Aggettivo,2,20
+adrideo,adrideo,verbo,piacere,piacere,Sostantivo,3,19
+auditorium,auditorium,sostantivo n.,pubblico,pubblico,Aggettivo,4,19
+obsonium,obsonium,sostantivo n.,piatto,piatto,Aggettivo,5,19
+opifex,opifex,sostantivo m.,artigiano,artigiano,Aggettivo,2,19
+savium,savium,sostantivo n.,il bacio,bacio,Aggettivo,2,19
+mulus,mulus,sostantivo m.,l'imbecille,imbecille,Aggettivo,4,18
+procus,procus,sostantivo m.,l'amante,amante,Aggettivo,2,18
+raeda,raeda,sostantivo f.,automobile,automobile,Aggettivo,2,18
+stramentum,stramentum,sostantivo n.,la paglia,paglia,Aggettivo,2,18
+consternatio,consternatio,sostantivo f.,il panico,panico,Aggettivo,3,17
+impes,impes,sostantivo,carico,carico,Aggettivo,2,17
+repertor,repertor,sostantivo m.,l'inventore,inventore,Aggettivo,2,17
+servator,servator,sostantivo m.,salvatore,salvatore,Aggettivo,2,17
+arena,arena,sostantivo f.,sabbia,sabbia,Aggettivo,2,16
+humor,humor,sostantivo m.,liquido,liquido,Aggettivo,2,16
+plostrum,plostrum,sostantivo n.,l'automobile,automobile,Aggettivo,2,16
+cinaedus,cinaedus,sostantivo m.,l'omosessuale,omosessuale,Aggettivo,3,15
+consaluto,consaluto,verbo,salutare,salutare,Aggettivo,2,15
+internuntius,internuntius,sostantivo m.,l'intermediario,intermediario,Aggettivo,2,15
+internuntius,internuntius,sostantivo m.,la parlamentare,parlamentare,Aggettivo,3,15
+inventor,inventor,sostantivo m.,l'inventore,inventore,Aggettivo,2,15
+inventum,inventum,sostantivo n.,la scoperta,scoperta,Aggettivo,2,15
+jejunium,ieiunium,sostantivo n.,digiuno,digiuno,Aggettivo,3,15
+mathematicus2,mathematicus,sostantivo m.,matematico,matematico,Aggettivo,2,15
+medens,medens,sostantivo m.,medico,medico,Aggettivo,5,15
+optimum,optimum,sostantivo n.,il meglio,meglio,Aggettivo,3,15
+palea,palea,sostantivo f.,paglia,paglia,Aggettivo,2,15
+quadrupes,quadrupes,sostantivo m.,quadrupede,quadrupede,Aggettivo,2,15
+verna,verna,sostantivo m.,l'indigeno,indigeno,Aggettivo,2,15
+adsentator,adsentator,sostantivo m.,adulatore,adulatore,Aggettivo,6,14
+aurora,aurora,sostantivo f.,il Levante,levante,Aggettivo,4,14
+carnufex,carnufex,sostantivo m.,il boia,boia,Aggettivo,2,14
+cursor,cursor,sostantivo m.,corridore,corridore,Aggettivo,2,14
+cursor,cursor,sostantivo m.,messaggero,messaggero,Aggettivo,2,14
+deprecatio,deprecatio,sostantivo f.,la maledizione,maledizione,Interiezione,2,14
+ephebus,ephebus,sostantivo m.,l'adolescente,adolescente,Aggettivo,2,14
+indigena,indigena,sostantivo m.,l'indigeno,indigeno,Aggettivo,2,14
+redemptor,redemptor,sostantivo m.,appaltatore,appaltatore,Aggettivo,3,14
+vectura,vectura,sostantivo f.,l'automobile,automobile,Aggettivo,2,14
+inedia,inedia,sostantivo f.,il digiuno,digiuno,Aggettivo,3,13
+tegimentum,tegimentum,sostantivo n.,il vestito,vestito,Aggettivo,3,13
+amiculum,amiculum,sostantivo n.,il vestito,vestito,Aggettivo,3,12
+caballus,caballus,sostantivo m.,castrato,castrato,Aggettivo,3,12
+exsecratio,exsecratio,sostantivo f.,la maledizione,maledizione,Interiezione,2,12
+purgamentum,purgamentum,sostantivo n.,scarto,scarto,Aggettivo,2,12
+regulus,regulus,sostantivo m.,principe,principe,Aggettivo,3,12
+suffragator,suffragator,sostantivo m.,sostenitore,sostenitore,Aggettivo,2,12
+cedrus,cedrus,sostantivo f.,cedro,cedro,Aggettivo,2,11
+echinus2,echinus,sostantivo m.,riccio,riccio,Aggettivo,2,11
+ingressus,ingressus,sostantivo m.,il passo,passo,Aggettivo,2,11
+regnator,regnator,sostantivo m.,sovrano,sovrano,Aggettivo,3,11
+cantor,cantor,sostantivo m.,cantore,cantore,Aggettivo,2,10
+inventio,inventio,sostantivo f.,scoperta,scoperta,Aggettivo,2,10
+largitor,largitor,sostantivo m.,donatore,donatore,Aggettivo,2,10
+later,later,sostantivo m.,mattone,mattone,Aggettivo,2,10
+operarius2,operarius,sostantivo m.,operaio,operaio,Aggettivo,2,10
+proventus,proventus,sostantivo m.,raccolto,raccolto,Aggettivo,3,10
+imitator,imitator,sostantivo m.,imitatore,imitatore,Aggettivo,2,9
+inculco,inculco,verbo,calcare,calcare,Sostantivo,3,9
+permissus,permissus,sostantivo m.,il permesso,permesso,Aggettivo,2,9
+quadrans,quadrans,sostantivo m.,un quarto,quarto,Numerale ordinale,2,9
+rubigo,rubigo,sostantivo f.,ruggine,ruggine,Aggettivo,2,9
+sponsus,sponsus,sostantivo m.,il fidanzato,fidanzato,Aggettivo,2,9
+mannus,mannus,sostantivo m.,cavallino,cavallino,Aggettivo,2,8
+quadruplum,quadruplum,sostantivo n.,quadruplo,quadruplo,Aggettivo,3,8
+ruta,ruta,sostantivo f.,via,via,Avverbio,6,8
+adulator,adulator,sostantivo m.,adulatore,adulatore,Aggettivo,6,7
+concessus,concessus,sostantivo m.,il permesso,permesso,Aggettivo,2,7
+conductor,conductor,sostantivo m.,appaltatore,appaltatore,Aggettivo,3,7
+duplum,duplum,sostantivo n.,doppio,doppio,Aggettivo,7,7
+ferrugo,ferrugo,sostantivo f.,ruggine,ruggine,Aggettivo,2,7
+palliolum,palliolum,sostantivo n.,cappuccio,cappuccio,Aggettivo,2,7
+professor,professor,sostantivo m.,maestro,maestro,Aggettivo,2,7
+prunum,prunum,sostantivo n.,prugna,prugna,Aggettivo,2,7
+simulator,simulator,sostantivo m.,simulatore,simulatore,Aggettivo,2,7
+clangor,clangor,sostantivo m.,squillo,squillo,Aggettivo,2,6
+euripus,euripus,sostantivo m.,stretto,stretto,Aggettivo,7,6
+fluentum,fluentum,sostantivo n.,corrente,corrente,Aggettivo,6,6
+germen,germen,sostantivo n.,il bambino,bambino,Aggettivo,3,6
+grassator,grassator,sostantivo m.,brigante,brigante,Aggettivo,3,6
+historicus,historicus,sostantivo m.,lo storico,storico,Aggettivo,5,6
+jurisconsultus,iurisconsultus,sostantivo m.,giurista,giurista,Aggettivo,2,6
+perduellis,perduellis,sostantivo m.,il nemico,nemico,Aggettivo,6,6
+praepositus,praepositus,sostantivo m.,ufficiale,ufficiale,Aggettivo,3,6
+pruna,pruna,sostantivo f.,prugna,prugna,Aggettivo,2,6
+veterator,veterator,sostantivo m.,imbroglione,imbroglione,Aggettivo,2,6
+ascriptor,ascriptor,sostantivo m.,sostenitore,sostenitore,Aggettivo,2,5
+caudex2,caudex,sostantivo m.,tronco,tronco,Aggettivo,3,5
+crustulum,crustulum,sostantivo n.,dolce,dolce,Aggettivo,6,5
+fictor,fictor,sostantivo m.,artigiano,artigiano,Aggettivo,2,5
+idiota,idiota,sostantivo m.,profano,profano,Aggettivo,5,5
+ratiocinor,ratiocinor,verbo,ragionare,ragionare,Sostantivo,2,5
+viriditas,viriditas,sostantivo f.,verde,verde,Aggettivo,5,5
+adsertor,adsertor,sostantivo m.,difensore,difensore,Aggettivo,2,4
+cerdo,cerdo,sostantivo m.,artigiano,artigiano,Aggettivo,2,4
+circumscriptor,circumscriptor,sostantivo m.,truffatore,truffatore,Aggettivo,2,4
+congressio,congressio,sostantivo f.,incontro,incontro,Avverbio,2,4
+gluten,gluten,sostantivo n.,colla,colla,Preposizione,2,4
+legulus,legulus,sostantivo m.,raccoglitore,raccoglitore,Aggettivo,2,4
+philologus2,philologus,sostantivo m.,studioso,studioso,Aggettivo,2,4
+puerulus,puerulus,sostantivo m.,bambino,bambino,Aggettivo,3,4
+stramen,stramen,sostantivo n.,paglia,paglia,Aggettivo,2,4
+structor,structor,sostantivo m.,costruttore,costruttore,Aggettivo,2,4
+suillus,suillus,aggettivo,suino,suino,Sostantivo,2,4
+adeps,adeps,sostantivo m.,grasso,grasso,Aggettivo,2,3
+adolescens,adolescens,sostantivo m.,l'adolescente,adolescente,Aggettivo,2,3
+aedificator,aedificator,sostantivo m.,costruttore,costruttore,Aggettivo,2,3
+auxiliator,auxiliator,sostantivo m.,soccorritore,soccorritore,Aggettivo,2,3
+bipes2,bipes,sostantivo m.,bipede,bipede,Aggettivo,2,3
+calceo,calceo,verbo,calzare,calzare,Sostantivo,4,3
+conciliator,conciliator,sostantivo m.,mediatore,mediatore,Aggettivo,2,3
+crocum,crocum,sostantivo n.,zafferano,zafferano,Aggettivo,2,3
+dator,dator,sostantivo m.,donatore,donatore,Aggettivo,2,3
+excrementum,excrementum,sostantivo n.,scarto,scarto,Aggettivo,2,3
+exodium,exodium,sostantivo n.,la fine,fine,Aggettivo,2,3
+hilla,hilla,sostantivo f.,intestino,intestino,Aggettivo,2,3
+incussus2,incussus,sostantivo m.,urto,urto,Aggettivo,2,3
+nanus,nanus,sostantivo m.,nano,nano,Aggettivo,4,3
+observator,observator,sostantivo m.,osservatore,osservatore,Aggettivo,2,3
+occursatio,occursatio,sostantivo f.,incontro,incontro,Avverbio,2,3
+osculatio,osculatio,sostantivo f.,il bacio,bacio,Aggettivo,2,3
+pararius2,pararius,sostantivo m.,intermediario,intermediario,Aggettivo,2,3
+praecursor,praecursor,sostantivo m.,precursore,precursore,Aggettivo,2,3
+praehibeo,praehibeo,verbo,dare,dare,Sostantivo,3,3
+reprehensor,reprehensor,sostantivo m.,critico,critico,Aggettivo,3,3
+strabo2,strabo,sostantivo m.,strabico,strabico,Aggettivo,2,3
+strictor,strictor,sostantivo m.,raccoglitore,raccoglitore,Aggettivo,2,3
+sycophanta,sycophanta,sostantivo m.,imbroglione,imbroglione,Aggettivo,2,3
+textus2,textus,sostantivo m.,tessuto,tessuto,Aggettivo,2,3
+vibex,vibex,sostantivo f.,livido,livido,Aggettivo,2,3
+aurifex,aurifex,sostantivo m.,orafo,orafo,Aggettivo,2,2
+conflictus,conflictus,sostantivo m.,l'urto,urto,Aggettivo,2,2
+inacesco,inacesco,verbo,dispiacere,dispiacere,Sostantivo,4,2
+maledictio,maledictio,sostantivo f.,maledizione,maledizione,Interiezione,2,2
+septemtrio,septemtrio,sostantivo m.,sette,sette,Numerale cardinale,2,2
+victito,victito,verbo,vivere,vivere,Sostantivo,3,2
+albor,albor,sostantivo m.,bianco,bianco,Aggettivo,5,1
+commeto,commeto,verbo,andare,andare,Sostantivo,4,1
+concursio,concursio,sostantivo f.,incontro,incontro,Avverbio,2,1
+ficus,ficus,sostantivo f.,fico,fico,Aggettivo,2,1
+glutinum,glutinum,sostantivo n.,colla,colla,Preposizione,2,1
+holocaustum,holocaustum,sostantivo n.,olocausto,olocausto,Aggettivo,2,1
+indumentum,indumentum,sostantivo n.,vestito,vestito,Aggettivo,3,1
+intercalo,intercalo,verbo,intercalare,intercalare,Aggettivo,5,1
+malum,malum,sostantivo n.,male,male,Avverbio,2,1
+medela,medela,sostantivo f.,il medicinale,medicinale,Aggettivo,2,1
+meditullium,meditullium,sostantivo n.,mezzo,mezzo,Aggettivo,7,1
+orchesta,orchesta,sostantivo m.,il ballerino,ballerino,Aggettivo,2,1
+physicus,physicus,sostantivo m.,fisico,fisico,Aggettivo,4,1
+physicus,physicus,sostantivo m.,naturalista,naturalista,Aggettivo,2,1
+presbyter,presbyter,sostantivo m.,vecchio,vecchio,Aggettivo,2,1
+servus,servus,sostantivo m.,schiavo,schiavo,Aggettivo,5,1
+tegumentum,tegumentum,sostantivo n.,il vestito,vestito,Aggettivo,3,1

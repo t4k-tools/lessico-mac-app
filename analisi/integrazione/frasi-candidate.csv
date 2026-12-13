@@ -1,0 +1,186 @@
+﻿posizione,id,lemma,frequenza,forma,id_fonte,frase_esistente,traduzione_esistente
+203,longus,longus,1018,longa,vita,"Vita brevis, ars longa.","La vita è breve, l’arte è lunga."
+207,gratia,gratia,981,gratias,deus,Diis gratias agunt.,Ringraziano gli dèi.
+212,dolor,dolor,967,dolorem,fero,Fortiter dolorem fert.,Sopporta il dolore con coraggio.
+224,bene,bene,936,bene,liberi,Liberos bene educat.,Educa bene i figli.
+227,cura,cura,932,cura,magnus,Magna cum cura scribit.,Scrive con grande cura.
+228,aetas,aetas,918,Aetas,senectus2,Aetas senecta venit.,Giunge la vecchiaia.
+243,valeo,valeo,898,valeo,ceterum,Ceterum valeo.,Per il resto sto bene.
+246,intellego,intellego,890,intellegam,ut,Disco ut intellegam.,Studio per capire.
+249,sentio,sentio,883,sentio,contra,Ego contra sentio.,Io la penso diversamente.
+251,legatus,legatus,879,Legatus,rex,Legatus apud regem manet.,L’ambasciatore rimane presso il re.
+252,signum,signum,877,Signum,cohors,Signum cohortis videmus.,Vediamo l’insegna della coorte.
+263,finis,finis,840,finibus,extermino,Hostes finibus exterminant.,Scacciano i nemici dal territorio.
+264,ignis,ignis,840,igne,aes,Aes igne conflat.,Fonde il bronzo con il fuoco.
+270,recipio,recipio,812,recepit,proximum,In proximum se recepit.,Si ritirò nel luogo più vicino.
+271,pes,pes,811,Pedibus,solum,Pedibus solum conterit.,Calpesta il suolo con i piedi.
+281,quantus,quantus,789,Quanti,liceo,Quanti haec licent?,Quanto costano queste cose?
+286,equus,equus,774,equos,consterno,Clamor equos consternat.,Il clamore spaventa i cavalli.
+294,telum,telum,761,Telum,intorqueo,Telum in hostem intorquet.,Scaglia un dardo contro il nemico.
+295,oppidum,oppidum,758,Oppidum,inpugno,Oppidum inpugnant.,Assalgono la città fortificata.
+296,poena,poena,747,Poena,plecto,Poena plectitur.,Subisce una punizione.
+315,servo,servo,708,servant,excubiae,Excubiae portas servant.,Le sentinelle sorvegliano le porte.
+324,cado,cado,687,cadat,ne2,Timeo ne cadat.,Temo che cada.
+332,libertas,libertas,674,libertatem,assero,Servum in libertatem asserit.,Rivendica la libertà dello schiavo.
+339,respondeo,respondeo,659,responde,an,Manes an abis? Vel nunc responde.,Resti o te ne vai? Rispondi anche subito.
+344,rogo,rogo,653,Rogat,uti,Rogat uti veniam.,Chiede che io venga.
+345,laudo,laudo,652,laudor,a,A Marco laudor.,Sono lodato da Marco.
+347,paucus,paucus,648,Pauca,praefor,Pauca praefatur.,Premette poche parole.
+357,ostendo,ostendo,631,ostendit,dens,Puer dentes ostendit.,Il bambino mostra i denti.
+360,amicitia,amicitia,622,Amicitia,bonum,Amicitia verum bonum est.,L’amicizia è un vero bene.
+366,jaceo,iaceo,616,iacent,arma,Arma in terra iacent.,Le armi giacciono a terra.
+367,cupio,cupio,613,cupit,tanto,"Quanto plura habet, tanto plura cupit.","Quanto più possiede, tanto più desidera."
+369,pervenio,pervenio,610,perveniunt,legio,Legiones ad flumen perveniunt.,Le legioni giungono al fiume.
+373,aurum,aurum,601,aurum,plus2,Virtutem plus quam aurum aestumat.,Stima la virtù più dell’oro.
+374,mons,mons,600,montes,altus,Altos montes suspicit.,Alza lo sguardo verso gli alti monti.
+380,uxor,uxor,596,Uxorem,duco,Uxorem duxit.,Si sposò.
+381,cedo,cedo,595,cedimus,necessario,Necessario cedimus.,Cediamo per necessità.
+384,adhuc,adhuc,591,adhuc,exto,Monimentum adhuc extat.,Il monumento esiste ancora.
+395,sermo,sermo,576,Sermones,sero,Sermones serit.,Intreccia discorsi.
+418,laetus,laetus,548,laetus,tam,Tam laetus est ut rideat.,È così felice che ride.
+430,templum,templum,529,Templum,dea,Templum deae sacrat.,Consacra un tempio alla dea.
+435,juvenis,iuvenis,521,Iuvenis,comptus,Iuvenis comptus adest.,È presente un giovane elegante.
+437,victor,victor,519,victor,athleta,Athleta victor discessit.,L’atleta se ne andò vincitore.
+441,convenio,convenio,515,convenit,multus,Multa plebes convenit.,Si raduna molta gente.
+448,solvo,solvo,510,solvit,portorium,Mercator portorium solvit.,Il mercante paga il dazio.
+451,litus,litus,507,litus,adluo,Mare litus adluit.,Il mare bagna la costa.
+458,nascor,nascor,502,natus,verna,Verna in domo natus est.,Lo schiavo è nato in casa.
+465,tres,tres,496,Tres,annus,Tres annos Romae mansit.,Rimase a Roma per tre anni.
+470,abeo,abeo,489,abis,an,Manes an abis? Vel nunc responde.,Resti o te ne vai? Rispondi anche subito.
+475,saxum,saxum,482,Saxum,profundum,Saxum in profundum detrudit.,Spinge il masso nell’abisso.
+479,desum,desum,474,deerat,itaque,Aqua deerat. Itaque exercitus castra reliquit.,Mancava l’acqua. Perciò l’esercito lasciò il campo.
+484,praeda,praeda,472,Praedam,aeque,Praedam aeque partitur.,Divide il bottino in parti uguali.
+486,senex,senex,471,Senes,revereor,Senes reveretur.,Rispetta gli anziani.
+499,emo,emo,459,emit,sector,Sector bona emit.,Il compratore acquista i beni all’asta.
+504,campus,campus,456,campum,meo,Flumen per medium campum meat.,Il fiume scorre in mezzo alla pianura.
+507,nobilis,nobilis,455,nobilis,genus,"Genere nobilis erat, natura mitis.",Era nobile di nascita e mite per natura.
+512,vultus,vultus,448,Vultum,obverto,Vultum soli obvertit.,Rivolge il viso al sole.
+521,reus,reus,441,reum,severe,Iudex reum severe multat.,Il giudice punisce severamente l’imputato.
+528,vestis,vestis,438,veste,lectus,Lectum veste operit.,Copre il letto con un telo.
+531,frumentum,frumentum,437,Frumentum,sero2,Frumentum mature serit.,Semina il grano per tempo.
+536,queror,queror,435,queritur,jure,Iure queritur.,Si lamenta a buon diritto.
+543,posco,posco,425,poscit,exactor,Exactor pecuniam poscit.,L’esattore esige il denaro.
+556,magistratus,magistratus,415,Magistratum,peculatus,Magistratum peculatus accusant.,Accusano il magistrato di peculato.
+565,discedo,discedo,408,discesserunt,cum2,"Cum Caesar venisset, milites discesserunt.","Quando Cesare fu arrivato, i soldati partirono."
+573,exspecto,exspecto,404,exspectas,ergo,Tempus est. Ergo eamus. Quid igitur exspectas?,"È ora. Dunque andiamo. Che cosa aspetti, allora?"
+578,pugna,pugna,402,pugnam,instinguo,Ira eum ad pugnam instinguit.,L’ira lo spinge alla lotta.
+579,pulcher,pulcher,402,pulcher,color,Color rosae pulcher est.,Il colore della rosa è bello.
+587,exeo,exeo,399,exeunt,ex,Milites ex castris exeunt.,I soldati escono dall’accampamento.
+591,clamor,clamor,398,Clamor,somnus,Clamor somnum turbat.,Il rumore disturba il sonno.
+597,gaudeo,gaudeo,395,Gaudeo,quod,Gaudeo quod ades.,Sono felice perché sei qui.
+601,erro,erro,391,errat,manifesto,Manifesto errat.,È evidente che sbaglia.
+602,pugno,pugno,391,pugnant,pro,Pro patria pugnant.,Combattono per la patria.
+604,murus,murus,390,Murus,collabor,Murus collabitur.,Il muro crolla.
+609,tego,tego,388,tegit,caligo2,Caligo montes tegit.,La nebbia avvolge i monti.
+619,frango,frango,379,frangit,claustrum,Claustrum portae frangit.,Spezza la sbarra della porta.
+631,sedeo,sedeo,373,sedemus,sub,Sub arbore sedemus.,Sediamo sotto un albero.
+647,morbus,morbus,363,Morbus,vis,Morbus vires infringit.,La malattia indebolisce le forze.
+654,brevis,brevis,358,brevis,vita,"Vita brevis, ars longa.","La vita è breve, l’arte è lunga."
+657,proficiscor,proficiscor,358,profecti,exim,Exim profecti sunt.,Poi partirono.
+675,accuso,accuso,345,accusant,peculatus,Magistratum peculatus accusant.,Accusano il magistrato di peculato.
+693,taceo,taceo,337,tacere,jus,Ius est tacere.,È lecito tacere.
+703,portus,portus,333,portum,dirigo,Navem recta ad portum dirigit.,Dirige la nave dritta verso il porto.
+725,filia,filia,326,Filia,rex,Filia regis adest.,È presente la figlia del re.
+726,precor,precor,326,precatur,diva,Divam precatur.,Invoca la dea.
+730,dono,dono,324,donat,large,Large donat.,Dona generosamente.
+731,fleo,fleo,324,fleo,at,"Tu rides, at ego fleo.","Tu ridi, ma io piango."
+734,insidiae,insidiae,321,insidias,subito,Subito in insidias incidit.,Cade improvvisamente in un’imboscata.
+742,donum,donum,316,donum,bellus,Bellum est hoc donum.,Questo regalo è grazioso.
+743,epistula,epistula,316,Epistulam,tuus,Epistulam tuam accepi.,Ho ricevuto la tua lettera.
+744,cano,cano,315,canit,fides2,Fidibus canit.,Suona la lira.
+745,procedo,procedo,315,procedunt,atque,Milites atque equites procedunt.,Avanzano i soldati e i cavalieri.
+746,difficilis,difficilis,314,difficile,sane,Sane difficile est.,È davvero difficile.
+754,cresco,cresco,311,crescit,altus,Populus alta crescit.,Cresce un pioppo alto.
+801,rego,rego,296,regitur,civitas,Civitas legibus regitur.,Lo Stato è governato dalle leggi.
+805,opinio,opinio,293,Opinio,vulgaris,Opinio vulgaris est.,È un’opinione comune.
+820,laboro,laboro,287,laborat,tamen,"Fessus est, tamen laborat.","È stanco, eppure lavora."
+825,hospes,hospes,285,hospiti,scyphus,Scyphum hospiti subripit.,Sottrae una coppa all’ospite.
+840,cibus,cibus,281,Cibum,condio,Cibum sale condit.,Condisce il cibo con sale.
+852,repente,repente,278,repente,turbo2,Turbo repente cooritur.,Si leva all’improvviso un turbine.
+855,delecto,delecto,275,delectat,puella,Cantus puellae me delectat.,Il canto della ragazza mi rallegra.
+862,nuntius,nuntius,274,nuntium,quidam,Quidam eques nuntium rettulit.,Un cavaliere riferì la notizia.
+877,ripa,ripa,269,ripam,appello,Cumbam ad ripam appellit.,Fa approdare la barca alla riva.
+899,surgo,surgo,262,surrexit,tum,"Tum surrexit, deinde locutus est.","Allora si alzò, poi parlò."
+900,intro,intro,261,intrat,secretus,Adytum secretum intrat.,Entra nella parte più nascosta del santuario.
+906,terreo,terreo,259,terreor,discursus,Discursu puerorum terreor.,L’andirivieni dei ragazzi mi spaventa.
+907,aperio,aperio,258,aperit,caput,Caput levat et oculos aperit.,Alza il capo e apre gli occhi.
+908,doleo,doleo,258,dolet,perfidia,Propter perfidiam amici dolet.,Soffre per la slealtà dell’amico.
+919,fons,fons,254,fontem,inpurus,Aqua inpura fontem contaminat.,L’acqua impura contamina la fonte.
+935,pendeo,pendeo,250,pendet,balteus,Clavis e balteo pendet.,La chiave pende dalla cintura.
+938,appareo,appareo,249,apparet,incultus,Incultus agri apparet.,È evidente l’abbandono del campo.
+943,ruo,ruo,248,ruit,princeps,Princeps in proelium ruit.,Si lancia per primo in battaglia.
+959,servio,servio,245,Servire,dedignor,Servire dedignatur.,Disdegna di servire.
+987,curro,curro,237,currit,qui2,Puer qui currit frater meus est.,Il ragazzo che corre è mio fratello.
+993,rideo,rideo,237,ridet,nec,Nec ridet nec plorat.,Non ride e non piange.
+997,senator,senator,236,senatores,adlego,Novos senatores adlegunt.,Scelgono altri senatori.
+1021,lapis,lapis,230,lapide,nomen,Nomen in lapide incidit.,Incide il nome sulla pietra.
+1027,evenio,evenio,229,evenit,prospere,Res prospere evenit.,La cosa va a buon fine.
+1073,pario,pario,217,parit,parvus,Parvum beneficium magnam gratiam parit.,Un piccolo favore genera grande riconoscenza.
+1091,poeta,poeta,213,Poetas,praecipue,Poetas praecipue amo.,Amo soprattutto i poeti.
+1113,capillus,capillus,207,capillorum,comptus2,Comptus capillorum placet.,Piace l’acconciatura dei capelli.
+1118,adjuvo,adiuvo,206,adiuvare,possum,Potesne me adiuvare?,Puoi aiutarmi?
+1120,collis,collis,206,colle,situs,Urbs in colle sita est.,La città si trova su un colle.
+1139,velum,velum,203,Vela,commode,Vela ventis commode accommodat.,Adatta opportunamente le vele ai venti.
+1191,praetereo,praetereo,195,praetereunt,promunturium,Nautae promunturium praetereunt.,I marinai oltrepassano il promontorio.
+1213,neglego,neglego,192,neglegit,commodum,Commodum privatum neglegit.,Trascura il vantaggio personale.
+1214,sanus,sanus,192,sana,corpus,Mens sana in corpore sano sit.,Ci sia una mente sana in un corpo sano.
+1215,sono,sono,192,sonat,lene,Lene sonat.,Risuona dolcemente.
+1224,fessus,fessus,190,fessus,enim,"Manet, fessus enim est.","Rimane, infatti è stanco."
+1278,advenio,advenio,178,advenit,primus,Duo fratres currunt. Marcus primus advenit.,Due fratelli corrono. Marco arriva per primo.
+1279,celebro,celebro,178,celebrant,publicus,Sacrum publicum celebrant.,Celebrano una cerimonia pubblica.
+1296,fortiter,fortiter,176,Fortiter,fero,Fortiter dolorem fert.,Sopporta il dolore con coraggio.
+1315,vinculum,vinculum,173,vinculis,constringo,Ream vinculis constringit.,Lega l’imputata con catene.
+1350,ramus,ramus,168,Ramos,recido,Ramos recidit.,Taglia i rami.
+1367,medicus,medicus,166,medicum,accerso,Pater medicum accersit.,Il padre fa chiamare il medico.
+1368,nequeo,nequeo,166,nequit,set,"Vult, set nequit.","Vuole, ma non può."
+1385,mitis,mitis,164,mitis,genus,"Genere nobilis erat, natura mitis.",Era nobile di nascita e mite per natura.
+1388,idoneus,idoneus,163,idoneo,locus,Castra loco idoneo posuit.,Pose l’accampamento in un luogo adatto.
+1442,habito,habito,155,habitant,extra,Extra moenia habitant.,Abitano fuori dalle mura.
+1450,levo,levo,154,levat,caput,Caput levat et oculos aperit.,Alza il capo e apre gli occhi.
+1587,canto,canto,137,cantat,dum,"Dum ambulat, saepe cantat.","Mentre cammina, canta spesso."
+1613,minuo,minuo,134,minuit,senecta,Senecta vires minuit.,La vecchiaia riduce le forze.
+1635,gladiator,gladiator,132,Gladiator,rudis,Gladiator rudem accipit.,Il gladiatore riceve la spada di legno.
+1668,resto,resto,129,restat,tantum,Tantum aqua restat.,Rimane soltanto acqua.
+1675,festino,festino,128,festinas,nisi,"Nisi festinas, sero venies.","Se non ti affretti, arriverai tardi."
+1691,retro,retro,126,retro,retorqueo,Oculos retro retorquet.,Volge indietro gli occhi.
+1708,dissero,dissero,124,disserit,philosophus,Philosophus de vita disserit.,Il filosofo discute della vita.
+1747,nix,nix,120,Nix,obtego,Nix agros obtegit.,La neve ricopre i campi.
+1797,fulgeo,fulgeo,115,fulget,ornatus,Ornatus regis fulget.,L’abbigliamento del re risplende.
+1799,mentior,mentior,115,mentiri,turpe,Turpe est mentiri.,È vergognoso mentire.
+1809,custodio,custodio,113,custodit,lar,Lar domum custodit.,Il Lare protegge la casa.
+1828,titulus,titulus,112,Titulus,liber2,Titulus libri brevis est.,Il titolo del libro è breve.
+1842,navigo,navigo,110,navigamus,contra2,Contra ventum navigamus.,Navighiamo controvento.
+1881,nauta,nauta,107,Nauta,altum,Nauta altum emetitur.,Il marinaio percorre il mare aperto.
+1889,pastor,pastor,106,Pastor,pecus,Pastor pecus tutatur.,Il pastore protegge il bestiame.
+1890,pulso,pulso,106,pulsat,lyra,Lyram belle pulsat.,Suona bene la lira.
+1912,dormio,dormio,104,dormit,male,Male dormit.,Dorme male.
+1913,floreo,floreo,104,florent,hortus,Rosae in horto florent.,Le rose fioriscono in giardino.
+1995,futurus,futurus,98,futura,vere,Vere futura praedicit.,Predice correttamente il futuro.
+2010,pomum,pomum,97,pomis,fetus2,Arbor pomis feta est.,L’albero è carico di frutti.
+2014,vas,vas,97,Vas,aqua,Vas aquae plenum est.,Il vaso è pieno d’acqua.
+2056,porticus,porticus,94,porticum,astruo,Domui porticum astruit.,Aggiunge un portico alla casa.
+2087,subvenio,subvenio,92,subvenire,miser,Miseris subvenire solet.,È solito soccorrere gli infelici.
+2131,sal,sal,89,sale,condio,Cibum sale condit.,Condisce il cibo con sale.
+2158,ambulo,ambulo,87,ambulat,ego,Amicus mecum ambulat.,Un amico cammina con me.
+2238,folium,folium,82,folia,late,Ventus folia late disicit.,Il vento sparge le foglie tutt’intorno.
+2293,fluvius,fluvius,79,Fluvius,latus2,Fluvius latus est.,Il fiume è largo.
+2325,conviva,conviva,77,Convivae,cenatio,Convivae in cenatione sedent.,Gli invitati siedono nella sala da pranzo.
+2327,funis,funis,77,Funes,adtraho,Funes ad se adtrahit.,Tira a sé le funi.
+2331,nato,nato,77,natant,mare,In mari natant.,Nuotano in mare.
+2419,sudor,sudor,73,Sudorem,detergeo,Sudorem deterget.,Si asciuga il sudore.
+2498,panis,panis,69,Panem,edo,Panem modice edit.,Mangia pane con moderazione.
+2597,mercator,mercator,65,Mercator,portorium,Mercator portorium solvit.,Il mercante paga il dazio.
+2730,ploro,ploro,61,plorat,nec,Nec ridet nec plorat.,Non ride e non piange.
+2901,nutrio,nutrio,55,nutrit,fetus,Ovis fetum nutrit.,La pecora nutre il piccolo.
+2930,pallium,pallium,54,pallio,amicio,Puerum pallio amicit.,Avvolge il bambino in un mantello.
+3074,discipulus,discipulus,50,discipulos,adhortor,Magister discipulos ad studium adhortatur.,Il maestro incoraggia gli allievi allo studio.
+3239,quasso,quasso,46,quassat,navis,Tempestas naves quassat.,La tempesta scuote le navi.
+3424,salto,salto,42,saltat,satyrus,Satyrus in silva saltat.,Un satiro danza nel bosco.
+3693,plaustrum,plaustrum,36,Plaustro,eveho,Plaustro fenum evehit.,Trasporta via il fieno con un carro.
+4049,nidus,nidus,30,nidos,frons,Avis nidos fronde occulit.,L’uccello nasconde i nidi tra le fronde.
+4358,heri,heri,26,Heri,venio,Heri veni.,Sono arrivato ieri.
+4534,ligo,ligo,24,ligat,arte,Arte ligat.,Lega strettamente.
+4693,gallina,gallina,22,gallinam,pullus,Pullus gallinam sequitur.,Il pulcino segue la gallina.
+4974,augustus,augustus,19,Augustus,divus,Divus Augustus colitur.,Si venera il divino Augusto.
+5324,venator,venator,17,Venator,fera,Venator feras sectatur.,Il cacciatore insegue le belve.
+10026,servus,servus,1,Servum,assero,Servum in libertatem asserit.,Rivendica la libertà dello schiavo.

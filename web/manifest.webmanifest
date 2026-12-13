@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Lessico · Dizionario latino e italiano",
+  "short_name": "Lessico",
+  "description": "Dizionario latino e italiano con analisi delle forme, grammatica e preferiti offline.",
+  "lang": "it",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "icons": [
+    {"src":"/icone/lessico-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"/icone/lessico-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

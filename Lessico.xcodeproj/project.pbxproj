@@ -1,0 +1,69 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+   AA0000000000000000000001 = {
+     isa = PBXProject;
+     attributes = { BuildIndependentTargetsInParallel = YES; };
+     buildConfigurationList = FF0000000000000000000001;
+     compatibilityVersion = "Xcode 14.0";
+     developmentRegion = it;
+     hasScannedForEncodings = 0;
+     knownRegions = (it, Base);
+     mainGroup = BB0000000000000000000001;
+     productRefGroup = BB0000000000000000000002;
+     projectDirPath = "";
+     projectRoot = "";
+     targets = (AA0000000000000000000002,);
+   };
+   AA0000000000000000000002 = {
+     isa = PBXNativeTarget;
+     buildConfigurationList = FF0000000000000000000002;
+     buildPhases = (EE0000000000000000000001, EE0000000000000000000002, EE0000000000000000000003,);
+     buildRules = ();
+     dependencies = ();
+     name = Lessico;
+     productName = Lessico;
+     productReference = CC0000000000000000000001;
+     productType = "com.apple.product-type.application";
+   };
+   BB0000000000000000000001 = {
+     isa = PBXGroup;
+     children = (CC0000000000000000000002, CC0000000000000000000003, CC0000000000000000000004, CC0000000000000000000005, CC0000000000000000000006, CC0000000000000000000007, CC0000000000000000000008, CC0000000000000000000009, CC000000000000000000000A, CC000000000000000000000B, BB0000000000000000000002,);
+     sourceTree = "<group>";
+   };
+   BB0000000000000000000002 = { isa = PBXGroup; children = (CC0000000000000000000001,); name = Products; sourceTree = "<group>"; };
+   CC0000000000000000000001 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = Lessico.app; sourceTree = BUILT_PRODUCTS_DIR; };
+   CC0000000000000000000002 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Lessico.swift; sourceTree = "<group>"; };
+   CC0000000000000000000003 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/LessicoApp.swift; sourceTree = "<group>"; };
+   CC0000000000000000000004 = { isa = PBXFileReference; lastKnownFileType = file; path = dati/dizionario.sqlite; sourceTree = "<group>"; };
+   CC0000000000000000000005 = { isa = PBXFileReference; lastKnownFileType = text; path = fonti/collatinus/LICENSE; sourceTree = "<group>"; };
+   CC0000000000000000000006 = { isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App/Lessico.xcconfig; sourceTree = "<group>"; };
+   CC0000000000000000000007 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+   CC0000000000000000000008 = { isa = PBXFileReference; lastKnownFileType = text; path = fonti/perseus/passi.tsv; sourceTree = "<group>"; };
+   DD0000000000000000000006 = { isa = PBXBuildFile; fileRef = CC0000000000000000000008; };
+   CC0000000000000000000009 = { isa = PBXFileReference; lastKnownFileType = text; path = fonti/perseus/Crediti.txt; sourceTree = "<group>"; };
+   DD0000000000000000000007 = { isa = PBXBuildFile; fileRef = CC0000000000000000000009; };
+   CC000000000000000000000A = { isa = PBXFileReference; lastKnownFileType = text; path = fonti/words/LICENCE.txt; sourceTree = "<group>"; };
+   DD0000000000000000000008 = { isa = PBXBuildFile; fileRef = CC000000000000000000000A; };
+   CC000000000000000000000B = { isa = PBXFileReference; lastKnownFileType = text; path = fonti/perseus/intestazione.txt; sourceTree = "<group>"; };
+   DD0000000000000000000009 = { isa = PBXBuildFile; fileRef = CC000000000000000000000B; };
+   DD0000000000000000000001 = { isa = PBXBuildFile; fileRef = CC0000000000000000000002; };
+   DD0000000000000000000002 = { isa = PBXBuildFile; fileRef = CC0000000000000000000003; };
+   DD0000000000000000000003 = { isa = PBXBuildFile; fileRef = CC0000000000000000000004; };
+   DD0000000000000000000004 = { isa = PBXBuildFile; fileRef = CC0000000000000000000005; };
+   DD0000000000000000000005 = { isa = PBXBuildFile; fileRef = CC0000000000000000000007; };
+   EE0000000000000000000001 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (DD0000000000000000000001, DD0000000000000000000002,); runOnlyForDeploymentPostprocessing = 0; };
+   EE0000000000000000000002 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+   EE0000000000000000000003 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (DD0000000000000000000003, DD0000000000000000000004, DD0000000000000000000005, DD0000000000000000000006, DD0000000000000000000007, DD0000000000000000000008, DD0000000000000000000009, ); runOnlyForDeploymentPostprocessing = 0; };
+   FF0000000000000000000001 = { isa = XCConfigurationList; buildConfigurations = (FF0000000000000000000003, FF0000000000000000000004,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+   FF0000000000000000000002 = { isa = XCConfigurationList; buildConfigurations = (FF0000000000000000000005, FF0000000000000000000006,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+   FF0000000000000000000003 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; }; };
+   FF0000000000000000000004 = { isa = XCBuildConfiguration; name = Release; buildSettings = { SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; SDKROOT = iphoneos; }; };
+   FF0000000000000000000005 = { isa = XCBuildConfiguration; baseConfigurationReference = CC0000000000000000000006; name = Debug; buildSettings = {}; };
+   FF0000000000000000000006 = { isa = XCBuildConfiguration; baseConfigurationReference = CC0000000000000000000006; name = Release; buildSettings = {}; };
+ };
+ rootObject = AA0000000000000000000001;
+}

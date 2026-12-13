@@ -28,7 +28,7 @@ with open('SHA256SUMS','x') as out:
 PY
     COPYFILE_DISABLE=1 tar -czf pacchetto.tgz public compose.yaml nginx.conf controlla.sh attiva.sh SHA256SUMS
 )
-echo "Trasferisco la versione $version…"
+printf 'Trasferisco la versione %s...\n' "$version"
 remote='set -eu
 dir=$(mktemp -d)
 trap '\''rm -rf "$dir"'\'' EXIT

@@ -26,7 +26,7 @@ with open('SHA256SUMS','x') as out:
         if path.is_file():
             print(hashlib.sha256(path.read_bytes()).hexdigest(),path,sep='  ',file=out)
 PY
-    COPYFILE_DISABLE=1 tar -czf pacchetto.tgz public compose.yaml nginx.conf controlla.sh attiva.sh SHA256SUMS
+    COPYFILE_DISABLE=1 tar --no-xattrs -czf pacchetto.tgz public compose.yaml nginx.conf controlla.sh attiva.sh SHA256SUMS
 )
 printf 'Trasferisco la versione %s...\n' "$version"
 remote='set -eu
